@@ -1,0 +1,429 @@
+accidental complexity	incidental complexity	software, code quality, refactoring	Difficulty caused by our tools and choices, not by the problem itself. It is the part of messy code that can actually be removed.
+active-active		software, reliability, operations	Running two or more sites that all serve live traffic. If one dies the others carry on, but data must be kept in step between them.
+active-passive	active-standby	software, reliability, operations	One site serves users while another waits to take over. It is simpler than running both live, but the switch takes time and must be rehearsed.
+adaptive concurrency limit	adaptive concurrency	software, reliability, operations	A cap on requests in progress that moves by itself as response times change, protecting a service without anyone guessing the right number.
+additive change		software, api, backend	An API change that only adds optional things, such as a new field, so clients that already work are unaffected.
+admission control		software, reliability, operations	Deciding at the door whether to accept a new request, based on current load, so accepted work finishes well instead of everything slowing.
+affected targets	affected projects	software, deployment, release	The parts of a large code base that a change touches, directly or through dependencies. Building and testing only those, instead of everything, keeps checks fast.
+afferent coupling	incoming dependencies; fan-in	software, code quality, refactoring	How many other modules depend on this one. A high number means changes here can break many places, so it should be stable.
+aggregate root		software, architecture, domain-driven design	The one object through which a group of related objects may be changed, so rules such as "total equals the sum of lines" always hold.
+aggregate snapshot	snapshotting	software, architecture, event sourcing	A saved copy of an item's state at some point in its event history, so loading it need not replay thousands of old events.
+alert fatigue	alarm fatigue	software, reliability, on-call	People ignoring alarms because too many are false or unimportant, until a real one is missed. The cure is fewer alerts that each need action.
+allocation rate		software, performance, backend	How fast a program asks for new memory. A high rate makes the garbage collector run often, causing stutters and wasted processor time.
+ambassador pattern		software, architecture, cloud	A helper process beside an app that handles its outgoing calls, adding retries, encryption and monitoring without changing old code.
+anti-corruption layer	ACL	software, architecture, domain-driven design	A translating layer between your system and an old or outside one, so its odd names and rules do not leak into your code.
+anti-entropy	anti-entropy repair	software, distributed systems	A background process that compares copies of data and fixes differences, catching drift that normal reads and writes never touch.
+API versioning		software, api, backend	Running old and new forms of an API side by side, by address, header or date, so existing apps keep working when the design changes.
+append-only log		software, architecture, data	A record where entries are only added, never edited in place. It keeps a trustworthy history and is fast to write.
+approval testing	approval test	software, testing	A person approves a program's output once, and later runs compare against it. It helps to put tests around old code nobody understands.
+architecture decision record	ADR	software, architecture	A short note recording one technical choice, its reasons and its trade-offs, so people later know why things are the way they are.
+architecture fitness function	fitness function; architectural fitness function	software, architecture	An automatic check that protects a design goal, such as "no module may import billing", so the structure does not rot unnoticed.
+arrange-act-assert	AAA pattern; triple A	software, testing	A layout for tests in three parts: set things up, do one action, check the result. It makes tests quick to read.
+artifact promotion	build once, deploy many	software, deployment, release	Moving the exact same built package from test to live instead of rebuilding it, so what was tested is what users get.
+at-least-once delivery		software, distributed systems, data engineering, messaging	A messaging promise that nothing is lost but some messages may arrive more than once. The receiver must cope with repeats.
+at-most-once delivery		software, distributed systems	A messaging promise that no message arrives twice, at the price that some may vanish when a failure hits. It suits data you can afford to lose.
+auto-instrumentation	automatic instrumentation	software, observability, monitoring	Adding tracing and metrics to a program through an agent or library, without editing its code. It gives quick coverage but knows nothing about your business steps.
+backend for frontend	BFF	software, api, architecture	A small server layer made for one kind of app, such as mobile, that gathers and shapes data from other services to fit its screens.
+backfill	data backfill	software, databases, data	Filling in missing or newly added values for old records after a change, usually in small batches so the live system does not slow down.
+bake time	soak time	software, deployment, release	A waiting period after a partial release, to let slow problems such as memory leaks appear before more users get it.
+batch endpoint	bulk endpoint	software, api, backend	One API call that accepts many items at once and reports a result for each, replacing hundreds of single calls.
+bin packing		software, cloud, scheduling	Fitting workloads onto as few machines as possible, like boxes in a van. It saves money, but leaves less room for sudden growth.
+bitmap index scan		software, databases	Collecting matching row positions from one or more indexes first, so the table can then be read in order by a bitmap heap scan. It helps when a query matches a medium number of rows.
+black-box monitoring	blackbox monitoring	software, observability, monitoring	Checking a service from outside, as a user would, without looking at its internals. It tells you that something is broken but not why.
+blameless postmortem	blameless post-incident review; incident retrospective; blameless incident review	software, reliability, operations, project management	A written review of an outage that studies how the system allowed it, not who slipped, so people speak openly and it does not happen again.
+block range index	BRIN index; BRIN	software, databases	A tiny index that stores only the lowest and highest value for each block of a table. It works well for huge time-ordered data such as logs.
+bounded context		software, architecture, domain-driven design	A clear area of a system where each word has one meaning. "Customer" in billing can then differ from "customer" in support without confusion.
+bounded queue		software, reliability, operations	A queue with a maximum length that refuses new work when full. It keeps waits short and prevents memory running out under overload.
+bounded staleness		software, distributed systems	A promise that a copy of the data is never more than a set time or number of changes behind the original.
+branch by abstraction		software, architecture	Replacing a big component gradually: put an interface in front, build the new version behind it, then switch. No long-lived branch is needed.
+branch coverage	decision coverage	software, testing	The share of yes/no outcomes in code that tests have run. It reveals an "else" case that line coverage counts as fine.
+branch protection	protected branch	software, version control	Rules that stop direct changes to an important branch and demand passing tests and reviews first.
+brittle test	fragile test	software, testing	A test that breaks after harmless changes, such as a renamed button or reworded message. Teams waste time repairing it though nothing is wrong.
+build provenance	provenance attestation	software, release, security, supply chain, releases	Evidence, usually signed, of where, how and from which source a package was built, so users can check where a release came from.
+bulkhead isolation	bulkhead	software, reliability, operations	Giving each customer or dependency its own share of threads or connections, so one that hangs cannot use them all and sink the rest.
+burn rate	error budget burn rate	software, observability, monitoring	How fast a service is using up its allowed failures. At a rate of one, the allowance lasts exactly the whole period, and higher means trouble sooner.
+burn rate alert		software, observability, monitoring	An alarm that fires when a service uses up its allowed failures too fast. It can page for serious trouble and leave slow leaks for working hours.
+cache avalanche		software, caching, performance	Many cached items expiring together, or the cache going down, so all traffic lands on the database at once. Random expiry times spread the load.
+cache eviction policy	cache replacement policy; eviction policy	software, caching, performance	The rule for what a full cache throws out, such as the least recently used item. A poor fit removes things just before they are needed.
+cache invalidation		software, caching, performance	Removing or refreshing cached data when the original changes. Getting it wrong is why people keep seeing the old price after an update.
+cache key normalization		software, caching, performance	Tidying the address, parameters and headers used to look up cached items so equal requests share one copy. It lifts a poor hit rate.
+cache penetration		software, caching, performance	Repeated requests for things that do not exist, which always miss the cache and hit the database. Remembering "not found" answers stops it.
+cache tag	surrogate key	software, caching, web	A label put on cached pages so everything about one product can be cleared together, instead of hunting down each address.
+cache warming	cache priming; cache preloading	software, caching, performance	Filling a cache before users arrive, for example after a deploy, so the first visitors do not get slow pages.
+cache-aside	lazy loading cache; look-aside cache	software, caching, performance	The app checks the cache first and, on a miss, reads the database and stores the result. It is simple, but stale data lingers unless removed.
+canary analysis	automated canary analysis	software, deployment, release	Comparing errors and speed between a small new release and the old version, then deciding whether to continue or undo it.
+canonical log line	wide event	software, observability, monitoring	One rich record per request holding everything useful about it, such as user, timings and result. It answers most questions without joining scattered log lines.
+cardinality estimation	row estimate	software, databases	The database planner's guess at how many rows each step returns. A bad guess leads it to a slow plan, often fixed by refreshing statistics.
+cardinality explosion		software, observability, monitoring	The number of stored metric series multiplying out of control, usually after adding a label such as user id. Monitoring gets slow and the bill jumps.
+causal consistency		software, distributed systems	A guarantee that everyone sees related events in cause-then-effect order, so a reply never shows up before the message it answers.
+change failure rate		software, deployment, release	The share of releases that cause a problem needing a fix or undo. A high figure points to weak testing or changes that are too big.
+change-detector test		software, testing	A test that repeats how the code is written, so it fails on every edit, even correct ones, and seldom finds a real bug.
+chatty API	chatty interface; chatty I/O	software, api, backend	An interface that needs many small calls to finish one task. Each round trip adds delay, so it feels fine locally and slow over a real network.
+choreography	event choreography; choreography-based saga	software, distributed systems, architecture	Services react to each other's events with no central controller. It keeps them independent, but the whole flow becomes hard to see when something gets stuck.
+circular dependency	dependency cycle; import cycle	software, code quality, refactoring	Two or more modules that each need the other. It causes odd loading errors and means neither can be tested or changed alone.
+claim check pattern		software, distributed systems	Storing a large payload elsewhere and sending only a reference to it through the message queue. It avoids size limits and slow, costly messages.
+client-side load balancing		software, cloud, networking	The calling program itself chooses which server copy to use from a list. It removes a middle hop, but every client must keep that list fresh.
+clock-bound wait	commit wait	software, distributed systems	Pausing briefly before confirming a write until every machine's clock has surely passed its timestamp. It keeps ordering right despite small clock errors.
+closed-loop load test	closed workload model	software, performance, backend	A load test with a fixed number of pretend users who each wait for a reply before the next request. It slows itself down when the server struggles, hiding overload.
+cloud bursting		software, cloud, containers	Running normally on your own servers and overflowing into a public cloud when demand peaks, instead of buying machines for rare busy days.
+code churn		software, code quality, refactoring	How often and how much a file is rewritten. Files that change constantly tend to hold the most bugs.
+code owners file	CODEOWNERS	software, version control	A file that says which people must review changes to which folders, so the right expert is asked automatically.
+cold standby		software, reliability, operations	A spare system kept switched off or not yet set up. It costs least but takes longest to bring into service after a failure.
+command-query separation	CQS	software, code quality, refactoring	The rule that a function either changes something or returns an answer, never both, so asking a question can never have hidden effects.
+communications lead	comms lead	software, reliability, operations	The person who keeps customers and managers informed during an outage, so those repairing it are not constantly interrupted for updates.
+compaction	LSM compaction	software, databases, storage	Merging many stored files into fewer while dropping deleted and outdated entries. When it falls behind, reads slow down and disk use swells.
+compensating transaction	compensating action	software, distributed systems	A follow-up action that undoes the business effect of an earlier step, such as a refund, when a multi-step process fails partway and cannot simply roll back.
+competing consumers		software, distributed systems	Several workers pulling from one queue, each message going to whichever is free. Add workers to clear a growing backlog faster.
+composite index	multicolumn index; compound index	software, databases	One index over several columns in a set order. It speeds filters that use the leading columns, and column order decides which queries benefit.
+composition root		software, architecture	The single place near a program's start where all its parts are created and joined, so the rest never builds its own dependencies.
+conditional request		software, api, backend	A web request that says to act only if the item has or has not changed. It saves downloads and stops two editors overwriting each other.
+configuration drift	config drift; infrastructure drift	software, infrastructure as code, cloud	Servers or cloud settings slowly becoming different from what is written down, usually through quick manual fixes. It explains why one server behaves oddly.
+connection draining	deregistration delay	software, cloud, containers, networking, load balancing, releases	Letting a server finish its open requests while the load balancer sends it no new ones, so users are not cut off when it is removed or updated.
+connection pool exhaustion		software, performance, backend	Every shared database connection is in use, often because slow queries or leaks hold them. New requests wait and then time out.
+connection storm		software, databases	A flood of new database connections all at once, often after a restart, which exhausts the server just as it is trying to recover.
+consistent hashing		software, distributed systems	A way to assign keys to servers so that adding or removing one moves only a small share. It avoids the whole cache emptying when a server changes.
+consumer group		software, distributed systems	A set of workers that share one stream, each taking part of it so every message is handled by only one worker in the set.
+consumer lag		software, distributed systems, data engineering, streaming, monitoring	How far a reader is behind the newest message in a stream. Steady growth means data is arriving faster than it is processed.
+consumer rebalance	partition rebalance	software, distributed systems	Handing out stream partitions again when a worker joins or leaves. Frequent ones cause pauses, duplicate work and growing delays.
+consumer-driven contract testing	consumer-driven contract; CDC testing	software, testing	Each client records what it needs from an API and the provider runs those checks, so a change that breaks someone fails before release.
+container escape	container breakout	software, containers, security	An attack where code inside a container breaks out and reaches the host machine or other containers.
+content negotiation		software, api, backend	The client states which format, language or compression it prefers and the server picks a match, so one address can serve JSON, HTML or several languages.
+context map		software, architecture, domain-driven design	A diagram of the separate areas in a system and how they and their teams depend on each other.
+context propagation	trace context propagation; trace propagation	software, observability, monitoring	Passing ids along with a request from service to service so their records can be joined. If one service drops them, the trace breaks into pieces.
+continuous profiling		software, performance, observability	Sampling what live programs spend time and memory on all day at low cost, so you can look back at exactly what was slow yesterday.
+contract-first API	schema-first design	software, api, backend	Agreeing and writing the API description before the code, so frontend and backend can build at the same time and tests can check both sides.
+contributing factor		software, reliability, operations	One of several conditions that together made an incident possible. Reviews list these instead of blaming a single root cause or person.
+coordinated omission		software, performance, backend	A load-testing mistake where the tool waits for slow replies before sending more, so it skips the worst moments and reports delays far better than users get.
+correlated failure		software, reliability, operations	Several supposedly independent parts failing together because they share something, such as power, a config file or a software bug. Spare copies then do not help.
+correlation ID	request ID	software, observability, monitoring	A unique value attached to a request and written in every log it causes, so you can find all the records for one user's failed action.
+coverage-guided fuzzing		software, testing, security	Random-input testing that keeps the inputs reaching new code and alters them further, so it finds deep crashes that pure chance would miss.
+CPU throttling	CFS throttling	software, cloud, containers	A container being paused because it used up its processor allowance for the moment. The app gets jerky or slow even though the machine has spare power.
+crash loop	CrashLoopBackOff; crash loop backoff	software, cloud, containers, kubernetes	A program that starts, fails and restarts again and again. The usual causes are a bad setting, a missing secret or a dependency that is down.
+crash-only software		software, reliability, operations	Programs built so that crashing and restarting is the normal way to stop and recover, making restarts fast and safe.
+dark launch		software, deployment, release	Running a new feature in the live system without showing it to users, to test its load and correctness before anyone depends on it.
+data clump	data clumps	software, code quality, refactoring	The same few values always travelling together through function calls, such as street, city and postcode. They want to become one object.
+dead-letter queue	DLQ	software, distributed systems, data engineering, messaging	A side queue for messages that keep failing, so one bad message does not block the rest and people can inspect or replay it later.
+deadline propagation	timeout propagation	software, reliability, operations	Passing the time left for a request along to every service it calls, so nobody keeps working on an answer the user has stopped waiting for.
+declarative configuration		software, infrastructure as code, cloud	Describing the result you want and letting a tool work out the steps. Running it again is safe, because it only fixes differences.
+deep health check		software, reliability, operations	A check that also tests what a server depends on, such as its database. It finds more faults, but one shared fault can pull every server out at once.
+denormalization		software, databases	Storing the same fact in several places on purpose to avoid joins at read time. Reads speed up, but every copy must be kept up to date.
+dependency confusion	namespace confusion	software, release, security, supply chain	An attack that publishes a public package with the same name as a company's private one, tricking build tools into installing the wrong one.
+dependency pinning	version pinning	software, deployment, release	Fixing exact versions of the libraries you use, so a surprise update cannot break tomorrow's build. Pinned versions still need regular updating.
+deployment stamp	scale unit; stamp	software, cloud, architecture	Running many complete, separate copies of a system, each serving some customers. A fault or bad release then affects only one group.
+detached HEAD		software, version control	A state where you have opened an old commit and are on no branch. New commits made there are easy to lose unless you create a branch.
+dirty write		software, databases	One transaction overwriting a value another has changed but not yet committed, which can mix halves of two updates together.
+distributed lock		software, distributed systems	A lock shared by processes on different machines so only one does a job at a time, such as a nightly task that keeps running twice.
+distributed monolith		software, architecture	Many services so tangled that they must be changed and released together. It has the costs of microservices with none of the independence.
+distributed tracing		software, observability, monitoring	Following one request through every service it touches, with timings for each step. It shows which part of a slow page is to blame.
+distroless image		software, cloud, containers	A container image holding only the app and what it needs, with no shell or package manager. It is smaller and gives attackers less to use.
+divergent change		software, code quality, refactoring	One class that must be edited for many unrelated reasons. It is a sign that it does several jobs and should be split.
+domain event		software, architecture	A record that something meaningful to the business happened, such as "order shipped", which other parts of the system can react to.
+DORA metrics	four keys	software, deployment, release	Well-known measures of software delivery, including how often a team releases, how quickly, how many releases fail and how fast it recovers.
+drift detection		software, infrastructure as code, cloud	Regularly comparing real cloud settings with the code that describes them, and reporting anything changed by hand.
+dual-write problem	dual write	software, distributed systems	The fault where code updates two systems one after the other and fails in between, leaving them out of step, such as an order saved but its event never sent.
+dynamic secret	short-lived credential; ephemeral credential	software, security, infrastructure as code	A password or key created on request that expires soon after. A leaked one is useless within minutes or hours.
+efferent coupling	outgoing dependencies	software, code quality, refactoring	How many other modules this one depends on. A high number means it is easily broken by changes elsewhere.
+egress fee	egress cost; data transfer out	software, cloud, containers	What a cloud provider charges for data leaving its network. It is a common surprise on the bill for video, backups or moving providers.
+environment parity	dev/prod parity	software, deployment, release	Keeping development, test and live setups as alike as possible. It cures "works on my machine" surprises at release time.
+error budget		software, reliability, operations	The amount of failure a reliability target allows, such as 43 minutes a month at 99.9 percent. While some remains, teams may take risks with releases.
+error budget policy		software, reliability, operations	The agreed rules for what happens when a service has used up its allowed failures, such as pausing new features to fix stability.
+escalation policy		software, reliability, on-call	The rules for who is alerted next if the first person does not respond, and after how many minutes, so no alarm goes unanswered.
+essential complexity		software, code quality, refactoring	Difficulty that belongs to the problem itself, such as tax rules, and stays however well the code is written.
+event loop blocking	blocking the event loop	software, performance, backend	Slow work on the single thread that serves everyone in an async server. One heavy task makes every other user wait.
+event replay		software, architecture, event sourcing	Running past events through the code again to rebuild data, fix a faulty view or fill a new one with full history.
+event sourcing	event-sourced	software, architecture	Storing every change as an event and working out the current state by replaying them. It gives full history and shows how a balance came to be.
+event store		software, architecture, event sourcing	A database that only adds events, grouped by the item they concern, and serves as the source of truth in an event-sourced system.
+event upcasting	upcasting; upcaster	software, architecture, event sourcing	Converting old stored events to the newest shape as they are read, so years-old history still works after the format changes.
+event-carried state transfer	fat event	software, architecture, events	Putting the full data in an event so receivers need not call back for details. They keep working when the sender is down.
+exactly-once semantics	exactly-once processing; effectively once	software, distributed systems, data engineering, streaming	A guarantee that each message changes the result once, even after crashes and retries. It is usually built from redelivery plus duplicate removal, and prevents double counting.
+exemplar	trace exemplar	software, observability, monitoring	A sample request attached to a point on a metrics chart, so you can jump from a spike in the graph to one real slow request.
+expand and contract	parallel change; expand-contract migration	software, databases	Changing a schema or interface in safe steps: add the new form, move everyone to it, then remove the old. Old and new code can run together.
+exponential backoff		software, reliability, operations	Waiting longer after each failed try, for example one, two, then four seconds, so a struggling service gets room to recover.
+expression index	functional index	software, databases	An index on a calculated value, such as lower-cased email, so searches that apply the same calculation need not scan every row.
+extract function	extract method	software, code quality, refactoring	Moving a piece of a long function into its own well-named one. It makes code readable and lets the piece be reused and tested.
+fail-slow fault	fail-slow	software, reliability, operations	Hardware or software that keeps running but far too slowly, dragging down everything that waits for it. It is harder to spot than a clean crash.
+fail-stop		software, reliability, operations	A failure where a part simply halts and others can tell. It is the easy case that many designs assume, unlike slow or wrong behaviour.
+fan-out	request fan-out	software, api, distributed systems	One request or event spreading into many parallel calls or deliveries. The more there are, the likelier one slow reply delays the whole answer.
+fan-out on read	pull model	software, api, architecture	Building a feed only when someone opens it by collecting from everyone they follow. Posting is cheap, but opening the feed is slower.
+fan-out on write	push model	software, api, architecture	Copying a new post into every follower's feed as it is published. Reading is instant, but an account with millions of followers makes posting expensive.
+fast-forward merge		software, version control	A merge that only moves the branch pointer ahead because the target has no newer work, so no extra merge commit is made.
+feature flag debt	flag debt; stale flags	software, deployment, release	Old on/off switches left in code after a release is complete. They confuse readers and multiply the combinations nobody tests.
+fencing token		software, distributed systems	A rising number handed out with a lock, which storage checks on every write. It stops a paused old lock holder from waking up and overwriting newer data.
+field mask		software, api, backend	A list in an API request naming exactly which fields to return or update. It trims heavy responses and avoids wiping fields you did not mention.
+fillfactor	fill factor	software, databases	How full a database packs each page when writing. Leaving some room makes later updates cheaper, at the cost of a slightly larger table.
+five nines	99.999% availability	software, reliability, operations	Being up 99.999 percent of the time, about five minutes of downtime a year. Each extra nine costs far more to reach.
+fixed window rate limiting	fixed window counter	software, api, backend	Counting requests per clock period and refusing extras. It is simple, but allows a double burst around the moment the counter resets.
+fixup commit		software, version control	A small correcting commit marked to be folded into an earlier one later, so review fixes do not clutter the final history.
+flaky test	test flakiness; flake	software, testing	A test that sometimes passes and sometimes fails with no code change. It teaches people to press retry and ignore real failures.
+flame graph	flamegraph	software, performance, backend	A chart of stacked bars showing which functions use the processor time, wider meaning more. It lets you spot what makes a program slow at a glance.
+follower read		software, distributed systems	Reading from a nearby replica instead of the leader. It is faster and lightens the leader's load, but the answer may be slightly old.
+force-with-lease		software, version control	A safer way to overwrite a shared branch that refuses if someone else has pushed since you last fetched, so their work is not wiped out.
+formal specification		software, testing, architecture	A precise mathematical description of what a system must do, which tools can check for design flaws before any code exists.
+fsync		software, databases, storage	A call that forces data out of memory buffers onto the disk itself. Skipping it is faster, but recent writes can vanish in a power cut.
+full jitter		software, reliability, operations	A kind of backoff jitter: picking each retry wait at random between zero and the limit, so thousands of clients do not all come back at the same instant.
+functional core, imperative shell		software, code quality, refactoring	Keeping decisions in plain functions with no side effects and pushing database and network work to a thin outer layer. The core becomes easy to test.
+game day		software, reliability, operations	A planned exercise where a team breaks something or acts out an outage, to test whether alerts, instructions and people work before a real one.
+gateway aggregation	API composition	software, api, architecture	A front service that calls several back-end services and combines their answers, so the app makes one request instead of many.
+GIN index	generalized inverted index	software, databases	A database index type that lists which rows contain each word, tag or key. It makes full-text search and lookups inside lists or JSON fast.
+git worktree	linked worktree	software, version control	A second working folder tied to the same repository, letting you have two branches open at once without stashing or cloning again.
+golden path	paved road	software, platform, developer experience	A supported, ready-made way to build and run a service in a company, so teams do not each invent their own setup.
+golden signals	four golden signals	software, observability, monitoring	Four things to watch on any service: response time, traffic, errors and how full it is. They make a good first dashboard.
+gossip protocol	epidemic protocol; gossip dissemination	software, distributed systems	A way for many servers to spread news by each telling a few random others repeatedly. It shares who is alive without any central list.
+graceful shutdown		software, cloud, containers	Finishing current requests and refusing new ones before a server stops. It prevents the burst of errors users see during each release.
+gray failure	grey failure	software, reliability, operations	A fault where a machine is slow or half broken yet health checks say it is fine, so users suffer while dashboards stay green.
+group commit		software, databases, storage	Saving several transactions to disk in one flush. It lets a database commit far more small transactions per second.
+guard clause		software, code quality, refactoring	A check at the top of a function that exits at once for odd cases, so the main work is not buried in nested ifs.
+HATEOAS	hypermedia as the engine of application state	software, api, backend	A REST idea where each response includes links to the actions possible next, so clients follow links instead of building addresses themselves.
+head-based sampling	head sampling	software, observability, monitoring	Choosing at the start of a request whether to record its trace. It is cheap, but often throws away the rare failures you wanted to see.
+health check flapping	flapping	software, reliability, operations	A server switching rapidly between healthy and unhealthy, so traffic keeps moving about. Requiring several results in a row settles it.
+heap dump		software, performance, backend	A saved copy of everything in a program's memory, opened later to find what is filling it when memory use keeps climbing.
+heap-only tuple update	HOT update; HOT	software, databases	An update that changes no indexed column and fits the new row version on the same page, so indexes need no new entries. Leaving spare page space makes these cheaper updates more likely.
+hermetic build		software, deployment, release	A build sealed off from the network and the machine's own tools, using only declared inputs, so it does not break because something outside changed.
+hermetic test		software, testing	A test that brings everything it needs and uses no outside network or shared data, so it gives the same result on any machine.
+high cardinality		software, observability, monitoring, data, databases	Having very many distinct values for a label, such as user id. It allows precise questions, but can overload a metrics system.
+high-water mark	high watermark	software, distributed systems	The position in a replicated log up to which entries are safely copied to enough nodes. Readers see nothing past it, so they never read data that might vanish.
+hinted handoff		software, distributed systems	When a replica is down, another node keeps its missed writes as notes and passes them on once it returns.
+hopping window		software, data, streaming, data engineering	Fixed-length time blocks in a stream that overlap, such as the last ten minutes recalculated every minute. Some tools call this a sliding window, others keep that name for one that moves with each event.
+hot key	celebrity problem	software, databases, caching	A single key, such as a famous user's profile, requested so often that the one server holding it is overwhelmed.
+hot partition	hot shard; hotspotting	software, databases	One slice of a divided database or stream getting most of the traffic while the others sit idle, so requests are refused although total capacity looks fine.
+hot path		software, performance, backend	The code that runs most often or on every request. Speeding it up helps everyone, while tuning anything else barely shows.
+hot standby		software, reliability, operations	A fully running, up-to-date spare that can take over almost at once, used where even a few minutes of downtime is too much.
+hotspot analysis	code hotspot	software, code quality, refactoring	Finding files that are both complicated and often changed, to choose where cleaning up will pay off most.
+hybrid logical clock	HLC	software, distributed systems	A timestamp that joins wall-clock time with a counter, so events across machines keep a sensible order even when their clocks disagree slightly.
+ice cream cone anti-pattern	ice-cream cone	software, testing	Relying mostly on slow manual and full-app tests with few small ones beneath. Results come late and failures are hard to trace.
+idempotency key		software, api, backend	A unique id a client sends with a request so the server can spot a repeat. A retried payment or double click then charges only once.
+idempotent consumer	idempotent receiver	software, distributed systems	A message handler that can receive the same message twice and still apply it only once. It cures duplicate emails, double charges and repeated rows after a redelivery.
+image digest		software, cloud, containers	A fingerprint of a container image's exact contents. Deploying by it, not by a tag such as "latest", ensures every server runs the same thing.
+inbox pattern	transactional inbox	software, distributed systems	Recording the id of each incoming message in the database along with its effect, so a redelivered message is recognised and skipped.
+incident commander	IC; incident lead	software, reliability, operations	The person who runs the response to an outage, assigning tasks and making decisions without fixing it personally, so people do not trip over each other.
+index selectivity	selectivity	software, databases	How sharply an index narrows results. An index on a yes/no column hardly helps, because it still matches a huge share of rows.
+index-only scan		software, databases	Answering a query entirely from the index without visiting the table, which is much faster when the index holds every column needed.
+ingress controller		software, cloud, containers, kubernetes	The part of a container cluster that receives outside web traffic and routes it to the right app by address or path.
+integration event		software, architecture	An event published for other teams' services, kept stable and separate from internal ones so inner changes do not break outsiders.
+interactive rebase		software, version control	Editing recent commits before sharing them: reorder, combine, reword or drop. It turns a messy series into a clear one.
+internal developer platform	IDP	software, platform, developer experience	A company's self-service layer where developers create services, databases and test setups without filing tickets with an operations team.
+inverse Conway maneuver	reverse Conway manoeuvre	software, architecture	Shaping teams to match the software structure you want, because systems tend to copy how the people who build them communicate.
+JIT warm-up	JIT warmup	software, performance, backend	The slow first period of a program whose code is compiled as it runs. New servers respond slowly until busy code has been optimised.
+kernel bypass		software, performance, backend	Letting a program talk to the network card or disk directly, skipping the operating system, for the lowest possible delay.
+keyset pagination	seek method	software, api, databases	Fetching the next page by starting after the last item seen, not by counting rows. Deep pages stay fast and items rarely repeat or go missing. Many cursor-based APIs work this way.
+kill switch		software, deployment, release, mobile, releases	A setting that turns off a feature instantly without a new release, for when it misbehaves or overloads something.
+landing zone	cloud landing zone	software, infrastructure as code, cloud	A prepared cloud setup with accounts, networks, security and billing rules already in place, so new projects start safely.
+late-arriving data	late data; late event	software, data, streaming, data engineering	Events that reach a stream after their time block was already closed, often from phones that were offline. Unhandled, totals come out too low.
+layer caching	image layer cache	software, cloud, containers	Reusing unchanged steps of a container build. Copying the dependency list before the code keeps small edits from triggering a full slow rebuild.
+lead time for changes		software, deployment, release	The time from a code change being committed to it running for users. Long times usually mean slow reviews, tests or approvals.
+leader lease		software, distributed systems	A time-limited right to act as leader. The leader can answer reads alone until it runs out, and a dead leader's role frees up automatically.
+leader-follower replication	primary-replica replication; single-leader replication	software, distributed systems	One copy of the database takes all writes and sends them to read-only copies. Reads spread easily, but writes stay limited to one machine.
+leaderless replication		software, distributed systems	A database design where any replica takes writes and clients talk to several at once, using quorums to find the newest value.
+left-prefix rule	leftmost prefix rule	software, databases	The rule that a multi-column index serves queries best when they filter on its first columns. It explains why an existing index is ignored.
+linearizability checking	linearizability checker	software, testing, distributed systems	Recording operations on a distributed store under faults and checking that some one-at-a-time order, consistent with real time, explains the results. It finds lost or stale data bugs.
+liveness probe	liveness check	software, cloud, containers, kubernetes	A test that restarts an app copy when it stops responding. If it is too strict, it restarts healthy but busy copies and makes overload worse.
+load shedding		software, reliability, operations	Deliberately refusing some requests, ideally the least important, when a service is overloaded, so the rest still work instead of everyone getting errors.
+lock escalation		software, databases	A database swapping many small row locks for one table lock to save memory. A big update can then suddenly block every other user of the table.
+lock queue		software, databases	Queries lining up for a lock on the same table. If a quick schema change is stuck behind a slow report, every later query that conflicts with it waits too, which can freeze the table.
+log aggregation	centralized logging	software, observability, monitoring	Collecting logs from all servers into one searchable place, so nobody has to sign in to each machine to find an error.
+log compaction		software, distributed systems	Cleaning an event log by keeping only the latest entry for each key, so it stays small yet can still rebuild the current state.
+logical replication		software, databases	Copying a database as row changes instead of raw disk blocks. It works between different versions and for chosen tables, which helps with upgrades that avoid downtime.
+long-running operation	LRO; asynchronous request-reply	software, api, backend	An API style for slow work: the server answers at once with a job reference the client can check, instead of holding a request open until it times out.
+LSM tree	log-structured merge-tree; LSM-tree	software, databases, storage	A storage design that collects writes in memory, then saves them as sorted files merged later. It gives very fast writes but needs background merging.
+mean time to acknowledge	MTTA	software, reliability, operations	The average time from an alert firing to a person responding. A rising figure suggests tired staff or too many false alarms.
+mechanical sympathy		software, performance, backend	Writing code that suits how the hardware really works, such as reading memory in order, to gain speed without new machines.
+memtable		software, databases, storage	The sorted in-memory table where a log-structured database puts new writes before saving them to disk as a file.
+merge base		software, version control	The last common version two branches share. Tools compare both sides with it to decide what each has changed.
+merge conflict		software, version control	Two people changing the same lines in different ways, so the version control tool stops and asks a person to choose.
+merge queue	merge train	software, version control	A line where approved changes are tested together with those ahead before entering the main branch, so two fine changes cannot break it jointly.
+message chain	train wreck	software, code quality, refactoring	A long line of calls reaching through one object after another. A change anywhere along the way breaks it.
+message deduplication		software, distributed systems	Dropping repeats by remembering recent message ids for a set period. Copies that arrive after that period get through again.
+metastable failure		software, reliability, operations	An outage that continues after its cause is gone, because retries or empty caches keep the system overloaded. It often needs traffic cut sharply to recover.
+middle man		software, code quality, refactoring	A class that only passes calls on to another and adds nothing. Removing it makes the code shorter and easier to follow.
+modular monolith		software, architecture	One application, deployed as a whole but split inside into well-separated modules. It gives order without the network troubles of many services.
+monotonic reads		software, distributed systems	A guarantee that once you have seen newer data, later reads never show you older data. Without it, a comment appears, then disappears on refresh.
+multi-leader replication	active-active replication; multi-primary replication	software, distributed systems	Several copies of a database all accept writes and exchange them. It allows local writes in each region but needs rules for clashing edits.
+multi-stage build	multistage build	software, cloud, containers	Building software in one container image and copying only the result into a clean, small one. It shrinks huge images and leaves build tools out.
+mutable tag	floating tag	software, cloud, containers	A container image label, such as "latest", that can point to something different tomorrow. It causes servers with the same setting to run different code.
+mutation score		software, testing	The share of small deliberate bugs that a test suite catches. It shows whether tests really check anything, which coverage alone cannot.
+N+1 query problem	N+1 query; N+1 select	software, databases	Running one query for a list, then another for every item in it. The page is fine with ten rows and crawls with a thousand.
+near cache		software, caching, performance	A small cache inside each app server in front of a shared one. It is very fast, but servers can show different values until each copy is refreshed.
+noisy neighbor	noisy neighbour	software, cloud, containers	Another customer or program on the same machine using so much that yours slows down for no visible reason. Limits or dedicated machines fix it.
+non-repeatable read	fuzzy read	software, databases	Reading the same row twice in one transaction and getting different values, because someone else changed and saved it in between.
+object mother		software, testing	A helper that hands tests ready-made example objects by name, such as an expired account, so the same set-up is not repeated everywhere.
+off-CPU analysis	off-CPU profiling	software, performance, backend	Measuring where a program waits, on disk, locks or the network, instead of where it computes. Use it when an app is slow but the processor is idle.
+offset pagination	limit-offset pagination	software, api, databases	Fetching pages by skipping a number of rows. It is simple and allows jumping to page 50, but deep pages get slow and new rows cause repeats.
+onion architecture		software, architecture	Arranging code in rings with business rules at the centre and databases and screens outside. Inner rings never depend on outer ones.
+online schema change	online DDL	software, databases	Altering a large live table without locking it for long, often by copying rows to a new version in the background and swapping. It avoids downtime from a migration.
+OOMKilled	OOM kill; out-of-memory kill	software, cloud, containers, kubernetes	The status of a container stopped by the system for using more memory than allowed. It shows as sudden restarts with no error in the app's own log.
+open-loop load test	open workload model	software, performance, backend	A load test that sends requests at a set rate whether or not earlier ones finished, as real visitors do. It reveals queues that build up.
+over-fetching	overfetching	software, api, backend	An API returning far more data than the screen needs, which wastes bandwidth and slows pages, especially on phones.
+page split		software, databases	When a full index page must be divided in two to fit a new entry. Frequent ones, often from random ids, slow inserts and scatter data.
+pairwise testing	all-pairs testing	software, testing	Choosing tests so every pair of settings is tried together at least once, which finds many combination bugs without running all combinations.
+parameter sniffing	bind peeking	software, databases	Reusing a query plan built for the first values seen. It causes the same query to be quick for one customer and very slow for another.
+parse, don't validate		software, code quality, refactoring	Turning raw input once into a type that can only hold valid values, so later code need not check the same thing again and again.
+partial clone		software, version control	Downloading a repository without all its file contents and fetching them when needed. It keeps the full history but starts much faster.
+partial index	filtered index	software, databases	An index covering only rows that meet a condition, such as open orders. It stays small and fast when queries need only that slice.
+patch coverage	diff coverage	software, testing	The share of newly changed lines that tests run. It lets old code improve gradually without demanding a high total first.
+percentile latency	p50; p95; p99; latency percentile	software, performance, backend	Response time described by the share of requests that beat it: p99 means 99 in 100 were faster. It shows slow cases an average hides.
+performance budget		software, performance, backend, web, process	Agreed limits, such as page weight or response time, that a change may not exceed. It stops an app getting slower a little with each release.
+performance regression	perf regression	software, performance, backend	A change that makes software slower or hungrier than before without breaking any feature. Comparing benchmarks before each release catches it.
+pessimistic locking		software, databases	Locking a record before changing it so nobody else can touch it meanwhile. It suits items often fought over, such as the last seat, but makes others wait.
+pets versus cattle	pets vs cattle	software, infrastructure as code, cloud	A comparison between servers cared for one by one and servers that are identical and simply replaced when faulty. The second kind scales and recovers better.
+physical replication		software, databases	Copying a database byte for byte by sending its low-level log. The copy is exact and quick, but usually must run the same major version.
+pilot light		software, reliability, cloud	A disaster recovery setup where only the core, usually the database copy, stays on elsewhere and the rest is started when needed. It is cheap but slower to recover.
+plan and apply		software, infrastructure as code, cloud	A two-step way to change infrastructure: the tool first lists what it will create, change or delete, and acts only after approval. It catches an accidental deletion.
+plan regression	query plan regression	software, databases	The database switching to a worse way of running an unchanged query, so something that was fast yesterday is suddenly slow without any code change.
+pod anti-affinity		software, cloud, containers, kubernetes	A placement rule that keeps copies of an app on different machines, so one machine dying does not take down all of them.
+point-in-time recovery	PITR	software, databases	Restoring a database to any chosen moment, using a backup plus the log of changes since. It rescues you from a mistaken delete at 14:05.
+policy as code		software, infrastructure as code, cloud	Writing rules such as "no public storage" as code that checks every change automatically, instead of relying on a reviewer to remember.
+power of two choices	P2C; two random choices	software, cloud, containers	Picking two servers at random and sending the request to the less busy one. It balances load nearly as well as checking all of them.
+predictive autoscaling		software, cloud, scaling	Adding servers ahead of time from past patterns, such as the morning rush, instead of reacting after the site has already slowed.
+premature abstraction	hasty abstraction	software, code quality, refactoring	Building a shared, general version from too few examples. It soon needs flags and exceptions, and is harder to change than copies would be.
+presigned URL	pre-signed URL; signed URL	software, api, cloud	A short-lived, limited link that lets a client upload or download a file directly from storage, without passing through your server.
+preview environment	ephemeral environment; review app	software, deployment, release	A temporary full copy of the app made for one proposed change and deleted afterwards, so reviewers can click through it before it is merged.
+primitive obsession		software, code quality, refactoring	Using plain text and numbers for things with rules, such as money or email. Checks get scattered and values are easily mixed up.
+probabilistic early expiration	early recomputation; XFetch	software, caching, performance	Letting a random request refresh a popular cached item shortly before it expires, so there is no moment when everyone finds it missing.
+problem details	RFC 9457; RFC 7807	software, api, backend	A standard JSON shape for API errors, with a type, title, status and explanation, so clients need not decode a different error format for each service.
+progressive delivery		software, deployment, release	Releasing a change to a growing share of users while watching for trouble, so problems hit few people and can be reversed quickly.
+projection	read model; event projection	software, architecture, event sourcing	A table or view built from events for fast reading. It can lag slightly and can be thrown away and rebuilt.
+provisioned concurrency		software, cloud, serverless	Keeping some function copies started and ready so users never hit a slow first request. You pay for them even when idle.
+quality attribute	non-functional requirement; -ility	software, architecture	How well a system must do something, such as speed, security or ease of change, as opposed to what it does.
+queue-based load leveling	queue-based load levelling	software, reliability, operations	Putting a queue between incoming requests and a slower service so sudden bursts are smoothed into steady work instead of causing a crash.
+queueing delay	queuing delay	software, performance, backend	Time a request spends waiting before any work starts on it. It shoots up when a server is nearly full, even though each job is quick.
+race detector	data race detector	software, testing	A tool that watches a running program for threads touching the same data unsafely, to explain bugs that appear only now and then.
+read amplification		software, databases, storage	Reading far more data or files from disk than the answer needs, a common reason lookups are slow in stores that keep data in many layers.
+read repair		software, distributed systems	Fixing out-of-date copies at the moment of reading: the system compares replies from several replicas and updates any that lag behind.
+read replica		software, databases	A read-only copy of a database that takes reporting and page views off the main one. It may show data a moment behind.
+read skew		software, databases	Seeing related rows from different moments in one transaction, such as one account before a transfer and the other after it. Reports then show totals that do not add up.
+read-through cache		software, caching, performance	A cache that fetches missing items from the database by itself, so the app only ever talks to the cache.
+read-your-writes consistency	read-after-write consistency; read your writes	software, distributed systems	A guarantee that you always see your own latest change. Without it, a user saves an edit, reloads the page and finds the old value.
+readiness probe	readiness check	software, cloud, containers, kubernetes	A test that says whether an app copy may receive traffic yet. Without it, users get errors while new copies are still starting.
+real user monitoring	RUM; field data	software, observability, web, performance, monitoring	Measuring speed and errors in actual visitors' browsers or phones. It reveals slowness on old devices and distant networks that your own tests miss.
+rebase merge	rebase and merge	software, version control	Replaying a branch's commits on top of the main one, giving a straight history without extra merge entries. The commits get new ids.
+reconciliation loop	control loop; reconcile loop	software, infrastructure as code, cloud	A program that keeps comparing the wanted state with the real one and corrects any difference, so deleted or changed parts come back by themselves.
+RED method		software, observability, monitoring	A simple monitoring recipe for services: track the rate of requests, how many fail and how long they take. It reflects what users feel.
+refused bequest		software, code quality, refactoring	A subclass that inherits things it does not want or breaks. It suggests using a separate object instead of inheritance.
+release train		software, deployment, release	Releases leaving on a fixed schedule with whatever is ready. Late features wait for the next one instead of holding everything up.
+remote build cache	remote caching	software, deployment, release	A shared store of build and test results, so nobody rebuilds what a teammate or the build server has already built. It shortens slow pipelines.
+rendezvous hashing	highest random weight hashing; HRW hashing	software, distributed systems	Choosing a server by scoring every server against the key and taking the highest. Losing a server moves only the keys it held.
+replace conditional with polymorphism		software, code quality, refactoring	Turning a repeated switch on type into separate classes that each know their own behaviour, so adding a type no longer means editing many places.
+replication factor		software, distributed systems	How many copies of each piece of data a cluster keeps. Too few, and losing one or two machines means lost or unreachable data.
+replication slot		software, databases	A bookmark that makes the main database keep its log until a given reader has received it. A forgotten one can fill the disk.
+reproducible build	deterministic build	software, deployment, release	A build that gives byte-for-byte the same result from the same source anywhere. It lets others check that nothing was slipped in.
+request coalescing	single flight; request collapsing	software, api, caching	Merging identical requests that arrive together into one trip to the source and sharing the answer. It prevents a rush when many ask for the same thing.
+reserved instance		software, cloud, containers	A cheaper price for cloud servers in return for promising one or three years of use. It fits steady load, not experiments.
+resharding		software, databases	Changing how data is divided across servers, usually because one grew too big. Doing it live means copying data while writes continue.
+resource limit		software, cloud, containers, kubernetes	The most processor or memory a container may use. Going over the memory cap kills it, and going over the processor cap slows it.
+resource request		software, cloud, containers, kubernetes	The processor and memory a container asks to have set aside. Too low and it gets squeezed, too high and you pay for idle space.
+retry amplification		software, reliability, operations	Retries at several layers multiplying each other: three layers trying three times turn one request into 27. The fix is retrying at one layer only.
+retry budget		software, reliability, operations	A cap on retries as a share of normal traffic, such as ten percent. Once spent, failures are returned at once so retries cannot bury a sick service.
+retry storm		software, reliability, operations	Clients repeating failed requests all at once, multiplying the load on a struggling service and keeping it down.
+Retry-After	Retry-After header	software, api, backend	A response header that tells a client how long to wait before trying again, so refused or overloaded clients come back politely instead of hammering.
+rightsizing	right-sizing	software, cloud, containers	Matching server or container size to what the workload really uses. It is the first fix for a cloud bill full of idle machines.
+ring deployment	deployment rings	software, deployment, release	Releasing in widening circles: the team first, then staff, early users and finally everyone. Each circle must look healthy before the next.
+roll forward	fix forward	software, deployment, release	Repairing a bad release by shipping a corrected version instead of going back, often because the data has already changed.
+rolling update	rolling deployment	software, deployment, release	Replacing old copies of an app with new ones a few at a time, so the service stays up. Both versions run together for a while.
+rootless container		software, containers, security	A container run without administrator rights on the host, so a break-out gives an attacker far less power.
+row-level lock	row lock	software, databases	A lock on single rows, not the whole table, so people editing different records do not wait for each other.
+saga orchestration	orchestration-based saga	software, distributed systems	Running a multi-service process from one central coordinator that calls each step and triggers the undo steps. It makes a long workflow easier to follow.
+sargable query	sargable predicate; sargability	software, databases	A condition written so the database can use an index. Wrapping the column in a function often breaks this and forces a slow full scan.
+scatter-gather		software, api, distributed systems	Sending one query to many servers at once and merging the replies, as in search across shards. The slowest server sets the total time.
+schema registry		software, api, data, data engineering, streaming	A shared store of message formats that checks each new version against the old. It stops one team's change from breaking everyone who reads the data.
+secondary index		software, databases	An extra index on something other than the primary key, for looking up rows another way. Each one speeds some reads but slows writes.
+secret scanning	secret detection	software, version control, security	Automatically searching code and its history for passwords and keys committed by mistake, ideally blocking them before they are shared.
+secret sprawl		software, security, infrastructure as code, operations	Passwords and keys scattered through code, chats and config files, so nobody knows where they are or can change them all after a leak.
+seed corpus		software, testing, security	The starting set of valid sample inputs given to a fuzzer. Good examples help it get past early checks to the interesting code.
+segmented log		software, distributed systems	Splitting one ever-growing log into many smaller files, so old parts can be deleted or compacted without touching the file being written.
+semantic conventions		software, observability, monitoring	Agreed standard names for monitoring data, such as what to call the request path, so dashboards work across teams and programming languages.
+semantic merge conflict	logical merge conflict	software, version control	Two changes that merge without complaint but break when combined, such as one renaming a function the other starts using. Only building or testing the result reveals it.
+semi-synchronous replication		software, databases	The main database waits for at least one replica to receive a change before confirming it. It cuts data loss at failover for a small delay.
+sequential consistency		software, distributed systems	A guarantee that all nodes see every operation in one shared order that respects each program's own order, though not necessarily real clock time.
+service level indicator	SLI	software, reliability, operations	The actual measurement behind a reliability target, such as the share of requests answered within 300 milliseconds.
+service level objective	SLO	software, reliability, operations	A measurable target for how well a service should work, such as 99.9 percent of requests succeeding each month. It settles arguments about what is reliable enough.
+session window		software, data, streaming, data engineering, analytics	Grouping stream events by bursts of activity that end after a quiet gap, useful for counting visits instead of clock periods.
+severity level	incident severity; sev level	software, reliability, operations	A scale for how bad an outage is, often with SEV1 or SEV0 as the worst. It decides who gets woken and how fast updates go out.
+shadow traffic	traffic mirroring; traffic shadowing; shadow deployment	software, deployment, release	Copying real requests to a new version and throwing away its answers. It tests the version under true load without risk to users.
+shallow clone		software, version control	Downloading only the newest part of a repository's history. It speeds up build servers, but tools needing older commits can fail.
+shallow health check		software, reliability, operations	A check that only confirms the server process answers. It is safe and quick, but reports healthy even when the database behind it is unreachable.
+shard key	partition key; sharding key	software, databases	The column that decides which server holds each row. A poor choice overloads one server or forces queries to visit all of them.
+single-tenant	silo model	software, architecture	Giving each customer a separate copy of the app or database. It isolates them strongly but costs more and is slower to upgrade.
+skip locked		software, databases	A query option that passes over rows someone else has locked. It lets several workers share a database table as a job queue without blocking.
+sliding window rate limiting	sliding window counter; sliding window log	software, api, backend	Limiting requests over the most recent period at any moment, not per clock block, so a client cannot burst twice around a reset.
+sloppy quorum		software, distributed systems	Accepting a write on any reachable nodes when the usual owners are down, so writes keep working. Reads may briefly miss the newest value.
+slow query log		software, databases	A file where the database records every query over a set time. It is the first place to look when an app has become sluggish.
+snapshot testing	snapshot test	software, testing	Comparing output with a saved earlier copy and flagging any difference. It is quick to write, but people tend to approve changes without looking.
+snowflake ID		software, databases	A 64-bit unique number built from the time, a machine number and a counter, letting many servers create sortable ids without asking a central one.
+snowflake server		software, infrastructure as code, cloud	A server set up by hand over time that nobody could rebuild exactly. Everyone is afraid to touch it or lose it.
+sociable unit test		software, testing	A small test that lets the code use its real collaborators. It breaks less when the inside is reorganised, but failures point less precisely.
+solitary unit test		software, testing	A small test that replaces everything the code talks to with stand-ins, so any failure lies in that one piece.
+space amplification		software, databases, storage	How much bigger data is on disk than its real size, due to old versions and duplicates waiting for cleanup.
+span link		software, observability, monitoring	A pointer from one timed step to another in a different trace, used when a queued or batched job was caused by several earlier requests.
+sparse checkout		software, version control	Bringing only chosen folders of a huge repository onto your disk, so everyday commands and editors stay quick.
+speculative generality		software, code quality, refactoring	Code made flexible for needs that never came: unused options, hooks and layers. It makes simple changes harder and can usually be deleted.
+spike test		software, performance, backend	A test that jumps suddenly from normal to very heavy traffic, to see whether the system survives a sale launch or a mention on television.
+spill to disk	disk spill	software, databases	A sort or join that outgrows its memory and continues in temporary files, making a query many times slower. More working memory or fewer rows helps.
+spot instance	preemptible instance; spot VM	software, cloud, containers	A cloud server sold cheaply from spare capacity that can be taken away at short notice. It suits batch jobs that can stop and resume.
+squash merge	squash and merge	software, version control	Combining all of a branch's commits into one when merging, for a tidy history. The small steps along the way are lost.
+SSTable	sorted string table; sorted strings table	software, databases, storage	An unchangeable file of key-value pairs in sorted order, used by write-heavy databases. Files pile up and are merged from time to time.
+stacked diffs	stacked pull requests; stacked PRs; stacked changes	software, version control	A chain of small code changes, each built on the one before and reviewed separately. It keeps work moving and avoids one giant review.
+stale-if-error		software, caching, web	Serving an old cached copy when the source is failing, so visitors see slightly dated content instead of an error page.
+stale-while-revalidate	SWR	software, caching, web, performance	Serving the slightly old cached copy at once while fetching a fresh one in the background, so visitors do not wait when an item expires.
+startup probe		software, cloud, containers, kubernetes	A test that gives a slow-starting app time to boot before other checks begin, so it is not killed again and again during startup.
+state file		software, infrastructure as code, cloud	The record an infrastructure tool keeps of what it has created. If lost or out of date, the tool may create duplicates or delete things.
+state locking		software, infrastructure as code, cloud	Letting only one person or pipeline change infrastructure at a time, so two runs cannot overwrite each other's record.
+static analysis	static code analysis	software, code quality, refactoring	Checking source code for bugs and risky patterns without running it, so mistakes show up while typing or in review.
+static stability		software, reliability, operations	Designing a system to keep running on what it already has when a dependency fails, for example having spare capacity in place instead of launching servers mid-outage.
+sticky session	session affinity	software, cloud, containers	Always sending a visitor to the same server, usually because login or cart data lives there. Losing that server logs people out.
+stop-the-world pause	garbage collection pause; GC pause	software, performance, backend	A moment when the whole program freezes while unused memory is cleaned up. It shows as random hiccups in response time.
+strict serializability	strong serializability	software, distributed systems	The strongest usual database guarantee: transactions act as if run one at a time, in an order that also matches real time.
+structured logging	structured log	software, observability, monitoring	Writing logs as named fields, not plain sentences, so you can filter by user or order instead of searching text by eye.
+Sunset header		software, api, backend	A response header announcing the date an API endpoint is expected to stop working, so client developers get a machine-readable warning before it is removed.
+symptom-based alerting		software, observability, monitoring	Waking people only for what users feel, such as failed checkouts, not for every busy processor. It cuts false alarms at night.
+table bloat	bloat	software, databases	Dead row versions and empty space left in a table or index after many updates and deletes. Files keep growing and queries slow although the row count is steady.
+table-driven test	data-driven test	software, testing	One test body run over a list of inputs and expected results. Adding a case means adding a line, not copying a test.
+tail latency	high-percentile latency	software, performance, backend, networking, servers	How long the slowest few requests take, such as the worst one in a hundred. It explains why an app feels slow to some people although the average looks fine.
+tail latency amplification		software, performance, backend	When one page needs many back-end calls, the chance that at least one is slow grows, so rare delays become common for users.
+tail-based sampling	tail sampling	software, observability, monitoring	Deciding whether to keep a trace after it has finished, so slow and failed requests are saved while boring ones are dropped.
+taint analysis	taint tracking	software, code quality, security, testing, programming	Following untrusted input through a program to see whether it reaches a dangerous place, such as a database command, without being cleaned.
+telemetry pipeline	observability pipeline	software, observability, monitoring	The path that collects, cleans, filters and forwards logs, metrics and traces. It is where private data is removed and costs are controlled.
+tell, don't ask		software, code quality, refactoring	Asking an object to do the work instead of pulling out its data and deciding elsewhere. It keeps rules next to the data they concern.
+tenant isolation	cross-tenant isolation	software, architecture, security, cloud, databases	The measures that keep one customer's data and load away from another's in a shared system. When they fail, people see someone else's records.
+termination grace period		software, cloud, containers, kubernetes	The time a container gets between the polite stop signal and being killed. Too short, and jobs in progress are cut off.
+test case shrinking	shrinking; test case reduction	software, testing	Automatically cutting a failing input down to the smallest one that still fails, so the cause is easy to see.
+test data builder		software, testing	Helper code that creates valid sample objects with sensible defaults, so each test states only the detail it cares about.
+test fixture		software, testing	The fixed set-up a test needs before it runs, such as sample users or a prepared database, usually shared by several tests.
+test impact analysis	TIA	software, testing	Using a map of which tests touch which code to run only those affected by a change. It turns an hour of checks into minutes.
+test pollution		software, testing	One test leaving data or settings behind that make another fail. The sign is a test that passes alone but fails in the full run.
+test pyramid		software, testing	A guideline to have many small fast tests, fewer that join parts together and very few through the whole app.
+test quarantine		software, testing	Moving unreliable tests out of the blocking set until repaired, so they stop holding up everyone's changes but are not forgotten.
+test sharding	test splitting	software, testing	Dividing a slow test suite across several machines running at once, to get results sooner.
+testing in production	TiP	software, testing	Checking new code carefully in the live system, using switches, small groups and monitoring, because no test copy matches real users and data.
+testing trophy		software, testing	A guideline that puts most effort into integration tests, on the view that they give more confidence for their cost than many tiny tests.
+thin event	notification event	software, architecture, events	An event carrying little more than an id, so receivers fetch the details themselves. Receivers get current data, but many calls back can strain the sender.
+thread dump		software, performance, backend	A snapshot of what every thread in a program is doing. Taken while an app hangs, it shows who is stuck waiting for what.
+thread pool exhaustion	thread pool starvation	software, performance, backend	All worker threads are busy or stuck waiting, so new requests just queue. The app seems frozen while the processor is nearly idle.
+three-phase commit	3PC	software, distributed systems	A longer form of two-phase commit with an extra step, meant to avoid participants waiting forever when the coordinator dies. It can still fail when the network splits.
+throttling	request throttling	software, api, backend	Slowing or refusing requests above an allowed rate to protect a service. Clients see "too many requests" errors or longer waits.
+tied request		software, performance, backend	Queuing the same request on two servers that know about each other, so when one starts work the other cancels its copy. It avoids waiting behind a busy queue.
+timeout budget		software, reliability, operations	The total time a request may take, divided across its calls and retries. It stops nested waits adding up beyond what the caller will accept.
+transaction ID wraparound	XID wraparound	software, databases	A danger in databases with limited transaction numbers: if old rows are not cleaned in time, the counter runs out and the database refuses writes.
+transaction pooling		software, databases	Sharing a few real database connections among many clients by lending one only for each transaction. It cures "too many connections" but breaks session-level features.
+transactional outbox	outbox pattern	software, distributed systems, data engineering, databases, messaging	Saving an outgoing message in the same database transaction as the data change, then sending it afterwards. It stops the database and the message queue disagreeing after a crash.
+trunk-based development		software, version control	Everyone merging small changes into one main branch at least daily, with unfinished work hidden. It avoids huge painful merges.
+tumbling window	fixed window	software, data, streaming, data engineering	Cutting a live stream into fixed back-to-back time blocks, such as each full minute, so every event is counted in exactly one block.
+ubiquitous language		software, architecture, domain-driven design	One shared vocabulary used by both business people and developers, in talk and in code, so nothing is lost in translation.
+ULID	universally unique lexicographically sortable identifier	software, databases	A 26-character unique id that sorts by creation time, handy when several servers must create ids that still list in order.
+under-fetching	underfetching	software, api, backend	An endpoint returning too little, so the app must make several more calls to fill one screen. Loading then feels slow and stepwise.
+universal scalability law	USL	software, performance, backend	A formula for why adding servers or threads helps less and less, and can finally make things slower, because of waiting and coordination.
+USE method		software, observability, monitoring	A checklist for finding a performance bottleneck: for each resource, look at utilisation (how busy), saturation (work waiting) and errors.
+UUIDv7	UUID version 7	software, databases	A unique id that begins with the time, so new rows land together in the index. It avoids the slow inserts that fully random ids cause.
+vectorized execution	vectorised execution	software, databases, performance	Processing values in batches instead of row by row, so the processor works on many at once. It makes large reports and totals much faster.
+vertical slice architecture		software, architecture	Organising code by feature, keeping a feature's screen, logic and data access together, so one change touches one folder instead of five layers.
+virtual node	vnode	software, distributed systems	One of many small slots a physical server owns in a hash ring. Many slots spread data evenly and share a failed server's load among the rest.
+visibility timeout		software, distributed systems	How long a queue hides a message after a worker takes it. If it is shorter than the job, a second worker picks up the same job.
+visual regression testing	screenshot testing; visual diffing	software, testing, web, design	Comparing screenshots before and after a change to find shifted layouts or wrong colours that ordinary tests do not see.
+warm standby		software, reliability, cloud	A smaller copy of the whole system kept running elsewhere, ready to be enlarged if the main site fails. It recovers in minutes, not hours.
+webhook signature verification	webhook signing	software, api, security	Checking a signature on an incoming callback using a shared secret or key, to prove who sent it and that it was not altered.
+white-box monitoring	whitebox monitoring	software, observability, monitoring	Monitoring from inside a program, using its own counters and logs. It can explain a fault and warn before users notice.
+wire compatibility	wire format compatibility	software, api, backend	Whether old and new versions of a program can still read each other's messages over the network, needed when both run during a gradual release.
+workload identity		software, security, cloud	Giving a program its own provable identity so it can reach other services without a stored password or key that could leak.
+write amplification		software, databases, storage	Writing much more to disk than the data that changed, because of indexes, logs and compaction. It wears out drives and caps write speed.
+write-around cache		software, caching, performance	Writing straight to the database and letting the cache fill only on later reads, so data that is rarely read does not crowd it.
+write-behind cache	write-back cache	software, caching, performance	Saving changes to the cache at once and to the database a bit later. Writes feel instant, but a crash can lose the newest ones.
+zero-copy		software, performance, backend	Moving data, such as a file to the network, without copying it between memory areas on the way. It saves processor time on big transfers.

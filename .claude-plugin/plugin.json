@@ -1,0 +1,10 @@
+{
+  "name": "lexpert",
+  "description": "Turns a rough message into the request an expert would write, and teaches you the few terms that matter. Works in any field, with a local word bank of about 379,000 field terms.",
+  "version": "0.0.1",
+  "author": { "name": "aishwaryawambule", "url": "https://github.com/aishwaryawambule" },
+  "homepage": "https://github.com/aishwaryawambule/lexpert",
+  "repository": "https://github.com/aishwaryawambule/lexpert",
+  "license": "MIT",
+  "keywords": ["prompting", "terminology", "jargon", "glossary", "writing"]
+}

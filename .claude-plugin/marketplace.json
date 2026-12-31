@@ -1,0 +1,12 @@
+{
+  "name": "lexpert",
+  "description": "The lexpert skill: rough message in, expert request out.",
+  "owner": { "name": "aishwaryawambule" },
+  "plugins": [
+    {
+      "name": "lexpert",
+      "source": "./",
+      "description": "Turns a rough message into the request an expert would write, and teaches you the few terms that matter."
+    }
+  ]
+}

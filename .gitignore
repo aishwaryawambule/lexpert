@@ -1,0 +1,7 @@
+.raw/
+*.db
+*.db.new
+__pycache__/
+my-words.md
+.DS_Store
+tests/runs/

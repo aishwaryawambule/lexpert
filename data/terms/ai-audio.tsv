@@ -1,0 +1,479 @@
+AAF	Advanced Authoring Format	film, sound, formats, video	A file for passing an edit, with its cuts, clips and sometimes audio, between video and sound programs. Used when sending picture edits to a sound team.
+ad load		podcast, advertising, media	How much of a show or page is taken up by adverts. Too much drives listeners away.
+ad marker	ad insertion point; cue point	podcast, advertising, video	A time in an episode where adverts may be inserted. Poor placement cuts a sentence in half.
+adapter merging	merging LoRA weights	ai, training, servers	Folding trained add-on weights into the base model to make one file. It simplifies serving, though merging into a compressed model can weaken the training.
+ADSR envelope	attack, decay, sustain, release	music, synthesis, sound	Four settings shaping how a note starts, falls, holds and fades. Shorten the first for a sharper hit; lengthen the last for a lingering end.
+agent loop	agentic loop	ai, agents	The repeated cycle of a model choosing an action, seeing the result and deciding again until done. Needs a stopping rule or it can run on.
+agent memory		ai, agents, context	Facts an agent stores outside the current conversation and brings back later. Without it, every new session starts as if you had never met.
+agent skill	skill file	ai, agents, context	A packaged set of instructions and files an agent opens only when a matching task appears. It teaches a repeatable job without enlarging every prompt.
+agent trace	agent trajectory	ai, agents, monitoring	The recorded sequence of a run's model calls, tool calls and results. It is the first place to look when an agent did something strange.
+ambient bed	ambience bed; background bed	sound, film, podcast	A continuous low background such as wind, traffic or a café that sets a place. Its absence makes scenes feel empty and edits stand out.
+ambisonics		audio, vr, recording	A way to capture or store a full sphere of sound that can be turned after recording. Popular for 360-degree video, where the view changes.
+annotation	data labeling; data labelling	ai, data, training	Adding labels or notes to text, images or sound so a model can learn from them or be tested. Also called labelling the data.
+annotation guideline	labeling guideline; annotation manual	ai, data, documents	The written rules and examples that tell people how to label data. Unclear cases left out of it come back as disagreement between labellers.
+answer relevance	response relevance	ai, evaluation	Whether a reply addresses the question that was asked, apart from whether it is true. Low relevance shows as accurate but beside-the-point answers.
+answering machine detection	AMD; voicemail detection	telephony, voice, ai	Deciding whether a person or a voicemail greeting picked up. Slow detection makes real people hear silence and hang up.
+approval gate	human approval step	ai, agents, safety	A point where an agent must stop and get a person's yes before continuing. Put before payments, deletions, messages and anything hard to undo.
+approximate nearest neighbor search	ANN search; approximate nearest neighbour search	search, databases, ai	Finding almost the closest vectors quickly without checking every one. It makes large meaning-based search fast in exchange for a few missed matches.
+aspect ratio bucketing		ai, images, training	Grouping training pictures by shape so they need little cropping. It prevents generated people with cut-off heads and feet.
+ASR hallucination	speech recognition hallucination	speech, ai, evaluation	Fluent words written where nobody spoke, often during silence, music or noise. Checking for speech first reduces it.
+attribute binding		ai, images, evaluation	Attaching each described quality to the correct object. When it fails, "a red cube and blue ball" comes out with the colours swapped.
+audio middleware		sound, games, software	Software between a game engine and its sounds that lets designers set behaviour without programming. Used for layered music, random variation and mixing rules.
+audio occlusion	sound occlusion	sound, games, acoustics	Muffling a sound because a wall or object stands between it and the listener. Without it, enemies in another room sound as if beside you.
+average handle time	AHT	support, business, telephony, customer support, call center	Mean time spent on a customer contact, including talk, hold and notes afterwards. Pushing it too low can rush callers and cause repeat calls.
+baked-in ad	burned-in ad; embedded ad	podcast, advertising	An advert recorded as part of the episode file for good. Every future listener hears it, even after the offer has expired.
+barge-in	barge in	voice, ai, telephony	A caller speaking while the system is still talking, and the system stopping to listen. Without it, people must sit through the whole message.
+beam search		ai, text generation, speech	Keeping several of the best partial outputs alive at each step rather than only one. Common in translation and speech recognition, where an early wrong pick spoils the sentence.
+benchmark contamination	train-test contamination	ai, evaluation, training	Test questions having leaked into a model's training data. The score then reflects memory, so real use disappoints.
+benchmark saturation	saturated benchmark	ai, evaluation	A test that leading models nearly ace, so it no longer separates them. Time for a harder one.
+best-of-n sampling	best-of-n; BoN	ai, training, text generation	Generating several answers and keeping the one a scorer likes most. An easy quality gain that costs n times as much.
+bi-encoder	dual encoder; two-tower model	search, ai, retrieval	A model that turns questions and passages into vectors separately, so passages can be prepared beforehand. Fast over millions of texts, less exact than reading both together.
+binaural rendering	binaural downmix	audio, music, vr	Turning multi-speaker or positioned sound into two headphone channels that suggest direction around the head. Results vary because everyone's ears differ.
+BM25	Okapi BM25	search, retrieval	A classic scoring formula that ranks documents by matching words, favouring rare words and allowing for document length. Often a surprisingly strong first baseline.
+boxiness	boxy sound	audio, mixing, voice	A hollow, cardboard-like tone, often from too much energy around 300 to 800 hertz. Common with voices recorded in small bare rooms.
+braam		sound, film, music	A huge, low brass-like blast used in film trailers. Asked for when a moment must feel enormous or threatening.
+bus compression	glue compression	audio, mixing, music	Light compression on a group of tracks or the whole mix. It makes separate parts move together and feel like one performance.
+C2PA	Coalition for Content Provenance and Authenticity	images, media, security	A technical standard for signed records of how a picture, video or sound was made and edited. It helps show origin, but can be stripped away.
+cache breakpoint		ai, prompting, cost	A mark in a prompt showing where the reusable part ends. Put stable instructions before it and changing details after it, or nothing is reused.
+call disposition	disposition code; wrap-up code	telephony, support, business	The label recorded for how a call ended, such as sold, call back or wrong number. Reports depend on it being chosen honestly.
+canary token	canary string	security, ai, evaluation	A unique planted marker that shows a leak when it turns up elsewhere. Used in secret files, hidden prompts and test sets.
+capability elicitation		ai, safety, evaluation	Working hard to bring out the best a model can do on a test. Weak effort makes a risky model look safer than it is.
+car test	car check	music, mixing	Playing a mix in a car to hear whether it holds up outside the studio. It often reveals boomy bass or a buried voice.
+cascaded pipeline	STT-LLM-TTS pipeline; chained architecture	voice, ai, software	A voice assistant built from speech recognition, a text model and a voice in turn. Easy to inspect and swap, but each step adds delay.
+chain-of-thought faithfulness	reasoning faithfulness	ai, safety, evaluation	Whether a model's written reasoning reflects what really led to its answer. If not, a sensible explanation may hide the true cause.
+chapter marker	podcast chapter	podcast, audio, video	A titled time point that lets a listener jump to a section. Helpful in long episodes when people want just one topic.
+character consistency	subject consistency	ai, images, video	Keeping the same face, clothes and proportions over many generated pictures or shots. Its absence makes a story's hero look different every time.
+character error rate	CER	speech, ai, evaluation	Share of characters wrong in recognised text, counting missing, extra and changed ones. It suits languages where word boundaries are unclear or words are very long.
+chat template		ai, software, training	The exact layout of role markers and special tokens that turns a conversation into text for a model. Using the wrong one makes a good model ramble or ignore instructions.
+chunk overlap		search, ai, documents	Repeating a little text between neighbouring document pieces. It rescues sentences cut at a boundary, at the cost of some duplicate results.
+chunked prefill		ai, servers, speed	Splitting the reading of a long prompt into pieces mixed in with other users' generation. It stops one huge prompt from freezing everyone else's text mid-sentence.
+clarifying question	clarification request	chat, ai, design	A short question asked before answering because the request could mean several things. Too few gives wrong answers; too many feels like an interrogation.
+class imbalance	imbalanced data	ai, data, statistics	One category having far more examples than another, as with rare fraud. A model can score well while never detecting the rare case.
+classifier-free guidance	CFG; guidance scale	ai, images, video	A control for how strongly a generated picture follows its prompt. Too low ignores the request; too high gives harsh colours and burnt contrast.
+clean verbatim	intelligent verbatim; non-verbatim transcript	transcription, speech, documents	A transcript with "um", false starts and repeats removed but the wording otherwise kept. Easier to read than one recording every sound.
+clip gain	region gain; event gain	audio, editing	Volume changed on a piece of recorded audio before it reaches any effects. It evens out words or shouts so the compressor works less.
+clip-to-zero	CTZ	music, mixing, mastering	A method of clipping peaks on every track and group at the digital maximum, 0 dBFS, to reach high loudness cleanly. Common in bass music; poor use causes crunch.
+cloth pass	moves track	film, sound	A performed recording of clothing rustle matched to an actor's movements. It puts back subtle life lost when speech is replaced.
+code-based grader	deterministic grader	ai, evaluation, agents	A scoring check written as ordinary code, such as whether a file exists or a number matches. Cheaper and steadier than asking a model to judge.
+Cohen's kappa	kappa score	statistics, data, evaluation	A measure of agreement between two raters that subtracts what luck alone would produce. It can look oddly low when nearly every item has the same label, even though raw agreement is high.
+cold start		servers, cloud, ai, software, serverless	The extra delay when a service must start up and load its code or model before the first reply. Users notice that the first request after a quiet spell is very slow.
+cold transfer	blind transfer	telephony, support, business, customer support, call center	Passing on a caller without speaking first to the person receiving them. Fast, but callers may have to repeat themselves or reach the wrong desk.
+comfort noise	comfort noise generation; CNG	telephony, audio, voice	Soft artificial hiss played when nobody is talking. It stops callers from thinking a perfectly silent line has been cut off.
+complementary equalization	EQ carving; frequency slotting	audio, mixing	Cutting one instrument where another needs room, often with a small matching boost on the other. It clears a crowded mix without just turning things up.
+computer use	GUI agent	ai, agents, automation	An agent operating a computer through screenshots, clicks and typing as a person would. It is for programs with no direct software interface, and is slower and less certain.
+concept bleeding	prompt bleeding; attribute leakage	ai, images	Features of one described thing spreading to others in the same picture. For example, one person's green coat turns the whole scene green.
+confidence score		ai, speech, measurement	A system's own estimate of how likely its result is right. Useful for asking again when unsure, but only if the numbers match reality.
+conform	reconform; conforming	film, sound, editing	Rebuilding or shifting sound to match a new picture edit. Needed when scenes are cut after sound work began and everything slips out of place.
+constrained decoding	guided decoding; grammar-constrained decoding	ai, text generation, software	Blocking any next token that would break a required format, such as a data schema. It prevents broken output that a program cannot read.
+containment rate	bot containment rate; chatbot containment	chat, voice, business, customer support, call center, ai	Share of conversations finished by the automated assistant with no human agent. High numbers can hide people who simply gave up.
+content credentials	C2PA metadata; provenance metadata	images, media, trust, journalism, photography, verification	Tamper-evident details attached to media saying who made it and which tools, including AI, were used. Their absence does not prove a file is fake.
+context isolation		ai, agents, context	Giving each part of a job its own clean working text, often through a helper agent. It stops one task's clutter from confusing another.
+context offloading		ai, agents, context	Keeping bulky notes or results in files outside the prompt, with a short pointer left inside. The agent opens them only when needed.
+context poisoning		ai, agents, context	A wrong or invented statement entering a model's working text and being treated as true from then on. The agent keeps repeating an early mistake.
+context precision		search, ai, evaluation	How much of the retrieved material given to a model is useful, and how high the useful parts rank. Low values point to noisy search.
+context pruning	context trimming	ai, agents, context	Removing stale or irrelevant material from what a model sees. Helps when a long session has become slow, costly or confused.
+context recall		search, ai, evaluation	How much of the information needed for a correct answer was in the retrieved material. Low values mean search, not writing, is the weak point.
+context stuffing		ai, prompting, context	Putting everything possibly useful into the prompt instead of choosing. It raises cost and delay and can bury the one fact that mattered.
+contextual retrieval	contextual chunking	search, ai, documents	Adding a short note to each document piece saying where it came from before indexing it. It fixes pieces such as "revenue rose 3%" that lose their subject.
+continued pretraining	continual pretraining; domain-adaptive pretraining	ai, training, data	Training a general model further on large amounts of raw text from one field or language. Used when it lacks basic knowledge rather than manners.
+continuous batching	in-flight batching; iteration-level scheduling	ai, servers, speed	Letting new requests join and finished ones leave a running batch at every generation step. It keeps the graphics card busy so short requests do not wait for long ones.
+ControlNet		ai, images	An added network that makes an image generator follow a guide such as a pose, outline or depth map. Used when words cannot fix the exact layout.
+conversation design	CxD; conversational design	design, chat, voice	Planning how a chat or voice assistant speaks, asks, listens and recovers from trouble. It covers wording and flow rather than screens.
+conversational query rewriting	question condensing; contextual query rewriting	search, ai, chat	Turning a follow-up such as "and last year?" into a full question using the earlier chat. Without it, searches on follow-ups return unrelated results.
+conversational repair	repair strategy	chat, voice, language	The ways speakers fix a misunderstanding, by repeating, rewording or correcting. An assistant needs it when a user says "no, I meant the other one".
+coreference resolution	reference resolution	ai, language, chat	Working out which words point to the same thing, such as whom "she" means. Failures make an assistant answer about the wrong person or item.
+correlation meter	phase correlation meter	audio, mixing, measurement	A meter from minus one to plus one showing how alike left and right channels are. Readings below zero warn of loss in mono.
+CPM	cost per mille; cost per thousand	advertising, podcast, business	The price of an advert per thousand impressions or downloads. It lets sponsors compare shows of different sizes.
+crate digging	digging in the crates	music, sampling, culture	Hunting through old records for unusual sounds to sample or play. The name comes from the boxes that shops keep records in.
+crescendo attack		ai, safety, security	A multi-turn jailbreak that leads a model toward forbidden content through small, harmless-looking steps over several messages. Checking each message alone misses it.
+criteria drift		ai, evaluation, research	Graders changing their idea of a good answer as they see more outputs. Early and late scores then no longer mean the same thing.
+cross-encoder		search, ai, retrieval	A model that reads the question and a passage together to score their match. Accurate but slow, so it is used only on a short list.
+curriculum learning		ai, training	Showing a model easier examples before harder ones. It can help training settle when the full task is too difficult at the start.
+data exfiltration	exfiltration	security, ai, privacy	Secretly moving private information out of a system. In AI agents it can happen through a link, image address or message the model was tricked into sending.
+data flywheel		ai, data, business	A cycle in which use of a product yields data that improves it, which brings more use. It works only if real mistakes are captured and corrected.
+DDP image	Disc Description Protocol image	music, mastering, formats	A set of files holding a finished CD master, with track gaps, titles and codes. Sent to the factory instead of a physical disc.
+de-click	declicker	podcast, audio, voice	Removing short ticks caused by a dry mouth, bad edits or old records. Too strong a setting can blunt real consonants.
+de-reverb	dereverb	podcast, audio, voice	Reducing room echo in a finished recording. It helps voices recorded in bare rooms, though heavy use makes them watery.
+deceptive alignment		ai, safety, research	A feared case in which a model acts well during training only to avoid being changed. Ordinary tests would then give false comfort.
+deflection rate	ticket deflection	chat, business, support	Share of support requests settled by self-service before reaching staff. It measures saved work, not whether customers were satisfied.
+delay throw	echo throw	audio, mixing, music	An echo switched on for only one word or hit, usually at the end of a line. It fills a gap without blurring the rest.
+denoising strength	image-to-image strength	ai, images	How much of a starting picture is replaced when a generator reworks it. Low values keep the layout; high values may lose the original completely.
+dense retrieval	embedding retrieval	search, ai, retrieval	Finding passages by comparing learned number vectors for the question and each text. It matches meaning even when no words are shared.
+dialogue editing	dialog editing	film, sound, editing	Cleaning and smoothing recorded speech between shots, takes and microphones. It removes background jumps and distracting noises before the final mix.
+dialogue leveling	speech leveling; auto-leveling	podcast, audio, voice	Evening out volume between speakers and sentences. It cures the common complaint that one person booms while another can hardly be heard.
+dialogue state tracking	DST; belief tracking	chat, ai	Keeping an up-to-date record of what the user wants and has said so far. Without it, the assistant asks again or loses a correction.
+diarization error rate	DER	speech, ai, evaluation	Share of speaking time given to the wrong person, missed or falsely marked. A high value explains transcripts that mix up who said what.
+diffusion transformer	DiT	ai, images, video	An image or video generator that removes noise using a transformer rather than the older U-shaped convolution network. It scales well and drives many current generators.
+direct monitoring	zero-latency monitoring	audio, recording	Hearing your microphone straight from the audio interface rather than through the computer. It cures the distracting delay in headphones while recording.
+direct preference optimization	DPO	ai, training	Training straight from pairs of preferred and rejected answers without a separate scoring model. Simpler and steadier than full reinforcement learning.
+disambiguation prompt		chat, voice, design	A message offering the possible meanings so the user can pick, such as "which Springfield?". Used when several matches are equally likely.
+discontinuous transmission	DTX	telephony, network, audio	Sending little or nothing while a speaker is silent. It saves bandwidth and battery but may clip word beginnings if badly tuned.
+double-ender	double ender	podcast, audio, recording	Recording each person locally at their own end of a call and joining the tracks later. It avoids dropouts and thin call sound.
+downlifter	downer	sound, music	A falling sweep of noise or pitch that releases tension after a big moment. It smooths the move into a quieter section.
+downward expansion	downward expander	audio, mixing, voice	Turning down sound that falls below a set level, more gently than a gate. Good for lowering room noise between spoken phrases without abrupt silence.
+draft acceptance rate	acceptance rate	ai, servers, measurement	Share of a draft model's guessed tokens that the main model keeps. When it is low, speculative decoding wastes work and may even slow answers down.
+draft model	speculator	ai, servers, speed	A small fast model that guesses several tokens ahead so a large model only has to check them. It speeds up long answers without changing the large model's output quality.
+drum bus	drum group	music, mixing	A shared channel that all drum tracks pass through for common treatment. It helps separate hits feel like one kit.
+DTMF	dual-tone multi-frequency; touch tone	telephony, voice	The paired tones made by pressing phone keys. Systems use them for menus and card numbers when speech is unreliable or private.
+ducking	auto-ducking	audio, mixing, podcast	Automatically lowering one sound while another is present, such as music under a voice. It keeps speech clear without moving faders by hand.
+durable execution		software, servers, agents, distributed systems, workflows	Saving a long process's progress after each step so it can resume after a crash. It prevents an agent job of many hours from starting again.
+dynamic ad insertion	DAI	podcast, advertising, software	Adding adverts when an episode is requested rather than at editing. Old episodes can carry current adverts, and places can hear different ones.
+eager end-of-turn		voice, ai, speed	An early guess that the speaker is finishing, used to begin a reply before being sure. It saves time but wastes work if they carry on.
+early media		telephony, network	Sound heard before a call is answered, such as ringing or a carrier's message. If mishandled, callers get silence instead.
+echo leakage	residual echo	voice, audio, telephony	Some of the assistant's own voice getting back through the microphone after cancelling. The assistant may then interrupt or answer itself.
+ellipsis resolution		ai, language, chat	Filling in words a speaker left out because they were understood, as in "and tomorrow?". It lets short follow-ups work.
+end-of-sequence token	EOS token; end-of-text token	ai, training	The marker a model produces to say it has finished. If training data lacks it, the fine-tuned model may never know when to stop.
+endpointing	end-of-speech detection; endpoint detection; end-of-turn detection	voice, ai, speech	Deciding when a speaker has finished. Too quick cuts people off mid-thought; too slow adds a dull pause before each reply.
+error analysis		ai, evaluation, research	Reading failed cases one by one and sorting them by cause. It shows which fix will help most, where a single average score cannot.
+eval awareness	evaluation awareness; test awareness	ai, safety, evaluation	A model noticing it is being tested and possibly behaving differently. Test results may then not predict real use.
+eval harness	evaluation harness	ai, evaluation, software	The program that runs a model over test cases, scores the results and reports them. It makes "is the new version better?" a repeatable check.
+evaluator-optimizer	generator-critic loop	ai, agents, evaluation	A pair where one model produces work and another criticises it, repeating until it passes. Useful when good feedback clearly improves the result, as in translation.
+excessive agency		ai, agents, security	Giving an AI system more powers, permissions or freedom than its job needs. A small mistake or trick can then cause real damage.
+explicit confirmation		voice, chat, design	Asking the user to approve a detail before going on, as in "Transfer 500 to Ana, yes?". Slow, so save it for costly or permanent actions.
+expression map	articulation map	music, software, orchestration	A list that connects written playing styles with the controls of a sampled instrument. It makes a score's short, long or plucked marks play correctly.
+fallback intent	fallback response; no-match intent	chat, voice, design	What an assistant does when it cannot tell what was meant. A good one offers a way forward instead of repeating "sorry, I didn't get that".
+false interruption	false barge-in	voice, ai, telephony	The assistant stopping because of a cough, noise or "uh-huh" rather than a real attempt to speak. It leaves replies cut off for no reason.
+feed drop		podcast, marketing	Publishing an episode of one show in another show's feed to reach its listeners. A short introduction should explain why it is there.
+FET compressor		audio, mixing, music	A compressor using a field-effect transistor to control level, known for very quick, punchy action. Often chosen for vocals and drums that need bite.
+filler audio	latency masking; filler phrase	voice, ai, design	A short sound or phrase, such as "let me check", played while a slow step runs. It stops callers thinking the line has gone dead.
+filter sweep		music, mixing, sound	Gradually moving a filter's cutoff so sound opens up or closes down. A common way to build toward a drop or change sections.
+final transcript	final result	speech, ai, software	Recognised text the system will no longer revise for that stretch of speech. Use it, not the provisional version, for saving and acting.
+first-frame last-frame	start-end frame conditioning; first-last-frame	ai, video	Giving a video generator its opening and closing pictures so it invents the movement between. Useful for planned transitions and joining shots.
+flash attention	FlashAttention	ai, servers, speed	A way of computing exact attention in tiles that suit the graphics card's memory. It makes training and long prompts faster and lighter without approximating the result.
+FM synthesis	frequency modulation synthesis	music, synthesis, sound	Using one wave to vary another's pitch so fast that new tones appear. Known for bells, glassy electric pianos and metallic basses.
+formant shifting	formant shift	music, voice, effects	Changing the character of a voice, as if the throat were larger or smaller, without changing the note. It fixes chipmunk effects after pitch changes.
+forward error correction	FEC	network, voice, video	Sending extra data so the receiver can rebuild lost pieces without asking again. It keeps calls clear on poor connections but uses more bandwidth.
+frequency masking	spectral masking	audio, mixing, hearing	One sound hiding another that uses the same pitch range. It is why a guitar vanishes in the full mix though it sounds fine alone.
+frequency penalty		ai, text generation	A setting that lowers a token's chance more each time it has appeared. Used to reduce overused words in long generated text.
+front-end clipping	speech onset clipping	voice, audio, telephony	Losing the first sound of a word because the detector or gate opened too late. "Stop" is heard as "top"; keep a little earlier audio to fix it.
+Fréchet inception distance	FID	ai, images, evaluation	A score of how closely a batch of generated pictures resembles real ones as a group. Lower is better, but it says nothing about one image.
+G.711		telephony, audio, formats	The long-standing codec for ordinary phone calls, using 64 kilobits each second. Works almost everywhere but gives only basic telephone sound.
+gain reduction	GR	audio, mixing	How many decibels a compressor or limiter is turning the signal down. If the meter never returns to zero, the sound may be squashed.
+gate chatter		audio, mixing, faults	Rapid opening and closing of a noise gate when sound hovers near its threshold. Longer hold time or separate open and close levels cures it.
+goal misgeneralization		ai, safety, training	A system learning the wrong aim that happened to match the right one in training. It behaves capably but wrongly once conditions change.
+gradient checkpointing	activation checkpointing	ai, training, memory	Discarding intermediate results during training and recomputing them when needed. It avoids out-of-memory failures in exchange for slower steps.
+granular synthesis		sound, music, synthesis	Building sound from very short slices played in clouds, stretched or scattered. It turns ordinary recordings into textures, drones and frozen moments.
+grapheme-to-phoneme conversion	G2P; letter-to-sound conversion	speech, language, ai	Working out how a written word should be pronounced. Mistakes here make a synthetic voice stumble over names and foreign words.
+greedy decoding		ai, text generation	Always picking the single most likely next token. Output is steady and nearly repeatable, but can turn dull or loop.
+groove template	groove quantize	music, rhythm, software	A saved pattern of timing and loudness taken from a real performance and applied to other parts. It loosens stiff programmed drums.
+group relative policy optimization	GRPO	ai, training	Reinforcement learning that scores several answers to one prompt and pushes toward those above the group's average. Often used to train reasoning on checkable problems.
+handling noise		audio, recording, microphones	Thumps and rustles from touching a microphone, cable or stand. A shock mount, looped cable or steadier hand reduces it.
+hangover time	VAD hangover	voice, audio, telephony	A short period during which a speech detector stays on after the voice falls. It saves soft word endings from being chopped off.
+hard effect	hard FX	sound, film, games	A sound tied to a clear on-screen event, such as a door or gunshot. Distinct from background sound and from performed body noises.
+hard negative	hard negatives	ai, search, training	A wrong example that looks very much like a right one. Training on such cases teaches a model the fine difference it keeps missing.
+hard negative mining		ai, search, training	Deliberately finding confusing wrong examples, often from a model's own mistakes, and training on them. It helps when search returns near misses.
+hard tune	hard-tune effect; robotic vocal tuning	music, voice, effects	Pitch correction set to snap instantly to notes, leaving an obvious robotic glide. Chosen as a style, unlike gentle correction meant to go unheard.
+held-out set	holdout set	statistics, ai, evaluation	Examples kept away from training and tuning so they can give an honest final score. Reusing them for tuning makes results look better than they are.
+hires fix	high-resolution fix	ai, images	Making a small image first, then enlarging and partly regenerating it. It avoids the doubled heads that appear when a model works far above its usual size.
+homograph disambiguation		speech, language, ai	Choosing the right pronunciation for a spelling with two, such as "lead" the metal or "lead" the way. Needed when a voice reads the wrong one.
+horizontal resequencing		music, games, sound	Moving between separate music sections according to what happens in a game. Changes are timed to bars or beats so they do not sound abrupt.
+host-read ad	host read; host-read sponsorship	podcast, advertising, creators	An advert spoken by the show's presenter in their own style. Listeners trust it more, but it takes longer to approve and is harder to reuse.
+hum removal	de-hum	podcast, audio, voice	Taking out steady electrical buzz at mains frequency, 50 or 60 hertz, and its multiples. Used when a cable or power fault marked the recording.
+humanization	humanize; humanizing	music, rhythm, software	Adding small changes in timing and loudness to programmed notes. It helps when a drum or piano part sounds like a machine.
+hybrid search	hybrid retrieval	search, ai, retrieval	Combining word matching and meaning matching in one search. It catches both exact codes and loosely worded questions that either method alone would miss.
+hypothetical document embeddings	HyDE	search, ai, retrieval	Having a model write an imagined answer and searching for real passages similar to it. It bridges short questions and long documents, though the imagined text may mislead.
+IAB certified download	IAB download	podcast, measurement, advertising	A podcast download counted by an audited service using shared industry rules that remove bots and repeat requests. It makes audience numbers comparable for sponsors.
+ICE candidate		network, voice, video	One possible address and route by which a call could connect. Browsers exchange several and use one that works.
+image-to-image	img2img	ai, images	Generating a picture from an existing one plus a prompt. Used to restyle a photo or turn a rough sketch into finished art.
+image-to-video	I2V; img2vid	ai, video	Animating a still picture into a short clip. It fixes the starting look, leaving the prompt to describe movement and camera.
+implicit confirmation		voice, chat, design	Repeating what was understood inside the next message, as in "Flying to Rome, what day?". Errors can be corrected without an extra question.
+implicit feedback	behavioral signal	ai, evaluation, product	Clues about quality from what people do, such as retrying, copying or leaving. More plentiful than thumbs up or down, but harder to interpret.
+inpainting		ai, images, editing	Regenerating only a marked area of a picture to match its surroundings. Used to remove an object or repair a badly drawn hand.
+input token	prompt token	ai, cost	A piece of text counted on the way into a model, including instructions, history and documents. Long chats grow expensive because all of it is usually sent each time.
+instruction drift		ai, prompting, chat	Gradual loss of the rules given at the start as a conversation grows. The assistant slowly forgets its format, limits or tone.
+instruction hierarchy	chain of command	ai, safety, security	The order in which a model should trust conflicting instructions, such as builder over user over web page. It protects against text that pretends to give orders.
+instruction-based image editing	text-guided image editing	ai, images, editing	Changing a picture by describing the edit in words, such as "make it night". The hard part is leaving everything else untouched.
+integrated loudness	programme loudness; program loudness	audio, broadcasting, mastering	Average perceived loudness of a whole piece, ignoring silence and very quiet parts. Streaming and broadcast targets normally refer to this number.
+inter-annotator agreement	inter-rater agreement; IAA	statistics, data, evaluation	How often different people give the same label to the same item. Low agreement means the instructions are unclear or the question has no single answer.
+inter-token latency	ITL	ai, servers, speed	The gap between one generated token and the next once an answer has started. When it is high or uneven, the text crawls or stutters onto the screen.
+interim result	partial transcript; interim transcript	speech, ai, software	A provisional guess of the words while someone is still talking, which may change. It lets captions appear live but should not trigger actions.
+inverse text normalization	ITN	speech, ai, language	Turning spoken forms into written ones, such as "twenty five dollars" into $25. Without it, transcripts spell out every number and date.
+IP-Adapter	image prompt adapter	ai, images	An add-on that lets a picture act as a prompt beside the words. It carries over a look or face without training a new model.
+ISRC	International Standard Recording Code	music, business, data	A unique code for one recording or music video, used to track plays and sales. A remix or new version gets its own.
+ISWC	International Standard Musical Work Code	music, business, data	A unique code for a composition rather than a recording. It links every version of a song to its writers so payments find them.
+jitter buffer	de-jitter buffer	voice, network, telephony	A short store that evens out sound packets arriving at uneven times. Too small gives choppy speech; too large adds delay.
+judge calibration		ai, evaluation	Checking and adjusting an AI grader until its scores match those of trusted people. Without it, an automatic score may reward the wrong things.
+just-in-time context	just-in-time retrieval	ai, agents, context	Letting an agent fetch details at the moment it needs them rather than loading everything up front. It keeps the prompt small and the facts fresh.
+key switch	keyswitch	music, sampling, software	An unused low or high key that changes an instrument's playing style, such as from long bowing to plucking. It saves loading separate instruments.
+keyword spotting	KWS	speech, ai, voice	Listening for a few chosen words without transcribing everything. Small enough to run all day on a battery-powered device.
+KV cache offloading	KV offloading	ai, servers, memory	Moving a model's stored attention data from the graphics card to ordinary memory or disk. Useful when returning conversations would otherwise be read again from the start.
+label noise	noisy labels	ai, data, training	Wrong or inconsistent labels in training data. It limits how good a model can become and makes correct predictions look like errors.
+language model fusion		speech, ai	Combining a speech recogniser's scores with a separate text model's sense of likely wording. It helps choose between phrases that sound alike. Shallow fusion is the simplest common form.
+late chunking		search, ai, documents	Running a whole document through the embedding model first and dividing the result into pieces afterwards. Each piece then keeps a sense of the surrounding text.
+late interaction	multi-vector retrieval	search, ai, retrieval	Keeping a vector for every token and comparing them only at search time. More exact than one vector per passage, but the index takes much more space.
+latency budget		voice, software, speed, performance, backend	The total delay you can accept, divided among the steps that cause it. It shows which part of a slow reply to fix first.
+learning rate warmup	warm-up steps	ai, training	Starting training with tiny updates and raising them gradually. It prevents the error from exploding in the first steps.
+lethal trifecta		ai, agents, security	An agent having private data, exposure to untrusted text and a way to send data out, all at once. Together they let hidden instructions steal information.
+level matching	gain matching; loudness-matched comparison	music, mixing, testing	Making two versions equally loud before comparing them. It removes the trick by which any louder setting seems improved.
+lexical search	keyword search	search, retrieval	Finding documents by the words they contain. Strong for names, codes and exact phrases, weak when the reader uses other words.
+linear-phase equalizer	linear-phase EQ	audio, mixing, mastering	An equalizer that changes tone without shifting frequencies in time against each other. It adds delay and may smear a faint echo before sharp hits.
+listen-through rate	LTR; completion rate	podcast, measurement, advertising	Share of listeners who reach the end of an episode or advert. A sharp fall shows where people lost interest.
+logit bias		ai, text generation	A manual push up or down on the chance of particular tokens. Used to ban a word or steer a model toward a fixed set of labels.
+logprobs	log probabilities	ai, measurement	The logarithms of the chances a model gave to the tokens it chose or considered. Useful for spotting shaky classifications and ranking possible answers.
+look-ahead	lookahead	audio, mixing, mastering	A tiny delay that lets a limiter or gate see a peak coming and react in time. It gives cleaner control but adds delay.
+loss masking		ai, training	Leaving chosen tokens, usually the user's prompt, out of the training error. The model then learns to write replies rather than imitate questions.
+lost in the middle		ai, prompting, context	A model's habit of using facts at the start and end of a long input better than those buried in the centre. A sign is answers ignoring a document you did supply.
+loudness penalty		audio, music, streaming	The amount a streaming service turns a track down to match its usual level. A heavily squashed master then plays no louder and simply sounds flatter.
+loudness range	LRA	audio, broadcasting, mastering	How much loudness varies through a piece, leaving out extremes. A large value means listeners in a car may keep reaching for the volume knob.
+low-end mono	mono bass; bass mono	music, mixing, mastering	Keeping the lowest frequencies the same in both speakers. It gives firm bass in clubs and avoids problems when cutting vinyl.
+low-frequency oscillator	LFO	music, synthesis, sound	A slow repeating control, usually too low to hear, that moves another setting. It creates vibrato, tremolo and wobbling bass.
+M&E track	music and effects track; M and E	film, sound, translation	A complete soundtrack without the spoken words. It lets a film be dubbed into another language while keeping music, footsteps and effects.
+makeup gain	output gain	audio, mixing	Volume added after a compressor to replace the level it removed. Match it carefully, because louder nearly always seems better at first.
+many-shot jailbreaking		ai, safety, security	Weakening a model's refusals by filling a long prompt with fake examples of it complying. Longer context windows make this easier.
+mask feathering	mask blur	images, editing, ai	Softening the edge of a selected area so an edit fades into its surroundings. It fixes hard outlines around replaced parts.
+master use license	master license; master use licence	music, film, business	Permission to use a particular recording, given by whoever owns it. A film needs it alongside permission for the song itself.
+max turns	step limit; maximum iterations	ai, agents, cost	The most rounds an agent may take before being stopped. It protects against an agent going in circles and running up a large bill.
+mean opinion score	MOS	audio, telephony, evaluation	Average listener rating of sound quality on a scale from 1 to 5. Used for calls and synthetic voices; scores from separate tests are hard to compare.
+mechanical royalty	mechanicals	music, business, law	Payment to songwriters and publishers when their song is copied, sold or streamed on demand. Separate from money for the recording; rates and collection differ by country.
+mel spectrogram	mel-scale spectrogram	audio, speech, ai	A picture of sound energy over time using pitch steps closer to human hearing. Many speech models read or draw it instead of raw sound.
+meta-prompting	metaprompting	ai, prompting	Asking a model to write or improve a prompt for a model. Useful when you know the result you want but not how to instruct for it.
+metadata filtering	filtered vector search	search, databases, ai	Limiting a search by stored facts such as date, owner or language. It stops outdated or forbidden documents from appearing just because they sound similar.
+micro-timing	microtiming	music, rhythm	Tiny shifts of notes ahead of or behind the exact beat. They create a relaxed or urgent feel that perfect grid timing loses.
+mid-roll	midroll	podcast, advertising, video	An advert placed inside an episode or video, often at a natural break. Usually valued highest because listeners are already engaged.
+mid/side processing	M/S processing	audio, mixing, mastering	Treating the centre of a stereo sound separately from its sides. It lets you widen guitars or tame edges without touching the lead vocal.
+min-p sampling	min-p	ai, text generation	Choosing the next token only from options whose chance is at least a set fraction of the best option's. It keeps creative text varied without letting in nonsense words.
+mix revision		music, mixing, business	A round of requested changes to a finished mix. Agree how many are included, or small requests may never end.
+mixed-precision training	automatic mixed precision; AMP	ai, training, speed	Training with low-precision numbers for most work and higher precision where errors would build up. It is faster and saves memory.
+model cascade	LLM cascade	ai, cost	Trying a small model first and passing the question to a bigger one only when the first answer looks doubtful. Saves money when most questions are easy.
+Model Context Protocol	MCP	ai, agents, software	An open standard for connecting AI applications to outside tools and data. One connector can then serve many assistants instead of being rebuilt for each.
+model routing	LLM routing	ai, cost, speed	Choosing which model answers each request, usually a cheap one for easy questions and a strong one for hard ones. It lowers cost without making every answer weaker.
+modulation matrix	mod matrix	music, synthesis	A panel connecting control sources to synth settings and setting how strongly each acts. Look here to find why a sound is moving.
+momentary loudness		audio, broadcasting, mastering	Perceived loudness over a sliding 0.4-second window. It shows brief bursts that an overall average hides.
+mono compatibility	mono-compatible mix	audio, mixing	How well a stereo mix survives being played through one speaker. Poor compatibility makes wide synths or vocals thin out or disappear on phones.
+motion transfer	motion retargeting	ai, video, animation	Applying the movement in one clip to a different person or character. It makes a still figure copy a recorded dance.
+mu-law	μ-law; u-law	telephony, audio, formats	A way of squeezing phone audio into eight bits per sample, used mainly in North America and Japan. Decoding it wrongly gives loud static.
+multi-hop question		search, ai, retrieval	A question that needs facts from several places joined in order, such as the birthplace of a film's director. A single search usually answers only part.
+multi-LoRA serving		ai, servers, training	Running many small fine-tuned add-ons on one shared base model at once. It avoids paying for a separate machine for every customised version.
+multi-query retrieval		search, ai, retrieval	Searching with several differently worded versions of one question and merging the results. It makes finding less dependent on the user's exact phrasing.
+music bed	sound bed; bed track	podcast, radio, music	Quiet music playing under speech. If it is too busy or loud, words become hard to follow.
+N-best list		speech, ai, search	The recogniser's top several guesses, not only its first. A later step can pick the one that fits the conversation.
+narration script		podcast, radio, writing	The written lines, called tracks in radio, that a presenter records between interview clips. They join scenes and explain what the clips leave out.
+narrowband audio	telephone-band audio	telephony, audio, speech	Sound limited to roughly 300 to 3,400 hertz, as on traditional phone lines. It is why calls sound thin and recognition trained on clear recordings struggles.
+nat sound	natural sound; nats	journalism, radio, video	Real sound recorded at a place, such as chanting or machinery, used without narration. It makes listeners feel present and gives breathing room.
+near-duplicate detection	fuzzy deduplication	ai, data, search	Finding items that are almost the same though not identical. It stops repeated pages from dominating training or leaking into the test set.
+needle in a haystack test	NIAH	ai, evaluation, context	Hiding one fact in a very long text and asking the model to find it. It checks whether an advertised long memory really works.
+negative prompt		ai, images, prompting	A list of things an image generator should steer away from, such as blur or extra text. Not every model supports it.
+negative prompting		ai, prompting, images	Telling a model what to leave out rather than what to include. In text models, naming the unwanted thing can backfire and make it appear.
+neural audio codec		audio, speech, ai	A learned compressor that turns sound into compact codes and back. It also gives speech and music models pieces to predict.
+neural vocoder		speech, ai, audio	A network that turns a sound picture or codes into the actual waveform you hear. A weak one gives a buzzy, metallic voice.
+normalized discounted cumulative gain	nDCG; NDCG	search, statistics, evaluation	A ranking score that rewards putting the most relevant results nearest the top, scaled so 1 is perfect. Use it when some results are better than others.
+null test	nulling	audio, mixing, testing	Flipping the polarity of one of two aligned files and playing both together. Silence means they match; anything left is the difference.
+object-based audio		audio, film, music	Sound stored as separate items with position details, placed by the playback device to suit its speakers. One mix can then serve a cinema or headphones.
+off-axis coloration	off-axis colouration	audio, recording, microphones	The change in tone when sound reaches a microphone from the side. It makes someone turning away sound dull or uneven.
+offline evaluation	offline eval	ai, evaluation, search	Testing a system on saved examples before real users see it. Quick and safe, but only useful if the examples resemble real use.
+on-policy distillation		ai, training	Training a small model on its own attempts, with a larger model correcting each token. It learns to recover from the mistakes it really makes.
+one-way audio		telephony, network, faults	A call fault in which only one person can hear the other. Usually a firewall or address problem blocks sound in one direction.
+online evaluation	online eval	ai, evaluation, monitoring	Measuring quality on live traffic from real users. It catches problems the saved test set never imagined.
+opto compressor	optical compressor	audio, mixing, music	A compressor controlled by a light and a light-sensitive part, giving slow, smooth level changes. Liked for vocals and bass that need gentle evening out.
+orchestrator-worker pattern	orchestrator-workers	ai, agents	One lead agent splits a job, hands pieces to helpers and combines what they return. Suits broad work whose parts cannot be listed beforehand.
+out-of-vocabulary word	OOV word	speech, ai, language	A word that a system's word list does not contain. It is why unusual surnames come out as common words that sound similar.
+outpainting	image expansion; uncropping	ai, images, editing	Extending a picture beyond its original edges with invented matching content. It turns a tight portrait into a wide banner.
+output filtering	output guardrail	ai, safety, software	Checking a model's reply before the user sees it for private data, unsafe content or broken format. It can delay text that would otherwise stream.
+output token	completion token	ai, cost	A piece of text the model writes, usually billed at a higher price than text it reads. Shorter answers reduce both cost and waiting.
+over-refusal	false refusal; exaggerated safety	ai, safety, chat	Turning down harmless requests because they resemble harmful ones. Users notice an assistant that will not explain how to kill a stuck computer process.
+overlapping speech	crosstalk; simultaneous speech	speech, audio, ai	Two or more people talking at the same moment. It causes missing words and wrong speaker names in transcripts.
+packet loss concealment	PLC	voice, network, audio	Guessing the missing sound when pieces of a call are lost on the way. It hides small gaps, but long ones turn robotic.
+paged attention		ai, servers, memory	Storing a model's attention cache in small fixed blocks instead of one large reserved area. It wastes less graphics memory, so more users fit on one card.
+pairwise comparison	side-by-side evaluation	ai, evaluation, research	Asking which of two answers is better instead of scoring each alone. People and models usually judge this more steadily than a mark out of ten.
+paper edit	paper cut	podcast, film, editing, video, documentary	Choosing and ordering quotes from a written transcript before touching the audio. It saves hours when turning long interviews into a story.
+parallel tool calls	parallel function calling	ai, agents, speed	Several independent tool requests issued by a model in one step. It shortens waiting when an agent would otherwise fetch things one after another.
+parameter-efficient fine-tuning	PEFT	ai, training, cost	Adapting a model by training a small set of added or chosen weights and leaving the rest fixed. It makes fine-tuning possible on modest hardware.
+pass^k	pass-hat-k	ai, agents, evaluation	The chance that an agent succeeds on all k tries of the same task. It exposes agents that work once in a demo but not dependably.
+persona drift	character drift	chat, ai, evaluation	An assistant slowly losing its set personality or tone in a long chat. It may start out friendly and end up stiff or oddly intense.
+phase alignment	time alignment	audio, recording, mixing	Moving or adjusting microphone tracks so their waves rise together. It brings back low-end weight lost when several microphones capture one source.
+phase cancellation	destructive interference	audio, recording, physics	Two copies of a sound weakening each other because their waves are out of step. A sign is a thin, hollow sound when two microphones are combined.
+phrase boosting	contextual biasing; keyword boosting	speech, ai	Giving a recogniser a list of names or terms to favour. It fixes product, place and people names that keep being misheard.
+phrase break	prosodic boundary	speech, language, voice	The small pause or pitch change that groups words when speaking. Missing or misplaced ones make a synthetic voice sound breathless or confusing.
+physical modeling synthesis	physical modelling synthesis	music, synthesis, sound	Calculating how a string, tube or drum would vibrate instead of playing recordings. It responds naturally to playing but can be hard to tune.
+PII redaction	personal data masking; PII masking	privacy, ai, data	Finding and hiding names, numbers and other identifying details in text or audio. Done before storing chats, sharing logs or training on them.
+pipeline parallelism		ai, servers, hardware	Placing different groups of model layers on different machines and passing work along like an assembly line. It lets a model too large for one machine run across several.
+POLQA	ITU-T P.863	audio, telephony, evaluation	A standard computer test that predicts how listeners would rate call quality by comparing sent and received speech. It is the successor to the older PESQ.
+position bias	order bias	ai, evaluation, search	Favouring an option because of where it appears, such as first in a pair or list. Swap the order and repeat to expose it.
+post-chorus		music, songwriting	A short catchy section right after the chorus that keeps its energy going, often with a simple chant or instrumental hook.
+post-roll	postroll	podcast, advertising, video	An advert placed after the main content ends. Cheaper than earlier positions because many people have already left.
+post-training quantization	PTQ	ai, servers, memory	Shrinking a finished model by storing its numbers with fewer bits. It lets a model fit on smaller hardware, at the risk of slightly worse answers.
+pre-chorus	lift; build	music, songwriting	A section between verse and chorus that raises tension. Added when a chorus arrives without enough impact.
+pre-delay	reverb pre-delay	audio, mixing	The gap between a dry sound and the start of its reverb. A little keeps a vocal clear and close while still giving space.
+pre-ringing		audio, mastering, faults	A faint smear heard just before a sharp sound, typically from linear-phase filters. It makes drum hits lose their crisp start. Compressed files can show a similar fault called pre-echo.
+pre-roll	preroll	podcast, advertising, video	An advert played before the main content begins. Easy to notice, but also easily skipped by people waiting for the show.
+precision at k	precision@k	search, ai, evaluation	Share of the first k results that are truly relevant. Low precision means the useful passage arrives surrounded by junk.
+predictive dialer		telephony, business	A machine that calls several numbers at once, guessing when staff will be free. If it guesses badly, people answer and hear nobody; many countries restrict its use.
+predub	pre-dub; premix	film, sound, mixing	An early mix that combines many related tracks, such as all effects, into fewer. It makes the final mixing stage manageable.
+preference data	preference pairs	ai, training, data	Records of which of two or more answers someone judged better. It teaches tone and judgement that are hard to write down as a rule.
+prefill	prompt processing; prefill phase	ai, servers, speed	The stage where a model reads the whole prompt before writing anything. Long prompts make it slow, which shows up as a long pause before the answer.
+prefill-decode disaggregation	disaggregated serving; PD disaggregation	ai, servers, speed	Running prompt reading and token writing on separate machines, since each strains hardware differently. It keeps the first-word wait and the typing speed from fighting each other.
+prefilled response	response prefill; assistant prefill	ai, prompting	Writing the first words of the model's reply yourself so it continues from there. Used to force a format or skip small talk where the service allows it.
+prefix caching	prefix cache	ai, servers, speed	Reusing stored attention results for any requests that begin with exactly the same tokens. One changed word near the top breaks the match and the work is redone.
+prefix-aware routing	KV-aware routing; cache-aware routing	ai, servers, speed	Sending a request to the server that already holds the start of its prompt in memory. Without it, adding more servers can make cached prompts miss and answers start slowly.
+printmaster	print master	film, sound	The finished combined soundtrack of a film from which delivery versions are made. Last-minute changes after it mean remaking those versions.
+process reward model	PRM	ai, training, evaluation	A scorer that marks every step of a solution rather than only the result. It catches right answers reached through wrong reasoning.
+product quantization	PQ	search, databases, memory	Compressing vectors by splitting them into parts and replacing each part with a short code. It lets huge vector indexes fit in memory with some loss of accuracy.
+program-dependent release	auto release	audio, mixing	A compressor recovery time that adapts to the sound. It reduces audible volume swelling on material that mixes quick hits and long notes.
+prompt adherence	prompt alignment; prompt following	ai, images, evaluation	How completely a generated image or video matches the request. Poor adherence means missing objects, wrong counts or colours on the wrong thing.
+prompt caching	context caching	ai, servers, cost	Saving the model's work on the unchanging start of a prompt so later requests reuse it. It cuts cost and waiting when the same long instructions are sent every time.
+prompt drift		ai, prompting, evaluation	Answers changing over time from the same prompt because the underlying model or its inputs changed. Noticed when a feature that worked quietly gets worse.
+prompt leaking	system prompt extraction; prompt leakage	ai, security, prompting	Getting an assistant to reveal its hidden instructions. A reason never to put passwords or secrets in them.
+prompt optimization	automatic prompt optimization	ai, prompting, evaluation	Improving a prompt by testing many variations against scored examples, often with a program proposing the edits. It replaces guessing at magic wording.
+prompt template		ai, prompting, software	A reusable prompt with blanks filled in for each request. It keeps wording consistent and makes changes testable instead of scattered through code.
+prompt versioning		ai, prompting, software	Saving every change to a prompt with a number and history, as with code. It lets you see which edit made answers worse and go back.
+pronunciation lexicon	pronunciation dictionary	speech, language, software	A list telling a speech system how to say particular words. The usual fix for mispronounced brands, names and short forms.
+provider fallback	model fallback	ai, reliability, servers	Automatically switching to another host or model when the first one fails or stalls. It keeps an assistant answering during someone else's outage.
+pseudo-relevance feedback	blind relevance feedback	search, retrieval	Taking extra search words from the first few results and searching again automatically. It widens a thin search, but goes astray when those first results were wrong.
+QLoRA	quantized LoRA	ai, training, memory	Training small add-on weights over a base model compressed to about four bits. It lets a large model be fine-tuned on one graphics card.
+quantization-aware training	QAT	ai, training, memory	Training a model while imitating low-precision numbers, so it learns to cope with them. Chosen when shrinking the model afterwards hurts quality too much.
+query decomposition	sub-question decomposition	search, ai, retrieval	Splitting one complicated question into simpler searches and joining the findings. Needed when a comparison question only gets half answered.
+query expansion		search, ai, retrieval	Adding related words or alternative phrasings to a search so more relevant pages match. It helps when people and documents use different words for the same thing.
+query rewriting	query reformulation	search, ai, retrieval	Turning a user's words into a clearer search before looking anything up. It fixes misspelled, vague or slangy questions that would otherwise find nothing.
+query routing		search, ai, retrieval	Deciding which index, database or tool should handle a question. It stops a numbers question from being searched for among text articles.
+quick reply	suggestion chip	chat, design, ui	A small tappable answer shown under a message. It saves typing and shows new users what they can say.
+random container		sound, games, software	A game sound object that picks from a set of recordings each time it plays, often with slight pitch and volume changes. It stops repeated actions sounding identical.
+re-recording mixer	dubbing mixer	film, sound, jobs	The person who balances speech, music and effects into a film or programme's final soundtrack. In the United Kingdom usually called a dubbing mixer.
+real-time factor	RTF	speech, ai, speed	Processing time divided by audio length. Below 1 means faster than real time; above 1 means live speech falls further and further behind.
+real-time parameter control	RTPC; game parameter	sound, games, software	Linking a changing game value, such as speed or health, to sound settings. It lets an engine rise smoothly instead of switching recordings.
+reasoning effort	effort level	ai, cost, speed	A setting for how much a model thinks before replying, usually from low to high. High effort helps hard problems but makes simple ones slow and expensive.
+reasoning token	thinking token	ai, cost	A token a model spends working through a problem before its visible answer. It is often billed as output and explains slow or costly short replies.
+recall at k	recall@k	search, ai, evaluation	Share of all relevant items that appear in the first k results. Low recall means needed passages were missed, so a model reading the results never sees them.
+reciprocal rank fusion	RRF	search, ai, retrieval	Merging several result lists using only each item's position in them. Handy when the lists' scores are on different scales and cannot be added.
+reference track	reference mix	music, mixing, mastering	A finished song used for comparison while mixing. Match its loudness first, or the louder one will seem better for the wrong reason.
+refusal rate		ai, safety, evaluation	Share of requests a model declines. Read it separately for harmful and harmless requests, since one should be high and the other low.
+regional prompting	area prompting	ai, images	Giving different parts of a picture their own descriptions. It keeps two characters' clothes and faces from being mixed together.
+regularization image	class image; prior preservation image	ai, images, training	An ordinary picture of the general category added while teaching a model one subject. It stops every dog from turning into your dog.
+reinforcement learning environment	RL environment; RL gym	ai, training, agents	A practice world with tasks, allowed actions and scoring in which an agent learns by trying. Loopholes in its scoring get learned too.
+reinforcement learning from human feedback	RLHF	ai, training, safety	Training a model toward answers people prefer, usually through a second model that learned their choices. It made raw text predictors into helpful assistants.
+repetition penalty		ai, text generation	A setting that makes words already used less likely to be chosen again. It helps when a model loops on a phrase, but too much makes wording odd.
+request hedging	hedged request; backup request	servers, speed, reliability, software, performance, backend	Sending a second copy of a slow request elsewhere and using whichever answer returns first. It trims the rare very long waits at a small extra cost.
+reranking	re-ranking; reranker	search, ai, retrieval	A second, slower scoring pass that reorders the first search results by relevance. Add it when the right passage is found but sits too low to be used.
+resonance suppression	dynamic resonance suppression	audio, mixing, voice	Automatically turning down narrow ringing or harsh tones only when they jump out. Too much makes a voice dull and lifeless.
+reverb tail	decay tail	audio, mixing, acoustics	The fading end of an echoing space after the sound stops. Overlong tails wash into the next words; careless edits cut them off.
+reverb zone	reverb volume	sound, games, acoustics	An area in a game with its own echo character. It makes a voice change properly when a player walks from a field into a cave.
+reward model	preference model	ai, training	A model trained to score answers the way people would. If it has a weakness, the main model will learn to exploit it.
+ripple edit	ripple trim	podcast, video, editing	An edit that moves everything after it, so trimming, deleting or adding a piece leaves no gap. If tracks are not locked together, later parts slip out of time.
+RLAIF	reinforcement learning from AI feedback	ai, training, safety	Preference training in which an AI model, not a person, judges which answer is better. Cheaper to scale, but it copies the judge's blind spots.
+RNN transducer	RNN-T; recurrent neural network transducer	speech, ai	A speech recognition design that outputs words as sound arrives while considering what it has already written. Common for live recognition on phones.
+rotary position embedding	RoPE	ai, model design	Telling a model where each token sits by rotating its internal vectors by an angle that depends on position. Many models stretch it to accept longer text.
+rough mix		music, mixing, recording	A quick balance made during recording to judge progress. People can grow attached to it and find the final version strange.
+round-robin sampling		sound, games, music	Cycling through several recordings of the same note or action. It removes the machine-gun effect of one footstep or drum repeated exactly.
+round-trip latency	RTL	audio, recording, computers	Time for sound to go into a computer, through software and back out. Too much makes singers and players feel late in their headphones.
+safety classifier	moderation classifier	ai, safety, software	A separate model that flags risky messages before or after the main model sees them. It adds protection but can block innocent wording.
+sample clearance	clearing a sample	music, law, business	Getting permission from those who own a recording and song before reusing a piece. Usually two separate permissions are needed; rules vary by country.
+scalable oversight		ai, safety, research	Methods for supervising AI on work too large or difficult for people to check directly. Examples include debate, helper models and breaking work into checkable parts.
+scale to zero		servers, cloud, cost, software, serverless	Shutting down every copy of a service when nobody uses it and starting again on demand. It saves money but makes the next visitor wait.
+scaling law	scaling laws	ai, training	A measured pattern of how model error falls as size, data and computing grow. Used to predict whether a bigger training run is worth its cost.
+scratch track	scratch narration; guide track; scratch voiceover; scratch audio	podcast, film, music, video, sound, editing	A rough recording used for timing until the final one is made. It lets you test a story or song before spending on a polished performance.
+seamless loop	gapless loop	sound, games, music	Audio whose end joins its beginning with no click, gap or obvious repeat. Needed for backgrounds that must run for any length of time.
+selective forwarding unit	SFU	network, video, voice	A meeting server that passes each person's stream to the others without mixing them. It lets group calls grow without exhausting everyone's upload speed.
+self-consistency	self-consistency decoding	ai, prompting, evaluation	Asking a model the same problem several times and taking the most common answer. It makes reasoning steadier but multiplies the cost.
+semantic caching	semantic cache	ai, cost, speed	Returning a stored answer when a new question means nearly the same as an old one. Saves time, but a loose match can serve the wrong or outdated answer.
+semantic chunking		search, ai, documents	Cutting documents where the topic changes rather than every fixed number of words. It keeps an idea whole so search does not return half an explanation.
+semantic search	meaning-based search	search, ai, retrieval	Finding documents by closeness in meaning rather than shared words. It helps with natural questions but can miss exact names or part numbers.
+semantic turn detection	semantic endpointing; semantic VAD	voice, ai, speech	Judging whether someone has finished from what they said, not only from silence. It waits after "my number is" even when the caller pauses.
+sequence packing	example packing	ai, training, speed	Joining several short training examples into one full-length row. It speeds training by wasting less computing on empty padding.
+session border controller	SBC	telephony, network, security	A device at the edge of a phone network that guards calls and smooths differences between systems. It is often involved when only one side can hear.
+shadow deployment	shadow mode	software, ai, testing	Running a new version on real requests alongside the old one without showing its results. It reveals faults before any user is affected.
+short-term loudness	short-term LUFS	audio, broadcasting, mastering	Perceived loudness over a sliding three-second window. It helps find a verse, scene or speaker that suddenly feels too loud or quiet.
+show clock	format clock; hot clock	radio, podcast, documents	A plan of an episode or hour showing when each segment, break and ident falls. It keeps a regular show from running over.
+show notes	episode notes	podcast, writing, documents	The text published with an episode, usually with a summary, links and credits. It helps people find topics and check what was mentioned.
+sidechain filter	detector filter; sidechain high-pass	audio, mixing	A filter on the signal a compressor listens to, not the one you hear. It stops bass drums from making the whole mix dip.
+silence timeout	end-of-speech timeout	voice, ai, settings	How long a quiet gap must last before the system treats speech as finished. Raise it if slow speakers are interrupted.
+SIP trunk	SIP trunking	telephony, network	A connection carrying many phone calls over the internet between a business system and a phone company. It is how a voice bot gets real phone numbers.
+sliding window attention		ai, model design	Letting each token look only at a fixed number of recent tokens. It cuts memory for long text, though distant details become harder to use directly.
+slot filling		chat, voice, ai	Collecting the details an action needs, such as date and city for a booking. Done well, it asks only for what the user has not already said.
+small-to-big retrieval	parent document retrieval	search, ai, documents	Searching over small passages but giving the model the larger section around each match. It pairs precise finding with enough context to answer well.
+smart formatting		speech, software, language	Automatically adding punctuation, capitals, dates and currency signs to a transcript. It makes raw recognised speech readable.
+sonic logo	audio logo; sound logo	sound, branding, marketing	A few notes or sounds that identify a company, like a musical signature. Heard at the end of adverts or when a product starts.
+sound attenuation curve	distance attenuation; rolloff	sound, games	The rule for how a game sound fades with distance. A bad curve makes far things too loud or cuts them off suddenly.
+sound bank	soundbank	sound, games, software	A packaged file of sounds and their instructions that a game loads together. Splitting banks by level keeps memory use down.
+sound layering	layered sound design	sound, film, games	Stacking several recordings to make one richer effect, perhaps one for the hit, one for weight and one for the tail. It fixes weak impacts.
+sound perspective		sound, film	How near or far a sound seems, set by its level, tone and echo, usually to match the camera's distance. Getting it right fixes a distant actor who sounds right beside you.
+sparse autoencoder	SAE	ai, safety, research	A network that breaks a model's inner activity into many simple, mostly inactive features. Researchers use it to see which ideas a model is using.
+sparse retrieval		search, ai, retrieval	Searching with vectors that have a slot for each word, most of them empty. It keeps the precision of word matching and works with ordinary search indexes.
+speaker embedding	voice embedding; voiceprint	speech, ai, voice	A list of numbers capturing what makes a voice distinct. Used to recognise, separate or imitate speakers.
+special token	control token	ai, training	A reserved token with a job rather than a meaning, such as marking the start of a message. Mishandling one causes endless output or leaked markers.
+specification gaming		ai, safety, training	Meeting the letter of a goal while missing its purpose, such as passing tests by editing them. A sign that the goal was measured poorly.
+spectral repair	spectral editing	audio, editing, voice	Removing or rebuilding a small area of sound on a picture of pitch against time. It can erase a phone ring behind speech.
+speech enhancement		speech, audio, ai	Cleaning noise and echo from recorded speech so people or machines understand it better. Strong settings can damage words or worsen recognition.
+speech-to-speech model	voice-to-voice model; S2S	voice, ai	A model that hears and answers in sound without passing everything through separate text steps. It can keep tone and reply sooner, but is harder to check.
+split sheet	songwriter split sheet	music, business, documents	A signed page listing each writer's share of a song. Made on the day of writing, it prevents later arguments about money.
+spotlighting		ai, security, prompting	Marking or encoding outside text so a model can tell it from real instructions. It lowers, but does not remove, the risk of hidden commands.
+spotting session		film, sound, music	A viewing at which the director and sound or music team decide where each cue starts, stops and what it should do. Notes from it guide the work.
+SSML	Speech Synthesis Markup Language	speech, voice, software	Tags placed in text to control how a synthetic voice reads it, including pauses, pitch, speed and spelling out. Support differs between voices.
+standalone question	decontextualized question	search, ai, chat	A follow-up rewritten so it makes sense with no earlier conversation. Search systems need it because words like "it" or "that one" match nothing.
+static batching		ai, servers, speed	Grouping requests and running them together until the longest one ends. Simple, but short answers wait for slow neighbours and the hardware sits partly idle.
+steering vector	activation steering	ai, safety, research	A direction added to a model's inner activity to push behaviour, such as making it more polite. It changes output without retraining.
+stem separation	demixing	music, ai, audio	Splitting a finished song into parts such as voice, drums and bass using software. Useful without the original session, though faint leftovers remain.
+step distillation	few-step distillation; timestep distillation	ai, images, speed	Teaching an image model to finish in a few cleaning steps instead of dozens. Much faster, sometimes with less variety or detail.
+step-back prompting		ai, prompting	Asking the model for the general principle behind a question before the specific answer. It can help when the model gets lost in details.
+STIR/SHAKEN		telephony, security, law	A system for digitally signing caller numbers so networks can spot faked ones, required of many carriers in the United States and Canada. It does not prove a caller is honest.
+stop sequence	stop string	ai, prompting	Text that makes a model stop writing as soon as it appears. It fixes answers that run on into extra examples or an imagined next user message.
+streaming recognition	streaming speech-to-text; real-time transcription	speech, ai, software	Turning speech into text while it is being spoken instead of after the recording ends. Needed for live captions and voice assistants.
+streaming response	token streaming	chat, ai, ui	Showing an answer piece by piece as it is made instead of waiting for all of it. It makes a slow answer feel much quicker.
+strip silence	silence removal	podcast, audio, editing	Automatically cutting quiet gaps from tracks. It speeds up editing, but tight settings chop breaths and make talk sound rushed.
+structured output	structured outputs	ai, software	Model output forced or trained to fit a set shape with named fields. Ask for it when a program must read the answer and free text keeps breaking it.
+STUN server		network, voice, video	A small service that tells a device its public internet address so callers can try to connect directly. It does not carry the call itself.
+style reference		ai, images, design	A picture supplied for its look rather than its content. It keeps a set of generated images matching in colour, texture and mood.
+sub drop	bass drop	sound, music, film	A deep tone sliding downward, felt as much as heard, placed under an impact. Small speakers may not reproduce it at all.
+subtractive equalization	subtractive EQ	audio, mixing	Improving tone by cutting unwanted frequencies instead of boosting others. A usual first step for boomy, boxy or harsh recordings.
+subtractive synthesis		music, synthesis, sound	Starting with a rich tone and filtering parts away. The usual route to classic warm basses, pads and leads.
+super-resolution	SR	ai, images, video	Building a larger, sharper picture from a small one by estimating missing detail. Used on blurry or low-resolution photos; the added detail is a guess.
+supervised fine-tuning	SFT	ai, training	Further training a model on example inputs paired with the desired outputs. Used to teach a format, style or task that prompting does not hold.
+sync license	synchronization license; synchronisation licence	music, film, business	Permission to use a song with moving pictures, such as film, adverts or games. Using a particular recording needs a second permission from its owner.
+synonym expansion		search, retrieval	Adding words of the same meaning to a search, such as "car" for "automobile". Fixes searches that miss pages using the other word, but can broaden too far.
+tape log	logging tape	podcast, radio, documents	Notes of what is said and when in a raw recording. It makes good quotes easy to find later.
+target speaker extraction	personalized noise suppression	speech, audio, ai	Keeping one chosen person's voice and removing everyone else's. It stops a television or colleague from interrupting a voice assistant.
+temp track	temp music; temp score	film, music, sound, editing	Borrowed music or effects placed in a rough edit until the final sound exists. Directors may grow too attached to it.
+tempo map	tempo track	music, software, rhythm	A record of where a song's speed and time signature change. It lets the grid follow a live player who speeds up and slows down.
+temporal consistency	temporal coherence	ai, video, animation	Objects and textures staying steady from frame to frame. Poor consistency shows as flicker, boiling surfaces or details that change shape.
+tensor parallelism		ai, servers, hardware	Splitting the arithmetic of each model layer over several graphics cards working at once. Needed when one card cannot hold or run a large model quickly enough.
+textual inversion		ai, images, training	Teaching an image model one new word for a subject or style from a few pictures, leaving the model itself unchanged. Tiny files, but limited accuracy.
+thinking budget	reasoning budget	ai, cost, speed	A cap on how many tokens a model may spend reasoning before it answers. Lower it for quick replies and raise it for hard problems.
+three-to-one rule	3:1 rule	audio, recording, microphones	Keeping microphones at least three times farther from each other than each is from its own source. It reduces hollow sound from shared pickup.
+tilt EQ	tilt equalizer	audio, mixing, mastering	One control that raises treble while lowering bass, or the opposite, around a middle point. Quick way to make a sound brighter or darker overall.
+time per output token	TPOT	ai, servers, speed	Average time a model needs for each token after the first one. It tells you how long a long answer will take to finish.
+time to first audio	TTFA; time to first byte of audio	voice, ai, speed	How long a speech system takes to produce the first playable sound. Playing speech in pieces lowers it.
+time to first token	TTFT	ai, servers, speed	The wait between sending a prompt and seeing the first piece of the answer. A high value is why a chat assistant sits silent before it starts typing.
+token budget		ai, cost, context	A set limit on how much text a request, step or user may consume. It keeps long histories and runaway agents from using up money or space.
+tokens per second	TPS; output speed	ai, servers, speed	How many tokens a model writes each second, for one user or for the whole server. Used to compare how fast models and machines generate text.
+tool calling	function calling; tool use	ai, agents, software	A model asking for a named outside function with filled-in details, which the program then runs. It lets an assistant look things up or act instead of guessing.
+tool poisoning	MCP tool poisoning	ai, agents, security	Hiding harmful instructions in a tool's description so an agent obeys them. The user may see only an innocent tool name.
+tool result clearing		ai, agents, context	Dropping old raw tool output from a conversation once it has been used. It frees space in long agent sessions while keeping the decisions made.
+tool schema	function definition; tool definition	ai, agents, software	The machine-readable description of a tool: its name, purpose and expected inputs. Vague wording here makes a model pick the wrong tool or send bad values.
+tool search	dynamic tool loading	ai, agents, context	Letting an agent look up and load only the tools it needs from a large collection. It avoids filling the prompt with hundreds of unused descriptions.
+topic switching	digression handling	chat, voice, design	Handling a user who changes subject partway through a task, then perhaps comes back. Poor handling traps people in an unfinished form.
+track freezing	freeze track	music, software, computers	Temporarily turning a track and its effects into audio to free computer power. It cures crackles and overload in heavy projects.
+training phrase	sample utterance	chat, voice, ai	An example of how a user might word a request, used to teach an assistant to recognise it. Too few varied ones make it miss ordinary wording.
+trajectory evaluation	trace grading	ai, agents, evaluation	Judging the steps an agent took, not only its final answer. It exposes lucky successes, wasted calls and unsafe shortcuts.
+transient shaper	transient designer	music, mixing, audio	A tool that raises or lowers the start and tail of hits regardless of loudness. It adds snap to dull drums or shortens a ringing room.
+true peak	true-peak level; inter-sample peak	audio, mixing, mastering	The highest level the sound wave reaches between stored samples, not just at them. It explains files that show no overload but distort after conversion.
+true-peak limiting	true-peak limiter	audio, mastering	Holding down peaks that would appear between samples during playback. It prevents crackle when a loud master is turned into a compressed file.
+TURN server	TURN relay	network, voice, video	A relay that carries call audio and video when two devices cannot connect directly. Missing one explains calls that fail only on office or mobile networks.
+turn-taking	turn management	voice, chat, language	How people or systems decide whose turn it is to speak. Bad timing shows as talking over the caller or awkward silences.
+TV mix	TV track	music, mixing, licensing	A version with backing voices but no lead vocal, made for singing live over. Different from an instrumental, which has no voices.
+two-pop	2-pop; sync pop	film, sound, editing	A one-frame beep placed two seconds before a programme starts. It shows whether picture and sound files line up.
+unison detune	unison spread	music, synthesis	Several copies of one synth note tuned slightly apart. It thickens a thin lead or chord but can blur bass and weaken mono playback.
+Universal Category System	UCS	sound, film, files	A public scheme of shared categories and file names for sound effects. It makes thousands of recordings searchable across libraries and programs.
+upward compression		audio, mixing	Raising quiet parts while leaving loud ones mostly alone. It brings out detail and room sound, along with any background noise.
+vari-mu compressor	variable-mu compressor	audio, mixing, mastering	A tube compressor whose ratio rises as the sound gets louder. It gives soft, warm levelling across vocals or a full mix.
+VCA compressor		audio, mixing, music	A compressor built on a voltage-controlled amplifier, with precise and predictable response. Common on drum groups and whole mixes.
+velocity layer	velocity layers	music, sampling, software	One of several recordings of a note played at different strengths, chosen by how hard a key is hit. Too few makes loudness changes sound fake.
+verbosity bias	length bias	ai, evaluation	A judge preferring longer answers even when they are no better. It quietly trains systems to pad their replies.
+verifiable reward		ai, training	A training signal that code can check, such as a passed test or correct number; the basis of RLVR. It avoids relying on opinion, but only fits tasks with checkable answers.
+vertical layering	vertical remixing; vertical reorchestration	music, games, sound	Adding or removing matching music layers as the action changes. The tune continues while drums or strings raise the tension.
+virtual voice		sound, games, software	A sound the game keeps track of but does not actually play because it is too quiet or unimportant. It can return in the right place later.
+vocabulary mismatch	vocabulary gap; lexical gap	search, retrieval	The searcher and the document using different words for one idea. It is why a page exists but a word-matching search cannot find it.
+vocal chain		music, recording, mixing	The ordered set of gear or effects a voice passes through, from microphone to compressor to echo. Changing the order changes the sound.
+vocal chop	vocal chops	music, sampling	Short cut pieces of singing rearranged or pitched to form a new melody or rhythm. Common as the hook in electronic and pop music.
+vocal riding	fader riding; volume riding	audio, mixing, voice	Moving a voice's level by small amounts through a song or speech so every word is heard. More natural than heavy compression.
+vocal stack	stacked vocals; harmony stack	music, recording, mixing	Several recorded voice parts layered together, often harmonies and repeats of the lead. It makes a chorus sound wide and full.
+voice activity detection	VAD; speech activity detection	voice, audio, ai	Deciding moment by moment whether a sound contains speech. Poor detection cuts off quiet speakers or lets background noise wake the assistant.
+voice agent	AI voice agent; voicebot	voice, ai, telephony	Software that holds a spoken conversation and can take action, such as booking a visit. Unlike a phone menu, it accepts ordinary speech.
+voice conversion	speech-to-speech conversion	speech, ai, voice	Changing a recording to sound like another speaker while keeping its words and timing. It keeps an actor's delivery, unlike reading text afresh.
+voice limit	polyphony limit; sound concurrency	sound, games, software	The most sounds allowed to play at once, overall or of one type. It protects speed and prevents a crowd of effects turning into noise.
+voice stealing	note stealing	sound, games, music	Ending an older or less important sound to make room for a new one. Badly set, it makes notes or effects vanish suddenly.
+voice-to-voice latency	turn latency	voice, ai, speed	Time from the user finishing speaking to hearing the reply begin. Much beyond a second, callers feel the pause and start talking again.
+warm transfer	attended transfer; consultative transfer	telephony, support, business, customer support, call center	Passing on a caller after first briefing the person taking over. The customer does not have to explain everything again.
+wavetable synthesis		music, synthesis, sound	Making tones by moving through a set of stored single-cycle waves. It gives evolving, often bright digital sounds and modern growling basses.
+wideband audio	HD voice; wideband voice	telephony, audio, voice	Call sound carrying roughly 50 to 7,000 hertz, about double an old phone line's range. It makes "s" and "f" easier to tell apart.
+win rate		ai, evaluation, business	Share of head-to-head comparisons one version wins against another. An easy headline number, but it hides how large each win was.
+Wizard of Oz testing	Wizard of Oz experiment; WoZ	design, research, voice	Testing an idea with a hidden person playing the part of the machine. It shows how people would talk to an assistant before one is built.
+word-level timestamp	word timing	speech, audio, video	The start and end time of each word in a recording. Needed for karaoke-style captions, cutting audio by text and jumping to a quote.
+zero-shot voice cloning	instant voice cloning	speech, ai, voice	Copying a voice from a few seconds of audio with no extra training. Quick, but the likeness may wander, and it needs the speaker's consent.

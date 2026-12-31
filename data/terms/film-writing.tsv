@@ -1,0 +1,468 @@
+1D LUT		film, video, colour	A lookup table that changes each colour channel separately. It can alter brightness and contrast curves but cannot shift one hue without the others.
+3D LUT	cube LUT	film, video, colour	A lookup table that maps red, green and blue together to new colours. It can carry a whole look, but coarse ones cause banding.
+Abby Singer	the Abby	film, production, slang	Crew slang for the second-to-last shot of the day. It warns everyone to start packing what is no longer needed.
+ACEScct		film, colour, visual effects	A logarithmic colour encoding in the ACES system, made for grading. Its softened dark end makes shadow controls feel familiar to colourists.
+ACEScg		film, colour, 3d, graphics, games	A linear colour space in the ACES system used for computer graphics and compositing. It keeps bright light and rich colours correct when layers are mixed.
+act-out	act out	tv, screenwriting	The tense or surprising moment that ends an act just before an advert break. It gives viewers a reason to come back.
+action beat	dialogue beat	fiction, writing, dialogue	A small physical action beside a line of speech that shows who is talking. It breaks up strings of "he said" and adds feeling.
+adaptive bitrate streaming	ABR; ABR streaming	streaming, video	Offering a video in several qualities and letting the player switch as the connection changes. It prevents stalls at the cost of a softer picture.
+adjustment layer		video, photography, software	An empty layer whose effects or colour changes apply to everything beneath it. One edit changes many clips, and removing it restores the original.
+advance reader copy	ARC; advance reading copy; galley copy	publishing, books	A nearly final book sent out before release to reviewers and shops. It may still contain mistakes and is not for sale.
+all is lost	all-is-lost moment	screenwriting, storytelling	The low point, usually late in the second act, when the hero seems to have failed completely. It leads to the final push.
+all-intra	intraframe codec; all-I	video, editing, formats	Compression that stores every frame as a complete picture. Files are large, but scrubbing and cutting are smooth.
+alt joke	alts; alt lines	screenwriting, comedy	Spare versions of a joke or line written so that several can be tried while filming. The editor then keeps the funniest.
+anamorphic desqueeze	de-squeeze; desqueeze	film, cinematography, editing	Stretching anamorphic footage back to its true width on a monitor or in editing. Without it, faces look tall and narrow.
+anamorphic squeeze	squeeze factor; squeeze ratio	film, cinematography, lens	How much an anamorphic lens compresses the picture sideways, such as 1.33x or 2x. The footage must be stretched by the same amount or people look too thin.
+anecdotal lede	anecdotal lead	journalism, writing	Opening a story with a small scene about one person before giving the wider point. It draws readers in but annoys them if it is long.
+anti-flicker mode	flicker reduction	photography, lighting, camera	A camera setting that times each shot to the bright part of a lamp's pulse. It prevents uneven brightness and bands in gyms and halls.
+audience retention curve	retention graph; retention curve	social media, video	A graph of how many viewers remain at each second of a video. Sudden drops show where people got bored, and bumps show parts they replayed.
+AV sync error	lip sync error; audio-video offset	video, streaming, faults	Sound arriving earlier or later than the lips move. Early sound is noticed sooner, because in life sound never beats light.
+average percentage viewed	APV; average watch percentage	social media, video	How much of a video the typical view covers, as a percentage. Above 100 means people are replaying it.
+back focus		film, video, lens	The alignment between the lens and the sensor. When it is off, distance marks are wrong and a zoom that is sharp close in turns soft when wide.
+back-button focus	BBF	photography, camera	Setting a rear button to focus so the shutter button only takes the picture. It stops the camera refocusing each time you shoot.
+backdoor pilot		tv, screenwriting	An episode of a running series that also tests characters for a new show. It lowers the cost and risk of trying the idea.
+backrun	back run; cauliflower; bloom	painting, watercolour, faults	A frilly, hard-edged mark made when wet paint or water runs into a wash that is half dry. Leave the wash alone until it dries.
+backstory wound	ghost; character wound	screenwriting, fiction, storytelling	A painful past event that still shapes what a character fears and avoids. It explains odd behaviour without a long speech.
+balloon light	lighting balloon; helium balloon light	film, lighting	A large floating or raised balloon with lamps inside that spreads soft light over a wide area. Used for night streets or halls where rigging is not allowed.
+base ISO	native ISO	film, photography, camera	The sensitivity setting at which a camera gives its best range from shadow to highlight. Moving far from it brings noise or lost highlights.
+batch filming	batch recording; content batching	social media, video, production	Recording many videos in one session with the same setup. It saves time and keeps posting regular during busy weeks.
+bead board	beadboard; polystyrene bounce	film, lighting, grip	A sheet of white polystyrene used to bounce soft light onto a subject. Cheap and light, though it breaks easily and catches the wind.
+before-after-bridge	BAB formula	copywriting, marketing	A copy pattern showing life now, life with the problem gone, and the product as the way across. Good for short emails and ads.
+bias lighting	backlight for monitor; surround light	video, colour, rooms	A soft neutral light behind a screen that eases eye strain and steadies how contrast is seen. In total darkness, shadows can seem brighter than they are.
+black mist filter	black diffusion filter	film, photography, lens	A diffusion filter with tiny dark specks that makes highlights glow while keeping shadows fairly dark. Popular for a softer, film-like picture without heavy haze.
+black wrap	blackwrap; black foil	film, theatre, lighting	Thick matt black foil shaped by hand around hot lamps. It stops light leaking onto walls and ceilings where flags will not fit.
+blend mode	blending mode	photography, design, software	A rule for how a layer's colours mix with those below, such as darkening or lightening. It lets shadows, glows and textures sit naturally on a photo.
+block-in	blocking in	painting, drawing	The first simple stage that places large shapes and proportions before any detail. Skipping it leads to a finished eye in the wrong place.
+blue-sky phase	blue skying	screenwriting, tv	The early weeks of a writers' room when any idea is welcome and no plot is fixed. Practical limits come afterwards.
+bomb under the table	suspense versus surprise	screenwriting, fiction, storytelling	Letting the audience know of a danger that the characters do not see. It turns an ordinary talk into minutes of tension.
+bonded cellular	cellular bonding; bonding	streaming, broadcast, networking	Joining several mobile connections into one stronger link for live video. Used outdoors or in crowds where one phone network cannot cope.
+book light	booklight	film, lighting, cinematography	Light bounced off a white surface and then passed through cloth, set like an open book. It gives very soft light on faces when a single diffuser still looks harsh.
+braided essay		writing, nonfiction	An essay that weaves two or three separate threads in turn until they shed light on each other. Good when one story alone feels thin.
+breaking story	breaking a story	screenwriting, tv	Working out an episode's events in order, usually as a group with cards on a board. It happens before anyone writes the script.
+bridging technique	bridging; block and bridge	public speaking, media, interviews	Briefly answering a hard question, then moving to the message you want to give. Overused, it sounds evasive.
+broad lighting		photography, film, lighting	Putting the main light on the side of a turned face that is nearest the camera. It looks open and bright but can make a face seem wider.
+broken colour	broken color	painting	Small separate strokes of different colours laid side by side instead of blended. It looks lively and shimmering from a distance.
+browser source		streaming, graphics, software	A web page placed as a layer inside a live video scene. Alerts, chat and scoreboards are often added this way.
+budget line		journalism, documents	A short entry telling editors about a planned story: its name, what it says, length and when it is due. Used to plan pages.
+burying the lede	buried lede; burying the lead	journalism, writing, faults	Hiding the most important fact far down in a piece. Editors use the phrase when the real news appears in paragraph six.
+butterfly frame	overhead frame	film, lighting, grip	A large frame on stands that holds cloth above or beside actors. It softens, blocks or bounces sunlight when noon light gives dark eye sockets.
+button	scene button; blow	screenwriting, comedy, tv	A last line, look or joke that finishes a scene with a snap. Without one a scene can seem to trail off.
+C-stand	century stand	film, photography, grip	A metal stand with staggered legs and a movable arm for holding flags, nets and small lamps. Its legs slide under others in tight spaces.
+calling the show	calling cues	theatre, stage management	A stage manager telling the crew over headsets exactly when to do each light, sound and scenery change. Poor timing shows at once.
+camera report	camera sheet	film, documents	A daily record of every take, with card, lens, filter and notes. Editors use it to find good takes and match pickup shots.
+capture sharpening	input sharpening	photography, retouching	Light sharpening done early to restore crispness lost in the camera and lens. It is separate from the final sharpening for print or screen.
+cat's-eye bokeh	lemon bokeh	photography, cinematography, lens	Out-of-focus lights that turn from circles into lemon shapes towards the frame edges, because the lens barrel cuts off part of the light.
+CEA-608	line 21 captions; EIA-608	broadcast, captions, formats	An older North American caption format with simple text on a grid, still carried in many video files. CEA-708 is its digital successor.
+central dramatic question	major dramatic question; MDQ	screenwriting, fiction, storytelling	The one yes-or-no question that keeps people watching, such as whether she will escape. The ending answers it.
+centre-cut safe	4:3 safe; center-cut protection	video, broadcast, framing	Keeping key action and text in the middle of a wide frame so a narrower crop still works. Now also used for square and vertical versions.
+change list	change EDL; change note	film, editing, post production	A list of what was added, removed or moved between two versions of a cut. Sound and effects teams use it to update their work.
+charging in	charging colour; dropping in	painting, watercolour	Touching a second colour into a wash that is still wet so that they mingle on the paper. It gives fresher mixes than stirring on the palette.
+checkerboard lighting	chequerboard lighting	film, lighting, cinematography	Setting the bright side of a person against a dark background and the dark side against a bright one. It separates them clearly from what is behind.
+checksum verification	checksum copy; verified offload	film, video, data	Comparing a digital fingerprint of each copied file with the original on the camera card. It proves the copy is complete before the card is wiped.
+chroma noise	colour noise; color noise	photography, video, faults	Random coloured speckles in dark areas of a picture. It looks uglier than plain grain and can usually be removed with little loss of detail.
+chronolocation		journalism, investigation, verification	Working out when a photo or video was taken from shadows, weather, clocks or building work. It exposes old footage shared as new.
+claim substantiation	ad substantiation	copywriting, law, advertising	Holding real evidence for what an advert says before it runs. Regulators and rivals can challenge words such as "best" or "clinically proven".
+clamshell lighting		photography, film, lighting	One soft light above the face and another light or reflector below it. It fills under-eye shadows and smooths skin, so it is common in beauty shots.
+clean plate	clean background plate; empty plate	film, visual effects, editing, video, effects, compositing	A shot of the same framing without the actors or unwanted objects. It gives artists the real background to paint wires, rigs or people out.
+clean single	clean close-up	film, cinematography, framing	A shot of one person with nobody else in the frame during a conversation. It isolates the character and leaves the editor free of matching shoulders.
+clip farming		social media, streaming, slang	Acting or speaking to create short moments that others will cut and share. Long streams are then made mainly to feed short videos.
+clip handles	handles; heads and tails	video, editing, visual effects	Extra frames kept before and after the used part of a shot. They leave room for a dissolve or a small change to the cut.
+clipping path	deep etch; cutout path	photography, design, ecommerce	A drawn outline that cuts a product away from its background. It gives cleaner edges than automatic removal, but hair and glass need masks instead.
+clone stamp	rubber stamp	photography, retouching, software	A brush that copies pixels exactly from one part of a picture to another. Good for hard edges where automatic healing smears.
+closed GOP		streaming, video, formats	A group of compressed frames that never refers to frames outside itself. It lets streams be cut, joined or switched cleanly at its edges.
+CMAF	Common Media Application Format	streaming, video, formats	A shared file layout for streamed video that works with both main delivery methods. One set of files serves most devices, saving storage.
+colour space transform	CST; color space transform	film, video, colour	A mathematical conversion of footage from one colour system to another, such as camera log to a TV standard. It fixes grey, flat footage more accurately than guessing.
+comp title	comparable title; comps	writing, publishing, business	A recent, similar book named to show who will buy yours. Choosing a giant bestseller or a very old book weakens the pitch.
+comparative measurement	comparative measuring	drawing, painting	Judging proportions by comparing parts with each other, such as how many heads tall a figure is. The drawing can be any size.
+concordance search		translation, language, software	Looking up a word or phrase in past translations to see how it was handled in context. It keeps wording consistent across documents.
+conform	conforming; online conform	video, editing, post production	Rebuilding the approved cut with the original full-quality files so it matches exactly. Mistakes show up as wrong frames, missing effects or bad resizes.
+contact improvisation	contact improv	dance	Unplanned dancing in which partners move through shared weight, touch and momentum. It teaches trust, balance and safe falling.
+content repurposing	content atomisation; content atomization	social media, marketing	Turning one long piece, such as a podcast, into clips, posts and articles. It fills a schedule without starting from nothing.
+content-aware fill		photography, retouching, software	A tool that fills a selected area with invented matching detail. Used to remove signs, wires or strangers, though repeats and warped lines can show.
+context match	101% match; ICE match; in-context exact match	translation, localisation, software	A stored translation whose sentence and surrounding text are the same as before. It is safer than a plain exact match and often needs little or no review.
+contraction and release		dance, choreography	A modern dance technique of sharply curling the torso as breath leaves, then letting it open. It gives movement strong, visible emotion.
+contrast pivot	pivot	film, video, colour	The brightness level that stays still when contrast is changed. If it is set wrongly, adding contrast makes the whole picture darker or lighter.
+contribution feed	contribution link	streaming, broadcast	The high-quality signal sent from an event to the studio or platform. Trouble here spoils the picture for every viewer.
+core shadow		drawing, painting, 3d	The darkest band of shadow on a rounded form, just past where the light ends. It makes a ball or cheek look solid.
+counterweight fly system	counterweight system	theatre, stage, equipment	Ropes, bars and balancing weights that raise scenery above the stage. If the weights are wrong, a bar can run away dangerously.
+cove light	cove lighting	film, lighting, cinematography	A curved wall of bounce or diffusion around the subject, lit by several lamps. The light wraps smoothly round a face with no visible shadow edge.
+cradled panel	cradled board	painting, materials	A flat wooden painting board with a frame of strips glued to the back. The strips resist warping and make it easy to hang.
+creator allowlisting	whitelisting; creator licensing	marketing, social media, advertising	A creator letting a brand run paid ads through the creator's own account. The ad shows the creator's name rather than the company's.
+cross-key lighting	crossed keys; cross lighting	film, lighting, video	Two lights placed so that each is the main light for one person and the edge light for the other. A quick way to light a conversation.
+crutch word	pet word	writing, speaking, faults	A word a writer or speaker leans on without noticing, such as just, really or basically. Searching a draft for it tightens the text.
+CTB gel	colour temperature blue	film, lighting, colour	Blue film placed over a warm lamp so that its light matches daylight. It cuts brightness heavily, so stronger lamps are needed.
+CTO gel	colour temperature orange	film, lighting, colour	Orange film placed over a lamp or window to make cool daylight look warmer, like an indoor bulb. Sold in strengths such as quarter, half and full.
+cue-only	cue only mode	theatre, lighting, software	Saving a lighting change so it affects a single cue and later ones stay as they were. It prevents one fix from altering the rest of the show.
+culling	photo culling	photography, workflow	Sorting through a shoot to throw out weak frames and mark the keepers before editing. It stops you spending hours on near-identical pictures.
+curiosity gap	information gap	writing, marketing, video	The space between what people know and what a title hints at. Too small is dull; too wide or unfulfilled becomes clickbait.
+dance captain		theatre, dance, roles	A cast member who keeps the dancing exact after the choreographer leaves. They teach replacements and tidy steps that have drifted.
+data levels	full range video; full swing	video, colour, graphics	Storing black and white at the very ends of the number range, as computer graphics do. Misread as video levels, the picture loses detail in its darkest and brightest parts.
+deep point of view	deep POV	fiction, writing	Narration so close to one character that phrases like "she felt" vanish. It makes readers live the scene instead of being told about it.
+deghosting	ghost removal	photography, retouching	Removing doubled shapes that appear when something moved between merged exposures. Look for it when leaves, waves or people turn semi-transparent.
+deliverables list	delivery schedule; delivery spec	film, broadcast, documents	A contract's list of every file, version and paper a producer must hand over. It covers masters, subtitles, music lists and legal documents.
+detuned lens	lens detuning	film, cinematography, lens	A lens deliberately altered to add flare, softness, blurred edges or lower contrast. Chosen when modern glass looks too clean and clinical.
+developmental edit	structural edit; substantive edit	writing, editing, publishing	Editing that looks at the big things: plot, order, argument and character. It should come before anyone fixes sentences or commas.
+devised theatre	devising; collective creation; devised theater	theatre	Making a show as a group from ideas, improvisation and research instead of starting from a finished script. The text comes last.
+diffusion filter	softening filter	film, photography, lens	Glass placed on a lens that spreads a little light around bright points. It softens skin and gives lamps a glow when digital footage looks too sharp.
+diffusion frame	diff frame	film, lighting, grip	A frame holding translucent cloth or plastic in front of a lamp or the sun. It enlarges the light source and softens hard shadows on faces.
+digital cinema package	DCP	film, cinema, formats	The set of files a cinema server plays instead of a film reel. It holds pictures, sound and subtitles, and may need a key to unlock it.
+dirty single	dirty close-up	film, cinematography, framing	A shot of one person with a sliver of the other person's shoulder or head in the foreground. It keeps the two people feeling connected.
+display rendering transform	DRT; output transform; display transform	film, video, colour	The step that turns wide-range scene colours into what a certain screen can show. It strongly decides contrast and how bright colours fade out.
+display-referred	output-referred; display-referred image	film, video, colour, 3d, graphics, games	Image values already shaped for a particular screen. Simple to use, but bright detail thrown away at that stage cannot be brought back.
+DMX universe	universe	lighting, theatre, film	One block of 512 control channels sent to stage or film lights. Large rigs need several, because each lamp uses many channels.
+do-not-translate list	DNT list; non-translatables	translation, localisation, documents	A list of names and terms that must stay in the original language. It stops product names and code being translated by mistake.
+dodge and burn	dodging and burning	photography, retouching	Lightening some small areas and darkening others by hand. It smooths uneven skin, shapes a face and leads the eye without blurring texture.
+double-system sound	dual-system sound	film, sound	Recording sound on a separate machine from the camera, then joining them in editing. It gives cleaner audio but every take must be synced.
+downstream key	DSK	streaming, broadcast, graphics	The last layer added on a video switcher, such as a logo. It stays on screen while the cameras behind it change.
+drop-frame timecode	drop frame; DF	video, broadcast, editing	A way of counting 29.97 frame video that skips certain numbers so the clock matches real time. No actual pictures are lost.
+dual native ISO	dual base ISO	film, cinematography, camera	A sensor with two sensitivity settings at which it performs at its cleanest. Switching to the higher one gives less grainy pictures in dim places.
+DVR window	rewind window; time-shift buffer	streaming, video	How far back viewers can rewind a live stream. Setting it to zero forces everyone to stay near the live moment.
+décalage	ear-voice span	interpreting, translation	The gap between hearing the speaker and giving the interpretation. Too short risks wrong sentences; too long strains memory.
+E&O insurance	errors and omissions insurance	film, law, insurance	Cover for a film's makers against claims such as copyright, defamation or using a person's likeness. Distributors often ask for it before release.
+editorial letter	edit letter; editorial report	writing, editing, publishing	A long letter from an editor explaining what works and what needs changing in a manuscript. Authors use it to plan the next draft.
+encoding ladder	bitrate ladder; ABR ladder; rendition ladder	streaming, video	The list of sizes and data rates a video is prepared in. A missing low rung makes viewers with weak connections suffer constant stalls.
+enterprise reporting	enterprise story	journalism	Original stories that reporters dig up themselves instead of covering press releases or events. It takes longer but gives readers something new.
+exit before video start	EBVS	streaming, video, measures	The share of people who leave after pressing play but before any picture appears. A high figure points to slow loading or long opening ads.
+exposure blending	digital blending; manual HDR	photography, retouching	Combining several exposures of one scene by hand with masks. It keeps detail in a bright window and a dark room without the fake HDR look.
+extemporaneous speaking	extemp speaking	public speaking	Speaking from a prepared outline without reading or memorising exact words. It sounds natural but still keeps to a plan.
+eye trace	eye-trace	film, editing	Where viewers are looking on the screen at the moment of a cut. If the next point of interest is far away, the cut feels jarring.
+faceless channel	faceless content	social media, video	A channel whose maker never appears, using voice-over, stock clips, screen recordings or animation. Easy to scale but harder to build trust.
+failover encoder	backup encoder; redundant stream	streaming, broadcast	A second machine sending the same live stream, ready to take over. Viewers keep watching when the main one crashes.
+fall and recovery		dance, choreography	A modern dance idea of giving in to gravity and then regaining balance. It gives movement a natural swing and sense of risk.
+faulty parallelism		writing, grammar, faults	Items in a list or pair that do not share the same form, such as "to run, swimming and a walk". Matching them makes the sentence smooth.
+feathering the light	feathered light	photography, lighting	Turning a lamp so its softer edge, not its bright centre, falls on the subject. It evens out light on faces and avoids hot spots.
+fig-leaf stance	fig leaf position	public speaking, body language	Standing with hands clasped low in front of the body. It looks nervous and closed; relaxed hands at waist height look more open.
+film print emulation	FPE; print film emulation	film, video, colour	A digital look that imitates cinema print film: denser colours, strong contrast and tinted shadows. Used when digital footage feels thin or electronic.
+filter word	filtering; filter words	fiction, writing, faults	Words such as saw, heard or noticed that put the character between reader and event. Cutting them makes prose more direct.
+flange focal distance	flange distance; register distance; flange depth	film, photography, lens	The exact gap between a camera's lens mount and its sensor. It decides which lenses can be adapted, and a small error stops them focusing at infinity.
+flash duration		photography, lighting	How long a burst of flash lasts. A shorter burst freezes splashes, hair and dancers that look blurred with an ordinary studio flash.
+flash frame	stray frame	video, editing, faults	One or two unwanted frames left between shots, seen as a quick blink or flicker. In film cameras, also an overexposed frame as the camera starts.
+flash sync speed	X-sync; sync speed	photography, lighting	The fastest shutter speed at which flash lights the whole frame. Go faster and a dark band covers part of the picture.
+flat lay		photography, ecommerce	Objects arranged on a flat surface and photographed from straight above. Common for clothes, food and kits when no model is used.
+flicker banding	LED banding; light banding	film, photography, lighting	Dark stripes or pulsing in pictures when lamps switch on and off faster than the eye sees. Changing shutter speed or using flicker-free lamps cures it.
+floppy flag	floppy; floppy cutter	film, lighting, grip	A black cloth panel with a second flap that folds down to double its size. It blocks stray light over a large area without a second stand.
+focal reducer	speed booster; telecompressor	photography, cinematography, lens	An adapter with glass inside that shrinks a large lens's picture onto a smaller sensor. It widens the view and brightens the image by about a stop.
+focus peaking	peaking	film, photography, camera	Coloured outlines drawn on a camera screen around the sharpest edges. It helps manual focusing when you cannot tell by eye what is sharp.
+focus session	light focus; focusing call	theatre, lighting	The work of pointing and shaping every hung lamp to its planned spot. If it is rushed, faces go dark in key places.
+focus shift		photography, lens, faults	The sharpest point moving slightly when the aperture is narrowed after focusing. Close-ups come out soft although focus was right.
+focus throw	focus rotation	film, cinematography, lens	How far the focus ring turns from its closest distance to infinity. A long throw makes smooth, exact focus pulls easier; a short one makes them twitchy.
+forced narrative subtitle	forced narrative; FN	translation, subtitles, film	A subtitle for foreign speech or important on-screen signs shown even when subtitles are off. Without it, viewers of a dubbed film miss the meaning.
+forced turnout	cheating turnout	dance, ballet, faults	Twisting the feet outwards further than the hips allow. Knees and ankles take the strain, and arches often roll in.
+form shadow		drawing, painting	The shaded side of an object that turns away from the light. Its edge is softer than that of a shadow thrown on another surface.
+frame blending	frame mixing	video, editing	Filling the gaps in slowed footage by mixing neighbouring frames together. It hides stutter but leaves ghostly double images.
+frame guides	frameline markers	film, video, camera	Lines on a camera monitor showing where the final picture will be cropped. They keep heads and microphones right for each planned shape.
+frame within a frame	sub-framing	film, photography, framing	Using a doorway, window or mirror in the scene to surround the subject. It draws the eye and can make a person feel watched or confined.
+framing chart	frameline chart	film, cinematography, editing	A chart filmed at the start of a job that shows the exact final frame area. It prevents editors and effects teams from cropping shots wrongly.
+free-lensing	lens whacking	photography, cinematography, lens	Holding a detached lens in front of the camera and tilting it by hand. It gives drifting focus and light leaks for a dreamy or unstable look.
+frequency separation		photography, retouching	Splitting a photo into one layer for fine texture and another for colour and tone. Blotchy skin can be evened out without wiping away pores.
+full post-editing	FPE	translation, localisation	Correcting machine-translated text until it reads like good human work. Needed for published material, contracts and brand pages.
+fuzzy match	partial match	translation, localisation, software	A stored earlier translation of a sentence that is similar but not identical. It gives a head start, though small differences are easy to miss.
+gamma shift	QuickTime gamma shift	video, colour, faults	A finished video looking paler or darker in one player than in the editing program. The players read its colour label differently; the picture data may be fine.
+gamut compression	reference gamut compression	film, video, colour	Gently pulling extreme colours back inside the range that can be handled. It cures harsh patches and black fringes around blue LEDs and neon signs.
+gamut mask	gamut masking	painting, colour, design	A shape laid over a colour wheel to limit which colours may be used. It keeps a picture's mood consistent and stops random bright spots.
+ghost mannequin	invisible mannequin; hollow man	photography, fashion, ecommerce	Clothing shown with a body's shape but no visible model or dummy. It is made by joining photos of the outside and the inside of the neck.
+given circumstances		theatre, acting	The facts of a character's situation in the script: who, where, when and what has just happened. Lines sound empty when an actor skips them.
+glass-to-glass latency	end-to-end latency; camera-to-screen delay	streaming, video, broadcast	The full delay from the camera lens to the viewer's screen. If it is long, chat replies arrive late and neighbours cheer a goal first.
+global shutter		film, cinematography, camera	A sensor that captures every pixel at the same instant. It avoids leaning buildings, wobbly footage and half-lit frames when there is fast movement, flash or screens in the shot.
+going up on a line	going up; drying	theatre, acting, slang	Forgetting your words in the middle of a performance. Other actors may cover, or a prompter gives the next line.
+graded wash	gradated wash	painting, watercolour	A watercolour layer that fades smoothly from dark to light or one colour to another. Often used for skies; streaks mean the paint dried too soon.
+grading suite	colour suite; DI suite	film, colour, rooms	A dim, neutral grey room with a calibrated screen where a film's final colour is set. Coloured walls or daylight would mislead the eye.
+green spike		film, lighting, colour	Extra green energy in the light of some tubes and LEDs that the eye barely notices but cameras record. Skin turns sickly and does not match other lamps.
+halation	red halation; film halation	film, photography, colour	A reddish glow around bright lights on film, caused by light bouncing back through the film base. Digital looks add it for a softer, vintage feel.
+hanging a lantern	lampshading; hang a lantern on it	screenwriting, tv, slang	Having a character point out an unlikely event so the audience forgives it. It covers a weak spot in the plot without fixing it.
+hard magic system		fiction, fantasy, writing	Magic with clear rules and costs that readers understand, so it can fairly solve problems. If vague, solutions feel like cheating.
+hard-coded string	hardcoded text	localisation, software, faults	On-screen text written directly into program code. It keeps showing in the original language after everything else has been translated.
+hat on a hat		screenwriting, comedy, slang	Adding a second joke or odd idea on top of one that already works. The two compete, so taking one away makes the moment stronger.
+HDR reference white	diffuse white; graphics white	video, colour, broadcast	The brightness given to ordinary white, such as paper or titles, in high dynamic range video, often 203 nits. It stops captions from dazzling viewers.
+head-hopping	head hopping	fiction, writing, faults	Jumping between different characters' thoughts in one scene without a clear break. Readers lose track of whose feelings they are in.
+healing brush		photography, retouching, software	A brush that copies texture but matches the colour and light around the target. Good for spots, dust and wrinkles on skin.
+hermit crab essay		writing, nonfiction	An essay that borrows another form, such as a recipe, form letter or exam paper, to tell a personal story. The shape adds distance or wit.
+high-end retouching	texture-preserving retouching	photography, retouching	Slow, careful photo clean-up that keeps pores, fine lines and natural shape visible. Ask for it when retouched faces look like plastic.
+high-speed sync	HSS; FP sync	photography, lighting	Flash firing in rapid pulses so that very fast shutter speeds can be used. It allows blurred backgrounds in bright sun, but the flash is weaker.
+highlight rolloff	highlight roll-off	film, cinematography, colour	How gradually bright areas fade to pure white. A gentle rolloff looks like film; an abrupt one leaves hard-edged white patches on windows, skies and foreheads.
+hold rate		social media, video, marketing	Of the people who got past the opening, the share who keep watching to a later point. A low figure means the middle drags or breaks the promise.
+hook rate	thumb-stop rate; three-second view rate	social media, video, marketing	The share of people shown a video who watch past its first few seconds. A low figure means the opening is not stopping the scroll.
+hot pixel		photography, video, faults	A single dot that glows red, green, blue or white, mostly in long exposures, at high ISO or when the sensor is warm. It is a sensor fault, not dust.
+hot set		film, production	A set that must not be touched because filming there is not finished. Moving a cup or chair would make the next shots fail to match.
+hot-pressed paper	HP paper	painting, drawing, materials	Very smooth paper good for fine lines and detail. Washes slide and dry quickly on it, so streaks show more than on rough paper.
+hue skew		film, colour, 3d	Bright colours sliding to a different hue when each channel is squeezed separately, such as fire turning yellow or blue light turning cyan.
+hue versus saturation curve	hue vs sat	film, video, colour	A graph that makes one chosen colour stronger or weaker without touching others. Handy for calming neon grass or a too-red face.
+image averaging	noise stacking; median stacking	photography, retouching	Merging many frames of the same still scene to cancel random noise. It also makes moving water or passing people fade away.
+impromptu speaking	off-the-cuff speaking	public speaking	Speaking with little or no time to prepare, such as answering a surprise question. A simple structure stops rambling.
+in-camera visual effects	ICVFX; in-camera VFX	film, virtual production	Capturing the digital background and actors together in one shot using LED walls that follow the camera. It leaves less background replacement for later.
+in-context review		translation, localisation	Checking a translation where it will really appear, often by someone in the target country. It reveals words that are correct but wrong for that spot.
+incident metering	incident reading	photography, film, lighting	Measuring the light falling on a subject with a meter held beside it. Dark or pale clothes do not fool it, unlike a camera's own meter.
+inner frustum	camera frustum	film, virtual production	The part of an LED wall the camera actually sees, drawn in full quality with correct perspective. The rest of the wall mainly provides light and reflections.
+intermediate codec	editing codec; mezzanine codec	video, editing, formats	A video format made for smooth editing instead of small files. Converting phone or camera clips to it cures jerky playback.
+internal summary		public speaking, writing	A quick recap in the middle of a talk before moving on. Listeners cannot turn back a page, so it helps them keep up.
+interoperable master format	IMF	film, broadcast, formats	A package standard that keeps a film's pictures, sounds and subtitles as separate parts with playlists. Many language or edited versions can share the same material.
+IR pollution	infrared contamination	film, cinematography, colour	Infrared light leaking onto a sensor, often when strong darkening filters are used. Black clothes turn brown or reddish; an infrared-blocking filter prevents it.
+ISO invariance	ISOless sensor	photography, camera	When brightening a dark photo later gives nearly the same noise as using a higher ISO at first. It lets you protect highlights safely.
+ISO recording	isolated recording; iso feed	streaming, video, broadcast	Recording each camera separately as well as the switched show. It lets you fix a wrong cut or a missed reaction afterwards.
+isolation coat		painting, materials	A clear permanent layer between an acrylic painting and its removable varnish. It protects the paint when the varnish is cleaned off later.
+jello effect	jello wobble	film, video, camera	Footage that wobbles like jelly because the camera vibrates while its sensor reads row by row. Common on drones, car mounts and handheld long lenses.
+Johnson box		copywriting, marketing, print	A framed summary of the main offer placed at the top of a sales letter or email. Hurried readers get the point before the greeting.
+kabuki drop	kabuki reveal	theatre, events, effects	A cloth released all at once from above to fall and reveal what is behind. Used for sudden openings at shows and launches.
+keyframe interval	GOP length; GOP size; I-frame interval	streaming, video	How often a complete picture is sent in a compressed stream. Many platforms want two seconds; longer gaps slow down joining and quality changes.
+keystone correction	perspective correction; keystoning fix	photography, architecture	Straightening buildings that seem to lean backwards because the camera was tilted up. It crops and stretches the picture, so leave space around the subject.
+Laban movement analysis	LMA	dance, acting, animation	A system for describing movement by body, effort, shape and space. It gives words for why one walk looks heavy and another light.
+latency drift	live edge drift	streaming, video	A viewer slowly falling further behind the live moment after pauses for loading. Players fix it by speeding up slightly or skipping ahead.
+layer mask		photography, design, software	A black, white and grey map that hides or shows parts of a layer without deleting anything. Paint on it again to bring the hidden part back.
+laying pipe	laying in exposition	screenwriting, tv, slang	Putting in the information a later scene will need. It is a fault when viewers can feel the setup being delivered.
+LED volume	LED stage; volume; virtual production stage	film, virtual production, video, effects, compositing	A studio wrapped in large LED screens showing a moving digital background behind the actors. It gives real reflections and light without green screen spill.
+legal read	libel read; pre-publication review	journalism, law	A lawyer's check of a story before release for risks such as defamation, privacy or contempt. It often leads to softer wording or more proof.
+lens grid	distortion grid; lens distortion chart	film, visual effects, lens	A chart of straight lines filmed with each lens to record how it bends the picture. Added digital objects then line up at the frame edges.
+lens rehousing	rehoused lens; cine rehousing	film, cinematography, lens	Putting old photo glass into a new cinema barrel with long focus travel, gears and clear marks. It keeps the vintage look but makes focus pulling reliable.
+lie the character believes	the lie; character misbelief	screenwriting, fiction, storytelling	A false idea about life that drives a character's bad choices. The story tests it until they give it up or are ruined by it.
+lift gamma gain	lift, gamma, gain wheels; three-way color corrector	film, video, colour, 3d, graphics, games	Three controls that mainly adjust shadows, midtones and highlights, with some overlap. The basic tools for balancing a shot's brightness and colour.
+lifted blacks	milky blacks; raised blacks	film, photography, colour	Shadows that never reach true black, giving a faded, hazy look. Done on purpose for nostalgia, or a fault when footage seems washed out.
+light falloff	fall-off	film, lighting, photography	How quickly light gets dimmer with distance. A lamp close to a person darkens the background fast; a far one lights the whole room evenly.
+light post-editing	LPE	translation, localisation	Fixing only the errors that make machine-translated text wrong or hard to understand. Style may stay clumsy; it suits internal or short-lived text.
+lighthouse technique	lighthouse effect	public speaking	Sweeping your gaze slowly across the whole room so each part feels included. It helps speakers who stare at slides or one friendly face.
+line edit	line editing; stylistic edit	writing, editing, publishing	Editing sentence by sentence for clarity, rhythm and tone. It goes deeper than correcting grammar but leaves the structure alone.
+linguistic quality assurance	LQA; language quality assurance	translation, localisation, games	Checking translated text for errors, often inside the running app or game. It catches cut-off words, wrong context and clumsy phrasing.
+live edge		streaming, video	The newest point of a live stream that a player can show. Playing very close to it cuts delay but leaves little protection from stalls.
+locale fallback	fallback locale; language fallback	localisation, software	The language shown when a translation is missing, such as general Spanish for Mexican Spanish. Set wrongly, users see blank text or codes.
+locked pages		screenwriting, production	Freezing a script's page numbers once planning starts, so new material becomes pages such as 12A. Everyone's notes still point to the right place.
+long-GOP	interframe compression; long GOP	video, editing, formats	Compression that stores a full picture only now and then and just the changes in between. Files are small but harder to edit smoothly.
+longitudinal chromatic aberration	axial chromatic aberration; LoCA; bokeh fringing	photography, lens, faults	Magenta edges in front of the focus point and green ones behind it, seen with wide apertures. Stopping the lens down reduces it.
+loop lighting		photography, film, lighting	A portrait setup in which the nose throws a small slanted shadow onto the cheek. It suits most faces and is softer in mood than a half-dark face.
+lost and found edges	lost edge; found edge	painting, drawing	Edges that melt into the background in some places and are sharp in others. Pictures with every outline equally hard look cut out and stiff.
+low-latency HLS	LL-HLS	streaming, video	A version of a common streaming method that sends video in very small parts. It cuts the delay from many seconds to a few.
+luminance noise	luma noise	photography, video, faults	Random light and dark grain in a picture, like film grain. Removing too much of it also removes real texture such as hair and fabric.
+luminosity mask	luminosity masking	photography, retouching	A selection based on how bright each part of a photo is. It lets you darken a sky or lift shadows with no visible edge.
+machine translation post-editing	MTPE; PEMT; post-editing	translation, localisation, ai	A person correcting text that a machine translated first. The amount of fixing agreed on decides price and quality, so it should be stated.
+magic if		theatre, acting	Asking "what would I do if I were in this situation?" to find honest behaviour. It helps when acting feels like pretending.
+market sophistication	stages of market sophistication	copywriting, marketing	How many similar promises buyers have already heard. In a tired market, plain claims fail and you need a new angle or method.
+marking		dance, theatre, rehearsal	Going through steps or songs with small, low-effort movements to save energy. The opposite is performing full out.
+marking rehearsal		film, production	A short run of the scene for the crew, during which tape marks are placed for each actor's stops. Focus and lighting are then set to those spots.
+marley floor	vinyl dance floor; dance vinyl	dance, theatre, materials	A rolled vinyl surface that gives dancers controlled grip. It is laid over a springy base and taped, since loose edges trip people.
+masstone	mass tone; top tone	painting, colour, materials	A paint's colour when applied thickly straight from the tube. It can differ a lot from how the same paint looks thin or mixed with white.
+match frame		video, editing	A command that finds the exact original frame a timeline clip came from. It helps you recover more of a shot or its missing sound.
+matte box		film, cinematography, camera	A shaded frame on the front of a lens that holds filters and blocks stray light. It helps when flares wash out the shot or filters need quick changes.
+MaxCLL	maximum content light level	video, colour, formats	The brightness of the single brightest pixel in an HDR programme. Televisions may read it to decide how to squeeze highlights they cannot show.
+MaxFALL	maximum frame-average light level	video, colour, formats	The highest average brightness of any one frame in an HDR programme. It warns screens about scenes that may need overall dimming.
+memory colour	memory color	colour, photography, film	A colour people know well, such as skin, sky, grass or a familiar fruit. Viewers notice quickly if it looks wrong, so it is corrected first.
+menace arm	menace boom	film, lighting, grip	A long, strong arm fixed to a heavy stand to hold a lamp high over a set. It keeps the stand itself out of the picture.
+message house	messaging house	public speaking, public relations, documents	A one-page plan with one main message as the roof, a few supporting messages and facts below. It keeps several speakers consistent.
+message match	ad scent; scent trail	copywriting, marketing, web	Keeping the words and offer on a landing page the same as in the ad that led there. A mismatch makes visitors leave at once.
+messaging hierarchy	message hierarchy	copywriting, marketing, documents	An ordered plan of what to say first, second and third. It cures pages where every point shouts equally and nothing stays in mind.
+mezzanine file	mezzanine master; mezz	video, broadcast, formats	A high-quality, lightly compressed copy used to make all other versions. It is smaller than the master but holds up to being compressed again.
+minus green		film, lighting, colour	A pale magenta filter or lamp setting that cancels a green tint from fluorescent or cheap LED light. Used when skin looks sickly.
+mixed colour temperature	mixed lighting; mixed color temperature	film, photography, lighting	Warm and cool lamps lighting the same scene, such as window light plus indoor bulbs. One side looks blue and the other orange, and no single white setting fixes both.
+modular creative		marketing, video, advertising	Filming several openings, middles and endings that can be mixed into many ads. It shows which opening works without shooting everything again.
+Monroe's motivated sequence		public speaking, persuasion	A five-step order for persuasive talks: attention, need, solution, picturing the result, action. It suits speeches asking people to do something.
+moonbox	moon box	film, lighting, cinematography	A large soft box lifted by a crane to light a night exterior from above. It gives broad, faint light that passes for moonlight.
+MORE and CONT'D	dialogue continueds	screenwriting, formatting	Marks showing that a speech carries on over a page break or after an action line. They stop readers losing track of who is talking.
+morph cut	fluid morph; smooth cut	video, editing, interviews	A transition that blends two similar shots of a face to hide a removed word. It fails visibly if the head has moved.
+mother colour	mother color	painting, colour	One colour mixed in small amounts into all the others on a palette. It pulls together a picture whose colours seem to fight.
+motivated camera move	motivated movement	film, cinematography	A camera move caused by something in the scene, such as a person standing up or looking away. Moves without such a reason can feel restless or showy.
+motivated lighting		film, lighting, cinematography	Lighting that seems to come from something in the scene, such as a window or lamp, even when hidden film lights do the work. It keeps a scene believable.
+MQM	multidimensional quality metrics	translation, localisation, measures	A shared way of scoring translations by type and seriousness of error. It replaces vague comments such as "it reads badly" with counts.
+multicam clip	multicam editing; multi-camera clip	video, editing	Several cameras' footage lined up in one clip so the editor can switch angles while playing. It saves syncing each angle by hand.
+natural sound	nat sound; nats	journalism, television, radio	Real background sound from a scene, such as traffic or chanting, used in a report. Without it, a story feels flat and distant.
+NCLC tag	colour tag; color tag	video, colour, formats	A small label in a video file telling players which colour standard to use. A wrong label makes exports look washed out or too dark.
+nested sequence	nest; compound clip	video, editing	A timeline placed inside another as if it were a single clip. It keeps complex sections tidy and lets one effect cover them all.
+news peg	news hook; time peg	journalism, writing	The current event that gives a story a reason to run today. An evergreen idea often needs one before an editor accepts it.
+no-surprises letter	no surprises letter	journalism, law, documents	A letter setting out what a story will say about someone before it is published, asking for a reply. It catches errors and shows fairness.
+node tree	node graph	film, colour, visual effects	A map of connected boxes, each doing one correction or effect to the picture. The order matters, and it shows how a look was built.
+note behind the note		screenwriting, writing, editing	The real problem that a reader's odd suggestion points to. Fixing that is often better than doing literally what they asked.
+nut graf	nut graph; nutgraf; nut paragraph	journalism, writing	The paragraph that says what a story is about and why it matters now. Readers feel lost after a scene-setting start when it is missing.
+objection handling		copywriting, sales	Text that answers the doubts stopping people from buying, such as price, effort or trust. Used when visitors are interested but do not act.
+occlusion shadow	contact shadow	drawing, painting, 3d	The very dark accent where two surfaces touch and almost no light gets in. Without it, objects seem to float.
+offer stack	value stack	copywriting, marketing, sales	Listing everything included in an offer, often with separate values, before showing one price. It makes the total feel worth more; inflated values harm trust.
+oiling out		painting, materials	Rubbing a very thin film of oil or medium into dull dry patches before painting on. It brings back the true colour so new paint matches.
+OMF	Open Media Framework	sound, video, formats	An older file format for moving audio edits from video software to sound software. It has size limits, so AAF has mostly replaced it.
+on background	background attribution	journalism, interviews	An agreement that information may be used but the person is described only in general terms, such as "an official". Exact terms vary, so agree them first.
+on-the-nose dialogue	on the nose	screenwriting, fiction, dialogue	Lines in which people say exactly what they feel or explain the point. It sounds unnatural because real people hint, dodge and hide.
+on-white photography	pure white background	photography, ecommerce	Product pictures on a background that is fully white with no grey corners. Many online shops require it.
+onion-ring bokeh	onion rings	photography, lens	Fine rings visible inside blurred light discs, left by the way some aspherical lens parts are made. It makes a soft background look busy.
+online edit	online; onlining	video, editing, post production	The finishing stage where full-quality footage, titles, effects and fixes are put together for delivery. It follows once the creative cut is approved.
+open gate	full-sensor recording	film, cinematography, camera	Recording the whole height and width of the sensor instead of a widescreen slice. The extra picture lets you reframe later for both wide and vertical versions.
+open writing assignment	OWA	screenwriting, film, business	A project a studio already owns and for which it seeks a writer. Several writers pitch their approach for the same job.
+optical flow retiming	optical flow	video, editing	Slow motion made by inventing new frames between real ones. It looks smooth, but edges can melt or warp around fast movement.
+output sharpening		photography, printing	Final sharpening suited to the picture's size and use, such as glossy paper or a phone screen. Prints that look soft often lack it.
+paper stretching	stretching watercolour paper	painting, watercolour, materials	Soaking paper and fixing it to a board to dry tight. It prevents thin sheets from buckling into hills when wet paint goes on.
+paper tech		theatre, rehearsal	A meeting where the stage manager, director and designers go through the script and write down each cue. It saves hours once actors are on stage.
+parenthetical	wryly	screenwriting, formatting	A short note in brackets under a character's name saying how to speak a line. Too many annoy actors and directors.
+parfocal lens	parfocal zoom	film, photography, lens	A zoom lens that stays in focus as you zoom in or out. Without one, the picture goes soft during a zoom and needs refocusing.
+passive protagonist		screenwriting, fiction, faults	A main character to whom things simply happen, with few choices of their own. Readers call the story slow even when plenty occurs.
+path to white	highlight desaturation	film, colour, 3d	How a strong colour loses colour and turns white as it gets brighter, as film does. Without it, bright flames and neon look flat and artificial.
+peak concurrent viewers	PCV; peak CCV	streaming, measures	The largest number of people watching at the same moment. It shows how much capacity was needed, unlike total views.
+photosensitive epilepsy test	PSE test; Harding test	video, broadcast, safety	An automatic check for flashing, strong red changes and patterns that could trigger seizures. Many broadcasters reject programmes that fail.
+pivot language	bridge language	translation, interpreting	A middle language used when no one works directly between two others, such as Finnish to Korean through English. Errors in the middle step spread.
+pixel mapping		film, lighting, stage	Driving each small section of LED lamps from a video picture. It makes tubes or panels play fire, traffic or moving colour across a set.
+playable action		theatre, acting	A verb an actor can do to another person on a line, such as tease or warn. It replaces vague directions like "be sadder". Choosing one for every line is called actioning.
+plural category	plural rules; plural forms	localisation, software, language	The groups of numbers that need different word forms in a language. English has two, Arabic six; ignoring them gives "1 files".
+plus green	plus green gel	film, lighting, colour	A pale green filter or lamp setting that makes film lights match greenish tubes in a real building. The green is then removed from the whole picture later.
+poor man's process	poor man's process trailer	film, cinematography, lighting	Faking a moving car in a studio by shaking a parked one and passing lights across it. It avoids towing a vehicle on real roads.
+pope in the pool		screenwriting, slang	Hiding dull but needed information behind something odd or funny to watch. It keeps attention while facts are given.
+premise pilot		tv, screenwriting	A first episode that shows how the whole situation came about. It explains the setup but may not show what an ordinary episode feels like.
+PREP method	point, reason, example, point	public speaking, writing	A simple answer shape: make a point, give a reason, add an example, repeat the point. Handy when put on the spot.
+primary correction	primary grade; base grade	film, video, colour	Adjusting the colour and brightness of a whole shot. It comes first, to fix exposure and tint before working on single areas.
+printer lights	printer points; printer light controls	film, video, colour	Colour changes made in even steps of red, green and blue over the whole picture, copied from film laboratories. Good for quick, natural-looking balance.
+probe lens	macro probe lens	film, cinematography, lens	A long, thin tube-shaped lens that can film extremely close or slide between small objects. Used for glides through food, plants and miniature sets.
+problem-agitate-solve	PAS formula; PAS	copywriting, marketing	A copy pattern that names a problem, makes its cost felt, then offers the answer. Useful when a page lists features and nobody cares.
+program and preview	programme and preview bus; PGM/PVW	streaming, broadcast, equipment	Two outputs of a switcher: what viewers see now and what is lined up next. Checking the second avoids putting a wrong shot on air.
+promise of the premise	fun and games	screenwriting, storytelling	The scenes that give the audience what the idea or poster led them to expect. If they are missing, a story feels like a bait and switch.
+property release	location release	photography, film, documents	Written permission from an owner to use pictures of a private building or artwork commercially. Stock agencies often ask for it.
+proxy workflow	proxy editing; proxies	video, editing	Editing with small, light copies of the footage and swapping back to the full files at the end. It fixes stuttering playback on slow computers.
+psychic distance	narrative distance	fiction, writing	How close the narration sits to a character's thoughts, from a wide outside view to raw inner feeling. Sudden jumps feel awkward.
+punch-in zoom	jump-cut zoom	social media, video, editing	Enlarging every other cut of a talking person slightly so that removed pauses look intended. It hides jumps without extra footage.
+purple fringing		photography, lens, faults	Violet edges around dark objects against bright light, such as branches against sky. It comes mostly from the lens and is reduced in editing.
+put-in rehearsal	put-in	theatre, rehearsal	A rehearsal for a replacement performer joining a show that is already running. The rest of the cast fits around the newcomer.
+QC report	quality control report	video, broadcast, documents	A list of faults found in a finished programme, such as black frames, sound clicks or misspelt titles. Broadcasters may refuse delivery until these are fixed.
+quality estimation	machine translation quality estimation; MTQE	translation, ai	Software guessing how good a machine translation is without a correct version to compare. It decides which sentences need a person to look.
+quick rig	quick-change rig	theatre, costume	Altering a costume with snaps, magnets or false fronts so it comes off in seconds. Used when an actor has almost no time between scenes.
+reading speed	subtitle reading speed; CPS	translation, subtitles	How fast viewers must read a subtitle, usually counted in characters per second. If people cannot finish the text, it must be shortened or held longer.
+readout speed	sensor readout time; rolling shutter readout	film, photography, camera	How long a sensor takes to read one whole frame, given in milliseconds. A slow figure means more leaning, wobble and light banding in the picture.
+rear-curtain sync	second-curtain sync; rear sync	photography, lighting	Firing the flash at the end of a long exposure instead of the start. Light trails then follow behind a moving subject, not in front.
+reason to believe	RTB	copywriting, marketing, advertising	The fact that backs up a promise, such as a test result, guarantee or ingredient. Without one, claims sound like empty boasting.
+rebuffering ratio	buffering ratio; stall ratio	streaming, video, measures	The share of viewing time spent frozen while loading. A small rise quickly makes people leave.
+reconform	re-conform	video, editing, post production	Updating finished sound, colour or effects work after the picture edit has changed. It is the costly result of recutting a locked film.
+rehearsal report		theatre, stage management, documents	A daily note from stage management on what was done, running times, injuries and requests to each department. It stops problems being forgotten.
+relay interpreting	relay	interpreting, translation	Interpreting from another interpreter's version instead of from the speaker directly. Used at meetings with many languages, and it adds delay.
+remote production	REMI; at-home production	streaming, broadcast	Sending camera signals from an event to a distant control room where the show is made. It cuts travel but relies on strong links.
+remote simultaneous interpreting	RSI	interpreting, events	Live interpreting done from a distance through an online platform. Poor microphones tire interpreters and cause missed words.
+respeaking	voice writing	subtitles, accessibility, broadcast	Making live captions by repeating what is said into speech recognition software trained to one voice. It is cleaner than captioning the noisy original sound.
+retention editing	high-retention editing	social media, video, editing	A fast editing style with frequent zooms, sounds, captions and cuts meant to stop people leaving. Overdone, it feels tiring and cheap.
+retouching varnish	retouch varnish	painting, materials	A thin, light varnish used on an oil painting that is touch-dry but not fully cured. It evens out dull patches until a final varnish is safe.
+review mining		copywriting, marketing, research	Reading customer reviews to collect the exact words people use for their problems and wishes. It fixes copy that sounds like the company talking to itself.
+revision pages	colour pages; color pages	screenwriting, production	New script pages printed on a different colour for each round of changes. Cast and crew can see at once whether theirs are up to date.
+RGB parade	parade scope	film, video, colour	Three brightness graphs side by side for red, green and blue. If one sits higher in something meant to be white, the shot has a tint.
+rights-managed	RM licence	photography, law, business	Stock pictures priced for each particular use, time and place. It can offer exclusivity, unlike royalty-free pictures sold to anyone.
+RIST	Reliable Internet Stream Transport	streaming, broadcast, networking	An open way of sending professional live video over unreliable internet links by resending lost data. Often compared with SRT.
+roll edit	rolling edit; rolling trim	video, editing	Moving the cut point between two clips so one gets longer and the other shorter. The total length stays the same.
+rolling shutter	line-by-line readout	film, cinematography, camera	A sensor that records the picture row by row instead of all at once. Fast pans make upright poles lean, and flashes can light only part of the frame.
+rolling shutter skew	skew	film, video, camera	Straight upright things leaning sideways when the camera or subject moves quickly, caused by the sensor reading the top of the frame before the bottom.
+RTMP	Real-Time Messaging Protocol	streaming, video, networking	An older method still widely used to send a live stream from an encoder to a platform. It is simple but limited in newer video formats.
+rule of six	Murch's rule of six	film, editing	Walter Murch's ranking of what makes a good cut, with emotion first, then story, rhythm, eye position, screen direction and space.
+runner	comedy runner	screenwriting, comedy, tv	A small joke or thread that returns several times in an episode, changing slightly each time. It ties scenes together without being a full plot.
+sagging middle	soggy middle; second-act slump	screenwriting, fiction, faults	A long middle part where events repeat and nothing gets harder. New obstacles, reversals or a stronger midpoint usually help.
+scene and sequel	scene-sequel structure	fiction, writing, storytelling	A pattern where an active scene ends badly and is followed by a reaction and a new decision. It balances fast parts with time to feel.
+scene objective	character objective	screenwriting, acting, storytelling	What a character is trying to get from the others in one particular scene. Clear aims that clash turn chat into drama.
+scene turn	value shift; scene reversal	screenwriting, fiction, storytelling	The moment in a scene when the situation changes for better or worse. A scene without one often feels as if nothing happened.
+scene-referred	scene-referred workflow; scene-referred image	film, video, colour, 3d, graphics, games	Image values that stand for the light in the real scene, not a screen's limits. Exposure changes behave naturally, and one grade can feed several screen types.
+schmuck bait	shmuck bait	screenwriting, tv, slang	A threatened twist that the audience knows will not happen, such as killing the lead mid-season. It feels like a cheap trick.
+screen moiré	moiré on LED wall	film, video, photography	Wavy or rainbow patterns when a camera films a screen, because the grids of screen and sensor clash. Changing distance, angle or focus reduces it.
+script coverage	reader's report; coverage	screenwriting, film, documents	A reader's short report on a script with a summary, comments and a verdict such as pass or consider. Busy producers often read it instead.
+SCTE-35	ad marker	streaming, broadcast, advertising	A standard signal inside a live stream marking where breaks start and end. Later systems use it to insert adverts or switch programmes.
+SDH	subtitles for the deaf and hard of hearing	subtitles, accessibility, film	Subtitles that also show who is speaking and important sounds, such as a door slamming. Made for people who cannot hear the soundtrack.
+seamless loop	perfect loop; loopable ending	social media, video, animation	An ending that flows straight back into the opening so viewers do not notice the restart. It raises repeat views on short clips.
+secondary correction	secondary grade; secondaries	film, video, colour	Changing just one colour or area of a shot, such as brightening a face or deepening the sky, while the rest stays the same.
+secondary slugline	mini-slug; subheader	screenwriting, formatting	A short capitalised line that moves to another spot within the same location. It keeps a script quick to read without a full new heading.
+self-tape	self-taped audition	acting, film, theatre	An audition the actor films at home and sends in. Clear sound, plain background and a good reader matter more than fancy equipment.
+sends per reach	share rate	social media, video	How often people privately pass a post to a friend, compared with how many saw it. A strong sign that content will spread to strangers.
+sensor dust	dust spots; dust bunnies	photography, faults	Specks on a camera sensor that appear as soft grey spots in the same place in every picture. Easiest to see in plain skies at narrow apertures.
+setup and payoff	plant and payoff; planting	screenwriting, fiction, storytelling	Showing something early that matters later. A twist with no setup feels random; a setup with no payoff feels like a loose end.
+shaper LUT	prelut	film, colour, visual effects	A first curve that squeezes a wide range of light into a form a 3D table can sample well. It prevents clipped highlights and rough shadows.
+sharpening halo	edge halo	photography, video, faults	A pale or dark outline along edges caused by too much sharpening. It shows most where dark roofs or trees meet a bright sky.
+shin buster	shinbuster; shin kicker	theatre, dance, lighting	A lamp fixed at shin height, about 30 cm up a stand in the wings. It lights dancers from the side without lighting the floor.
+short lighting	narrow lighting; upstage key; far-side key	photography, film, lighting	Putting the main light on the side of a turned face that is farther from the camera. The nearer side falls into shadow, which adds depth and makes faces look slimmer.
+short siding	short-sided framing	film, cinematography, framing	Placing a person close to the edge they are looking towards, leaving empty space behind them. It makes a shot feel tense, trapped or off balance.
+shot change	subtitle shot change; scene cut	translation, subtitles, editing	A cut between camera shots, used as a timing guide for subtitles. Text that starts or ends just beside one, or hangs across it, looks like a flicker.
+shot matching	shot match; matching shots	film, video, colour	Making shots from different cameras or times of day look as if they belong together. Needed when a scene changes colour at every cut.
+show LUT	show look; hero LUT	film, colour, cinematography	One colour look designed for a whole production and used on set, in editing and in effects. It keeps everyone judging the same picture.
+shutter angle	motion blur shutter angle	film, cinematography, camera, 3d, graphics, games	Exposure time described as part of a circle: 180 degrees means each frame is exposed for half its duration. Smaller angles look crisp and choppy, larger ones look smeared.
+sickled foot	sickling	dance, ballet, faults	A pointed foot that curves inwards at the ankle, breaking the line of the leg. It looks weak and makes ankle sprains likelier.
+signposting	verbal signpost; signpost language	public speaking, writing, teaching	Phrases that tell listeners where they are, such as "my second point". It helps when an audience gets lost in a talk.
+sinking in	sunken colour; sinking	painting, faults	Dull, matt patches in an oil painting where the layer below has soaked up the oil. Dark areas look grey and lose depth.
+sitzprobe	sitz probe	theatre, opera, music	The first rehearsal where singers and orchestra perform together, sitting down without acting. Balance and timing problems are found here.
+skin tone line	skin tone indicator; flesh line	film, video, colour	A guide line on a vectorscope near which the hue of human skin usually falls. It shows when faces have drifted too green or too pink.
+slide edit	slide trim	video, editing	Moving a clip earlier or later between its neighbours, which stretch or shrink to fit. The clip's own content stays unchanged.
+slip edit	slip trim	video, editing	Changing which part of a clip is shown without moving it or changing its length. Used when the timing is right but the action starts too late.
+slow mode		streaming, social media	A setting that makes each viewer wait between messages. It keeps a busy live chat readable and holds back spam.
+sludge content	split-screen gameplay	social media, video	A clip with unrelated game or craft footage beside the main video to keep restless viewers watching. Often seen as low quality.
+slugline	scene heading; master scene heading	screenwriting, formatting	The capitalised line opening a script scene that says inside or outside, where and what time of day. Schedules are built from it.
+smart object		photography, design, software	A layer that wraps the original image so resizing and filters can be changed later. Without it, shrinking and enlarging again leaves a blurry picture.
+snowflake method		writing, fiction	Planning a novel by growing one sentence into a paragraph, then a page, then scene lists. It suits people who get lost without an outline.
+soft magic system		fiction, fantasy, writing	Magic left mysterious, used for wonder or danger more than for solving plots. If it rescues the hero, readers feel cheated.
+soft proofing	soft proof	photography, printing, colour	Previewing on screen how a photo will look with a certain printer and paper. It warns you about dull blues and dark shadows before you pay for prints.
+solutions journalism	SoJo	journalism	Reporting that examines how people respond to a problem, with evidence and limits. It is not a feel-good story or praise for one hero.
+spatial noise reduction		video, photography, colour	Removing grain by smoothing similar pixels within a single picture. Too much makes skin look like wax and wipes out fine texture.
+spectral similarity index	SSI	film, lighting, colour	A score up to 100 for how closely one light's spectrum matches a chosen reference, such as daylight. It predicts mismatches between lamps on camera better than eye-based scores.
+spike mark	spiking; spike tape	theatre, stage	A small piece of coloured tape on the floor showing where furniture or an actor should be. It stops things landing outside the light.
+split comp	split comping; split-screen performance	film, editing, visual effects	Joining the best take of one actor with a different take of another in the same frame. It fixes timing without cutting away.
+split lighting		photography, film, lighting	Light from directly beside a face so one half is bright and the other dark. Used for a dramatic, secretive or stern look.
+split toning	split-tone; dual toning	photography, film, colour	Tinting shadows one colour and highlights another, such as cool shadows with warm highlights. It gives a picture a set mood.
+spot metering	spot reading	photography, film, lighting	Measuring the brightness of one tiny part of a scene, such as a face. It helps when a bright window or stage makes the whole reading wrong.
+spotting		dance, ballet	Fixing your eyes on one point and whipping the head round during a turn. It reduces dizziness and keeps spins travelling straight.
+sprung floor		dance, theatre, buildings	A floor built to give slightly under impact. Dancing on bare concrete instead tires legs and raises the risk of injury.
+SRT	Secure Reliable Transport	streaming, video, networking	A way to send live video over the ordinary internet that resends lost data and can encrypt it. Used when a venue's connection drops packets.
+stages of awareness	customer awareness stages; levels of awareness	copywriting, marketing	How much readers already know, from unaware of their problem to ready to buy. It decides whether to open with the pain or the price.
+standby call	standby	theatre, stage management	A headset call that a cue is seconds away, given just before the word go. The operator answers to show they are ready.
+stealth editing	stealth edit; ninja edit	journalism, publishing, faults	Changing a published article without telling readers. It damages trust when the correction could simply have been noted.
+stinger transition		streaming, broadcast, graphics	A short animated graphic that sweeps across the screen and hides the cut beneath. Common between live play and replay.
+strategic pause	power pause; dramatic pause	public speaking	A planned silence before or after an important line. It lets the point sink in and replaces ums and ahs.
+string externalization	externalised strings; string extraction	localisation, software	Moving on-screen text out of program code into separate files. Without it, translators cannot reach the words and some stay in English.
+string freeze		localisation, software	The date after which on-screen wording must not change before a release. Late edits after it leave some languages missing or outdated.
+stringout	string-out	video, editing, documentary	All usable clips placed one after another in order, before any real cutting. It lets a team watch everything on one topic and choose.
+subtitle gap	minimum gap; two-frame gap	translation, subtitles	A few empty frames left between subtitles so the eye notices the text has changed. Without it, two similar lines look like one.
+subtitle template	English template; timed template	translation, subtitles	A ready-timed subtitle file that translators fill in for many languages. It saves time but can force awkward breaks in some languages.
+subtractive saturation	film-style saturation	film, video, colour	Making colours richer by also making them darker, as dyes in film do. Colours look deep instead of glowing like neon.
+summary lede	hard lede; summary lead	journalism, writing	A first sentence that gives the main facts at once: who, what, when, where and why. Standard for breaking news.
+super-objective	superobjective; spine	theatre, acting	What a character wants above everything through the whole play. It joins separate scenes so that choices make sense together.
+swing	swing performer	theatre, dance, roles	A performer who learns many ensemble parts and steps in when someone is absent. Unlike an understudy, they mainly cover the chorus.
+swipe file		copywriting, design, advertising	A private collection of ads, headlines and pages kept for ideas. It is for studying patterns, not for copying.
+swipe-away rate	swiped-away rate; skip rate	social media, video	The share of viewers who flick past a short video instead of watching. It is the clearest sign that the first moment fails.
+swirly bokeh		photography, cinematography, lens	A blurred background that seems to spin around the subject, common with certain old lenses used wide open in front of leaves or dappled light.
+sworn translation		translation, law, documents	A translation signed and stamped by a translator whom a court or government has authorised. Some countries have no such system and accept a certified translation, with a signed statement of accuracy, instead.
+sync drift	audio drift	video, sound, editing	Sound and picture that start together but slowly slide apart during a long clip. Mismatched clocks or a variable frame rate usually cause it.
+tech scout	technical recce; tech recce	film, production	A visit to the locations by department heads before filming to plan power, light, sound, parking and camera positions. It reveals problems such as no space for lamps.
+temp love		film, editing, music, slang	When a director grows so used to the placeholder music that nothing new feels right. It makes a composer's job hard.
+temporal noise reduction	TNR	video, colour	Removing grain by comparing neighbouring frames in time. It keeps still areas detailed, but fast movement can smear or leave ghosts.
+tenting windows	blackout tent; tenting out	film, lighting, grip	Building a black cloth enclosure outside a window so a night scene can be filmed by day. There is still room for lamps outside the glass.
+terminator	bedbug line; shadow edge; terminator line	drawing, painting, 3d	The boundary on a form where light turns into shadow. Finding it first keeps light and shadow from becoming a muddle of greys.
+tethered shooting	tethering; shooting tethered	photography, studio	Connecting the camera to a computer so each picture appears on a big screen at once. Clients can check focus, crop and styling during the shoot.
+tetrahedral interpolation		video, colour, software	A way of working out colours that fall between a lookup table's stored points. It gives smoother greys and less banding than the simpler trilinear method.
+text-based editing	transcript-based editing	video, editing, software	Cutting video by deleting or moving words in its transcript. Quick for interviews and podcasts, though joins may need covering afterwards.
+textless master	textless version; textless elements	film, video, translation	A clean copy of a finished film without titles or on-screen words. Other countries use it to add text in their own language.
+three-point editing	3-point edit	video, editing	Placing a clip by setting just three marks, two in one place and one in the other. The software works out the fourth.
+throat-clearing	throat-clearing opening	writing, editing, faults	Slow opening sentences in which a writer warms up before reaching the point. The piece often starts better at paragraph two or three.
+timecode jam sync	jam sync; jamming timecode	film, sound, video	Setting the clocks of cameras and sound recorders to match so files line up automatically. It needs repeating during the day because clocks drift.
+tinting strength	tintorial strength	painting, colour, materials	How strongly a paint colours others when mixed. A strong blue can take over a mix with one touch, while an earth colour barely shows.
+TLCI	television lighting consistency index	film, video, lighting	A score up to 100 for how truly a lamp shows colours to a video camera. Low scores mean odd skin tones that take work to fix.
+TM penalty	translation memory penalty; match penalty	translation, localisation, software	Lowering the score of stored translations from a less trusted source. It makes translators check them instead of accepting them blindly.
+TM-30	ANSI/IES TM-30; ies tm-30	lighting, colour, architecture, measurement	A method for rating how a lamp shows colours, giving one figure for accuracy and another for how vivid colours look. More detailed than the older CRI score.
+tracking marker	tracking dot	film, visual effects	Small crosses or dots placed on a set or green screen so software can work out how the camera moved. They stop added objects sliding around.
+transitional call to action	soft call to action; secondary CTA	copywriting, marketing, web	A low-commitment next step, such as a sample or guide, for people not ready to buy. It sits beside the main button.
+trauma-informed interviewing	trauma-informed reporting	journalism, interviews	Interviewing people after terrible events in ways that give them choice and control. It avoids pressing for details that cause more harm.
+trim pass	HDR trim; SDR trim	film, video, colour	Adjusting a finished grade by hand for another type of screen, such as an ordinary TV after an HDR version. It rescues scenes the automatic conversion spoils.
+try-fail cycle	try/fail cycle; yes-but, no-and	fiction, writing, storytelling	Attempts at a goal that go wrong or succeed at a cost, making matters worse. It stops heroes winning too easily.
+turnover	VFX turnover; sound turnover	film, editing, post production	The files and notes an editor hands to the sound, colour or effects team after the cut is agreed. Missing parts cause delay and mismatch.
+two-pass encoding	2-pass encoding	video, streaming, formats	Compressing a video by studying it once first, then encoding it. It spends more data on busy scenes, giving better quality at a fixed file size.
+UGC ad	creator-style ad; UGC-style ad	marketing, video, advertising	An advert made to look like an ordinary person's phone video. It blends into the feed, but many countries require it to be labelled as advertising.
+UN-style voice-over	voice-over translation	translation, film, documentary	A translated voice laid over the original speaker, who stays faintly audible underneath. Common in documentaries and news, where lip movement need not match.
+unbleached muslin	muslin bounce	film, lighting, grip	Natural cream cotton cloth used to bounce or soften light. It gives a slightly warm glow that suits skin when white bounce looks too cold.
+unique mechanism		copywriting, marketing	The special way a product works, given as the reason it succeeds where others failed. It helps when buyers have tried everything.
+upload headroom	bandwidth headroom	streaming, networking	Spare upload speed left above what the stream uses. Without it, one dip in the connection causes dropped frames.
+upstream key	USK; effects key	streaming, broadcast, graphics	A graphic or green-screen layer tied to one mix on a video switcher. It changes along with the background shot.
+V-flat	v flat	photography, lighting, studio	Two large boards hinged like an open book, usually white on one side and black on the other. They bounce light or deepen shadows beside a person.
+value study	tonal study	painting, drawing	A small quick picture using only light and dark. It tests whether a composition reads before colour makes things complicated.
+variable frame rate	VFR	video, editing, formats	Video whose number of frames per second changes from moment to moment, common in phone and screen recordings. In editing, the sound slips out of sync.
+variable ND	variable neutral density filter; VND	film, photography, lens	Two rotating polarising filters that darken the picture by an adjustable amount. It lets you keep a wide aperture outdoors, though strong settings can show a dark X.
+varifocal lens	varifocal zoom	film, photography, lens	A zoom lens whose focus drifts when the focal length changes. Many photo zooms work this way, so a shot goes soft if you zoom while filming.
+vectorscope		film, video, colour	A round graph showing which colours are in a picture and how strong they are. It reveals tints and oversaturation the eye has got used to.
+veiling glare		film, photography, lens	Stray light bouncing inside a lens that lays a pale haze over the whole picture. Blacks look grey and washed out, often with a window behind the subject.
+VFX plate	background plate; plate	film, visual effects	Footage shot to be combined with other pictures later, such as an empty street or a view from a car. Good plates match the lens, height and light.
+VFX pull	plate pull	film, visual effects, editing	Exporting the exact full-quality frames that effects artists need from the camera originals. Each pull includes a few extra frames at both ends.
+video levels	legal range; limited range	video, colour, broadcast	Storing black and white slightly inside the number range instead of at its ends. Mixing it with full range gives grey blacks or crushed shadows.
+video start failure	VSF; start failure rate	streaming, video, measures	When someone presses play and the video never begins because of an error. It is counted apart from people who give up waiting.
+virtual green room	online green room; backstage room	streaming, events	A waiting area where remote guests check camera and sound before going live. It prevents surprises such as muted or badly framed speakers.
+vocal variety	vocal modulation	public speaking, voice	Changing pitch, speed, loudness and tone while speaking. Its absence is what people mean by a flat, monotone voice.
+VOSOT	VO/SOT; voice-over sound on tape	journalism, television	A short TV news item in which the presenter talks over pictures and then an interview clip plays. Shorter than a full reporter piece.
+wandelprobe	wandel probe	theatre, opera, music	A rehearsal with the orchestra in which singers also walk through their stage movements. It comes between seated singing and full dress rehearsals.
+want versus need	external goal and internal need	screenwriting, fiction, storytelling	The gap between what a character chases and what they truly lack. It gives a plot goal and an inner change; without it the hero feels shallow.
+waveform monitor	waveform; luma waveform	film, video, colour	A graph of brightness across the picture from left to right. It shows exactly where shadows and highlights sit when a screen cannot be trusted.
+weighted word count	weighted words	translation, localisation, business	A word total in which repeated or partly matched text counts for less. It explains why a quote is lower than the full count suggests.
+white room syndrome	empty room syndrome	fiction, writing, faults	Dialogue or action with no sense of place, as if it happened in an empty room. A few well-chosen details fix it.
+windowboxing	postage-stamping	video, broadcast, faults	Black bars on all four sides, leaving a small picture in the middle. It usually happens when bars are added twice during conversion.
+wireless DMX	wireless lighting control	lighting, film, theatre	Sending lighting control signals by radio instead of cable. Useful for hidden or moving lamps, but interference can make lights drop out.
+word echo	echo	writing, editing, faults	The same noticeable word used again too soon by accident. Reading the page aloud makes it easy to catch.
+word-by-word captions	kinetic captions; karaoke captions	social media, video, captions	Large captions that appear or light up one word at a time as they are spoken. They hold attention with sound off but can tire readers.
+wraparound light	wrap	film, lighting, photography	Soft light that reaches past the middle of a face and fades slowly into shadow. A larger or closer source gives more of it.
+writethru	write-through; write-thru	journalism, news agency	A fresh full version of a developing agency story that replaces earlier ones. Editors look for it so they do not run old facts.
+zebra pattern	zebras; zebra stripes	film, video, camera	Moving stripes shown on a camera screen over areas brighter than a chosen level. They warn you that a face or sky is about to lose detail.
+zero draft	vomit draft; discovery draft	writing, fiction	A rough version written fast without fixing anything, just to find out what the piece is. It helps when a blank page stops you.
+zombie noun	buried verb; smothered verb	writing, editing, faults	A verb turned into a stiff noun, such as "make an assessment" for "assess". Turning it back makes heavy office writing clearer.
+Zorn palette		painting, colour	A limited set of yellow ochre, a warm red, black and white, linked to the painter Anders Zorn. It gives easy harmony, especially in portraits.

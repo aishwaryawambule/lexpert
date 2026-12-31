@@ -1,0 +1,36 @@
+at-will employment	employment at will	law, employment	In most of the United States, a job that either side may end at any time without giving a reason, except for reasons the law forbids. Many other countries require a fair reason or notice.
+backlog	product backlog	product, project management, software	The ordered list of work not yet started, with the most important items on top. It keeps ideas visible without promising a date.
+behavior tree	behaviour tree	games, ai, robotics	A branching plan that picks what a game character or robot does next by checking conditions in order, such as flee if hurt, otherwise patrol.
+boolean modeling	boolean modelling; boolean operation	3d, modelling, cad	Building a shape by adding, cutting or intersecting simpler solids, such as drilling a hole with a cylinder. It often leaves messy geometry to clean.
+brand positioning	market positioning	marketing, branding, business	The place a brand aims to hold in customers' minds compared with rivals, such as the safest or the cheapest choice.
+bump map	bump mapping	3d, graphics, games	A greyscale texture that makes a surface look raised or dented by changing how light falls on it. The shape itself does not change.
+cache stampede	dogpile effect; cache-miss storm	software, caching, performance, backend	Many requests finding the same saved copy expired at once, so all of them rebuild it together and overload the database behind it.
+call sheet		film, video, production	The daily plan sent to cast and crew, saying who is needed, where and when, with scenes, contacts and weather.
+color contrast	colour contrast; contrast ratio	design, accessibility, ui	How different text and its background are in brightness. Too little makes text hard to read, above all in sunlight or with weak eyesight.
+conversion funnel	sales funnel; purchase funnel; marketing funnel	marketing, business, analytics	The steps people take from first visit to purchase, with fewer left at each one. The step with the largest drop shows where to look first.
+cost basis	tax basis; purchase cost basis	finance, investing, tax	The original price paid for an investment, plus fees and other adjustments. It is taken away from the sale price to work out the taxable profit or loss.
+damp proof course	DPC; damp-proof course	construction, architecture, building	A waterproof layer built into a wall just above the ground to stop moisture rising through the masonry.
+delayed onset muscle soreness	DOMS; delayed-onset muscle soreness	fitness, medicine, sport	Muscle ache that builds over the day or two after hard or unfamiliar exercise and then fades. It differs from sharp pain felt during the exercise.
+displacement map	displacement mapping	3d, graphics, film	A texture that really moves the surface in or out, so even the outline changes. It needs a finely divided mesh, so it costs more than a bump or normal map.
+earnings per share	EPS	finance, investing, accounting	A company's profit for ordinary shareholders divided by the average number of ordinary shares. It lets profit be compared as the number of shares changes.
+force majeure clause	force majeure; act of God clause	law, contracts	A contract term that excuses a side from its duties when an event nobody can control, such as a flood or war, stops it from performing.
+grid system	layout grid	design, layout, ui, print	A set of columns, margins and gaps that page elements line up with, so different pages feel consistent and tidy.
+ground fault	earth fault	electrical, electronics, construction	Current leaking from a live wire to earth by a path it should not take, such as a metal case or a person. Special safety switches detect it and cut the power.
+health check	liveness check; readiness check	software, servers, reliability, devops	An automatic test that asks whether a server is working and can take traffic. Failing servers are removed or restarted.
+information hierarchy	content hierarchy	design, ui, writing	The order of importance given to content through position, size and grouping, so readers meet the main point before the details.
+least privilege	principle of least privilege; least-privilege access	security, software	Giving each person or program only the access its job needs, so a mistake or stolen account does less damage.
+line of action		animation, drawing, art	One imaginary curve running through a pose from head to foot. A clear curve makes a figure look lively; a straight or broken one looks stiff.
+minimum viable product	MVP	product, business, startup	The simplest version that real customers can use, built to learn whether the idea works before spending more on it.
+normal map	normal mapping; tangent-space normal map	3d, graphics, games	A texture whose colours store surface directions, so light reacts as if small bumps and dents were there without adding geometry. The outline of the model stays flat.
+overshoot		animation, motion design, ui	Movement that goes slightly past its end point, then comes back and settles. A little adds life and weight; too much looks like a cartoon bounce.
+precision and recall		machine learning, ai, statistics, search	Two scores read together: of the items flagged, how many were right, and of the right items, how many were found. Raising one often lowers the other.
+secondary action		animation, film	A smaller movement that supports the main one, such as drumming fingers while waiting. It adds character, but should not steal attention.
+soil pH	soil acidity	gardening, farming	How acid or alkaline soil is. It decides which nutrients roots can take up, so plants may look starved even in rich soil.
+specular map		3d, graphics, games	A texture that says how strong the shiny highlights are on each part of a surface, such as wet patches on a dry road.
+stringing	oozing	3d printing, manufacturing	Thin plastic hairs left between parts of a 3D print where the nozzle travelled across a gap and leaked material.
+toe-in	toe angle	cars, vehicles, engineering	Wheels on one axle pointing slightly towards each other at the front, seen from above. The wrong angle wears tyres quickly and upsets steering.
+underwriting		insurance, finance, banking	Judging the risk of a loan, insurance policy or share issue and setting the terms for taking it on.
+upselling	upsell	sales, marketing, business	Offering a customer a better or larger version of what they are buying. Cross-selling, by contrast, offers something extra to go with it.
+UV mapping	UV unwrapping; UV unwrap; texture mapping coordinates	3d, graphics, games, animation	Flattening a 3D model's surface into a 2D layout so a picture can be placed on it. Poor layouts show as stretched textures or visible seams.
+vapor barrier	vapour barrier; vapour control layer; vapor retarder	construction, architecture, insulation	A sheet or coating that slows moist indoor air from passing into walls or roofs, where it could condense. Which side it belongs on depends on the climate.
+zero-downtime deployment	zero downtime deployment; zero-downtime release	software, deployment, release, devops	Releasing a new version without users seeing an interruption, usually by running old and new copies side by side while traffic moves over.

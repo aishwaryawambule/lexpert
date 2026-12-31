@@ -1,0 +1,391 @@
+100% stacked bar chart	normalised stacked bar chart; proportional stacked bar chart	charts, data visualisation	Stacked bars all stretched to the same length so each shows percentages. It compares the mix between groups but hides which group is bigger.
+2D histogram	binned scatterplot; density heatmap	charts, statistics	A grid laid over a scatter plot with each cell coloured by how many points it holds, used when there are too many dots to see separately.
+60-30-10 rule	60/30/10 rule	colour, interior design, graphic design	A guide for sharing colour: about 60 percent main, 30 percent supporting and 10 percent accent, which calms a design that feels like too many colours.
+accent colour	accent color	colour, interface, branding	A strong colour used in small amounts for buttons, links or key points. It loses its pull if it is spread everywhere.
+accessibility overlay	accessibility widget	accessibility, web	A script added to a site that claims to fix accessibility automatically. It leaves most real faults in place and can disturb people's own tools.
+accessible authentication		accessibility, login, web	Letting people sign in without puzzles or having to memorise things, for example by allowing pasted passwords and password managers.
+action title	headline title; slide headline	presentations, slides, business	A slide heading written as a full sentence stating the conclusion, so someone who reads only the headings still follows the argument.
+aesthetic-usability effect		interface, psychology	People's tendency to see attractive designs as easier to use and to forgive small faults, which can also hide real problems during testing.
+alluvial diagram	alluvial plot	charts, data visualisation	Flowing bands showing how members of groups move between categories over steps or time, such as voters switching party between elections.
+analytical dashboard	exploration dashboard	dashboards, business, data	A screen with filters and detail for finding out why numbers changed, as opposed to one that only shows today's state.
+animated transition	chart transition	charts, animation, interface	Moving marks smoothly from their old position to the new one when data or layout changes, so viewers can follow what changed instead of seeing a jump.
+annotation	chart note	charts, data visualisation	A short piece of text placed on a chart beside the point it explains, such as the reason for a spike, so the reader does not have to guess.
+annotation layer	annotations	charts, data visualisation	The notes, arrows, lines and shaded areas added over the plotted data to explain it. It turns a bare chart into one that says what to look at and why.
+APCA	Advanced Perceptual Contrast Algorithm; Accessible Perceptual Contrast Algorithm	accessibility, colour, typography	A newer way to score text contrast that considers size, weight and whether text is light on dark, aiming to match real reading better than a simple ratio.
+arc diagram		charts, networks	Items placed in a row and linked by curves above it, showing connections in a tidier way than a tangled web of dots and lines.
+area chart	area graph; filled line chart	charts, data visualisation	A line chart with the space below it filled in, stressing the amount as well as the trend. Overlapping fills can hide the series behind.
+assertion-evidence slide	assertion-evidence structure; assertion-evidence model	presentations, slides	A slide with a full-sentence claim on top and a picture, chart or diagram proving it below, replacing the usual topic heading and bullet list.
+axis break	broken axis; scale break; split axis	charts, data visualisation	A gap marked by a zigzag or slashes where part of an axis is skipped, letting a huge value fit beside small ones. It can hide the true size difference.
+axis domain	scale domain; axis limits	charts, software	The lowest and highest data values a chart's axis covers. Setting it by hand stops the view jumping when data changes, or keeps two charts comparable.
+axis padding	domain padding	charts, data visualisation	A little empty space between the highest or lowest value and the edge of the chart, so lines and dots are not cut off or stuck to the frame.
+axis title	axis label; axis name	charts, data visualisation	The text that says what an axis measures and in which unit, such as "Price in rupees". It is needed when the chart's title does not already say so.
+backup slide	appendix slide	presentations, slides, business	An extra slide kept after the end to answer likely questions, keeping detail out of the main talk but ready to hand.
+balanced text wrapping	text-wrap balance; balanced headlines	typography, web	Breaking a heading into lines of similar length, so that one lonely word is not left on the last line.
+band scale		charts, software	A chart scale that divides an axis into equal slots, one per category, with gaps between. It sets how wide the bars are in a bar chart.
+banking to 45 degrees	banking	charts, data visualisation	Choosing a line chart's width and height so its slopes sit near 45 degrees, because very steep or flat lines make changes hard to judge.
+bar chart race	racing bar chart	charts, animation, social media	An animated ranking in which bars grow and overtake each other over time. It is lively to watch but hard to read precisely.
+barcode plot	barcode chart	charts, statistics	Each value drawn as a thin line along one scale, looking like a barcode. It shows clusters and gaps for many items in a narrow space.
+baseline grid		typography, layout, print	Evenly spaced invisible lines that all text sits on, so lines in neighbouring columns match up across the page.
+beeswarm plot	bee swarm plot; swarm plot	charts, statistics	Dots along a value scale pushed sideways just enough not to overlap, so every item is visible and the bulges show where most values lie.
+bin width	bin size; class width	charts, statistics	How wide a range each bar of a histogram covers. Too wide hides the shape of the data; too narrow makes it spiky and noisy.
+bivariate choropleth	bivariate map	maps, data visualisation	A shaded map using a grid of blended colours to show two measures together, such as income and health. The key takes effort to read.
+bleed	print bleed; bleed area	print, graphic design	Extra image running past the cutting line, commonly 3 mm or an eighth of an inch, so a small cutting error does not leave a white sliver at the page's edge.
+blind emboss	blind embossing	print, stationery	A raised design pressed into paper with no ink or foil, seen and felt only through light and shadow.
+branded house	monolithic brand; masterbrand strategy	branding, business	A set-up where every product carries the same company name and look, sharing its reputation, for better or for worse.
+brushing	brush selection	charts, interface	Dragging across part of a chart to select the points inside, which are then highlighted, zoomed or used to filter other charts.
+bubble chart	bubble plot	charts, data visualisation	A scatter plot in which the size of each circle shows a third measure. Circle areas, not widths, should match the values or big ones look too big.
+bulk action	batch action	interface, tables	Doing one thing to many chosen items at once, such as archiving fifty messages, instead of opening each in turn.
+bullet chart	bullet graph	charts, dashboards	A single bar set against a target mark and shaded ranges for poor, fair and good. It replaces a round gauge in much less space.
+bump chart	rank chart	charts, data visualisation	A line chart of rank instead of value, showing how competitors overtake each other over time, such as teams in a league table.
+butterfly chart	back-to-back bar chart	charts, data visualisation	Two sets of horizontal bars growing left and right from a shared middle, comparing two groups, such as men and women, over the same categories.
+calendar heatmap	calendar chart	charts, dashboards	Days laid out like a calendar and coloured by value, showing weekly habits, busy days and gaps across months or years.
+callout	call-out	charts, data visualisation, presentations	A short label with a line, arrow or box that points at one part of a chart, picture or slide and pulls the reader's eye to it.
+case binding	hardcover binding; edition binding	print, bookbinding	Fixing sewn or glued pages into a stiff board cover, as in hardback books. It is strong and long-lasting but slower and dearer.
+categorical palette	qualitative palette; categorical colours	colour, charts, maps	A set of clearly different colours for groups with no order, such as countries or products. Beyond about eight, people start confusing them.
+chart alt text		charts, accessibility	Words giving a chart's type, subject and main finding for people who cannot see it, usually with a table of the numbers nearby.
+chart chooser	chart selection guide; chart picker	charts, data visualisation	A guide that starts from what someone wants to show, such as change, share or comparison, and points to suitable chart types.
+chart furniture	non-data elements	charts, data visualisation	Everything on a chart that is not the data: title, axes, gridlines, key, notes and source. It should support the data while staying quieter than it.
+chart legend	legend; chart key; colour key; color key	charts, data visualisation	The small key explaining what each colour, shape or line style in a chart stands for. Readers must look back and forth to it, so direct labels are often easier.
+chartjunk	chart junk	charts, data visualisation	Decoration on a chart that carries no information, such as 3D effects, shadows, heavy grids or clip art, and makes the numbers harder to read.
+circle packing	circle pack; circular treemap	charts, data visualisation	Circles inside larger circles showing groups and their members by size. It is attractive, but wasted gaps make it less exact than a treemap.
+clear space	exclusion zone; logo safe area	branding, logo design	The empty border that must be kept around a logo so other text and pictures do not crowd it, often measured by a part of the logo.
+Cleveland dot plot	dot chart	charts, data visualisation	A chart placing one dot per category along a value scale. It is a cleaner choice than bars for many items and need not start at zero.
+clipping mask		graphic design, software, photography, design	A shape or layer that limits what shows of another, such as a photo visible only inside letters, without cutting the original.
+cloze test	cloze procedure	content, user research, reading	Removing every few words from a passage and asking readers to fill them in, which shows how well real people understand it.
+clustered heatmap	cluster heatmap; heatmap with dendrogram	charts, statistics, biology	A heatmap whose rows and columns are reordered so similar ones sit together, often with tree lines at the edges, revealing groups hidden in a big table.
+coach mark	spotlight tip; onboarding tooltip	interface, onboarding	A small bubble pointing at a control to teach a new user what it does. Too many in a row get dismissed unread.
+coated stock	coated paper; art paper	print, paper	Paper with a smooth surface layer that keeps ink on top, so photos look sharp and bright. It can glare and is hard to write on.
+cognitive walkthrough		usability, user research	Experts go through a task step by step asking whether a first-time user would know what to do and see that it worked. No users are needed.
+cohort chart	cohort heatmap; retention table; cohort table	charts, business, dashboards	A table or heatmap that follows groups by start month and shows how many stay in each later month, revealing when customers leave.
+colour role	color role; semantic colour	colour, design systems, interface	A colour named for its job, such as surface, error or border, not its look, so themes can change without hunting for every blue.
+column grid	multi-column grid	layout, web, graphic design	Invisible vertical columns with gaps between them that page items line up to, so widths and edges look related, not random.
+combination mark	combined logo	branding, logo design	A logo that joins a symbol with the written name. Once people know it well, the symbol can be used alone.
+combobox	combo box; searchable dropdown	interface, forms	A text field joined to a list of choices that usually narrows as people type, fixing long dropdown lists that need endless scrolling.
+command palette	command bar; command menu; Cmd+K menu	interface, keyboard, software	A search box opened by a shortcut that finds and runs any action or page by name, saving frequent users from digging through menus.
+component anatomy		design systems, interface	A labelled picture naming each part of a component, such as container, icon and label, so designers and developers talk about the same thing.
+component token		design systems, software	A named design value belonging to one part, such as "button-background", so that part can be adjusted without touching everything that shares the colour.
+component variant	variant	design systems, interface	An approved version of a component, such as small, large, primary or disabled, kept under one name instead of as separate look-alike copies.
+conditional formatting		spreadsheets, tables, dashboards	Rules that change a cell's colour, icon or type according to its value, such as red for overdue, so exceptions stand out in a long table.
+confidence band		charts, statistics	A shaded area around a line showing the range where the true value probably lies. A wide band warns that the estimate is weak.
+confidence monitor	downstage monitor; DSM; comfort monitor	presentations, events, streaming, broadcast, public speaking	A screen facing the speaker on stage showing the current slide, notes or timer, so they need not turn their back to the audience.
+connect nulls	span gaps	charts, software	A line chart setting that bridges missing values instead of leaving a break. Treating them as zero makes a missing day look like a crash; bridging can hide the gap.
+connected scatterplot	connected scatter plot	charts, data visualisation	A scatter plot whose points are joined in time order, showing how two measures move together over the years. Readers often need arrows to follow it.
+container query	element query	layout, web, software, css, responsive design	A web rule that changes a component to suit the space it sits in, not the whole screen, so the same card works in a sidebar or a wide page.
+content audit	content review	content, websites	Going through existing pages and judging each one: keep, fix, merge or delete. It tackles sites full of old, repeated or contradictory pages.
+content inventory		content, websites	A complete list of every page and file on a site, with address, owner and date. It is the step before deciding what to keep.
+content model	content modelling	content, software, websites	A plan of the kinds of content a site holds, their fields and how they connect, so the same piece can be reused on web, app and email.
+content-first design	content-out design	content, design process	Writing the real words before drawing the layout, so boxes fit what must be said instead of being built around dummy text and then breaking.
+contextual alternates	calt	typography, fonts	Letter shapes a font swaps in automatically depending on their neighbours, so joined script looks natural or arrows form from typed symbols.
+contour plot	contour chart; isoline plot	charts, statistics, science	Lines joining points where a third measure has the same value, drawn over two axes like height lines on a walking map, showing its peaks and valleys.
+contract proof	colour-accurate proof	print, colour	A colour-exact sample that client and printer agree the finished job must match, used to settle any dispute over how it came out.
+contribution model	design system contribution process	design systems, teamwork	The agreed way for teams to propose, review and add new parts to a shared design system, so it grows without becoming a mess.
+convert to outlines	outline text; create outlines; convert to curves	print, logo design, typography	Turning text into plain shapes so it looks the same without the font installed. The words can no longer be edited, so keep a live copy.
+crop marks	trim marks; cut marks	print, graphic design	Short thin lines in the corners of a print sheet showing where to cut it to its final size.
+cross-filtering	cross-filter; linked filtering	dashboards, charts, interface	When clicking or selecting in one chart filters all the others on the page, so people can explore a dashboard without setting filters by hand.
+crosshair	crosshair cursor; chart cursor	charts, interface, trading	Thin lines that follow the pointer across a chart and mark the exact date and value under it, making readings precise.
+curve interpolation	line interpolation	charts, software	The rule for joining points on a line chart: straight, stepped or curved. Smooth curves can show highs and lows that were never in the data.
+cycle plot	seasonal subseries plot	charts, statistics	A time chart that groups the same month or weekday from every year together, separating the seasonal pattern from the long-term change.
+cyclic palette	cyclic colour map; circular colormap	colour, charts, maps	A colour scale that ends on the colour it started with, for values that wrap around, such as compass direction or hour of day.
+dashboard sprawl	report sprawl	dashboards, business	Having so many overlapping dashboards that nobody knows which is right or still maintained, and the same figure appears with different values.
+dasymetric map		maps, geography	A shaded map that uses extra knowledge, such as where houses are, to spread values only over places that could hold them, not empty forest or lakes.
+data freshness	data recency	dashboards, data, data engineering, monitoring	How recently the figures on a screen were updated. Showing the time prevents people from acting on old numbers without knowing it.
+data label	value label	charts, data visualisation	The actual number printed on or beside a bar, point or slice. It helps when exact values matter, but one on every point makes the chart cluttered.
+data-ink ratio	data ink	charts, data visualisation	The share of a chart's ink that shows actual data and not decoration. Raising it means removing heavy grids, borders and effects that make a chart look busy.
+deboss	debossing	print, stationery	Pressing a design down into paper, card or leather so it sits below the surface, the opposite of a raised effect.
+decimal alignment	decimal-aligned figures	tables, typography, dashboards	Lining up numbers in a column by their decimal points so that sizes can be compared by eye. Centred numbers of different lengths are hard to scan.
+Delta E	colour difference; ΔE	colour, print, displays	A number for how different two colours look. Around one is barely visible, so it is used to judge whether a print or screen matches the target.
+delta indicator	change indicator; trend indicator	dashboards, interface	The small arrow and percentage beside a figure showing its rise or fall since an earlier period. It needs the comparison period stated to mean anything.
+density plot	kernel density plot; KDE plot; density curve	charts, statistics	A smooth curve showing where values are common or rare, like a histogram without blocks. Too much smoothing can hide real bumps.
+descriptive title	topic title	charts, writing	A chart title that names only what is plotted, where and when, leaving the reader to find the message. Used for neutral reports and as a subtitle under a takeaway title.
+design drift	component drift; UI drift	design systems, interface	Screens slowly moving away from the agreed design as teams make small changes, leaving many slightly different buttons, greys and gaps.
+design handoff	developer handoff; design hand-off	interface, design process, software	Passing finished designs to developers with sizes, states, assets and behaviour explained. When done poorly, the built product does not match the design.
+design token		design systems, software, web	A named value for a colour, space, font or shadow kept in one place and used by both design files and code, so changes reach everywhere.
+destructive action	dangerous action	interface, usability	A command that deletes or cannot be reversed. It needs a distinct look, distance from safe buttons, and an undo or a confirmation step.
+detached instance	detached component	design systems, design tools	A copy of a shared component cut loose from its original, so it no longer receives updates and slowly looks out of date.
+direct labelling	direct labeling; direct labels	charts, data visualisation	Writing the name of each line, bar or slice right beside it instead of in a separate key, so readers stop looking back and forth to match colours.
+diverging bar chart	positive-negative bar chart	charts, data visualisation	Bars growing in opposite directions from a centre line, showing gains against losses or above against below average.
+diverging midpoint	scale midpoint; neutral midpoint	colour, charts, maps	The value given the neutral middle colour in a two-sided colour scale. If set wrongly, ordinary values look alarmingly high or low.
+diverging palette	diverging colour scale; diverging color scale	colour, charts, maps	Two contrasting colours meeting at a pale middle, for data with a meaningful centre such as zero, average or no change.
+diverging stacked bar chart	Likert chart	charts, surveys	Stacked bars spread left and right of a middle line, often showing disagree on one side and agree on the other, so the balance of survey answers is clear.
+Doherty threshold		interface, performance, psychology	The idea that work flows best when a computer answers within about 0.4 seconds. Slower responses break attention and feel laggy.
+dot density map	dot distribution map	maps, data visualisation	A map with dots scattered in proportion to a count, such as one per hundred people, showing where things cluster.
+dot gain	tone value increase; TVI	print, colour	Printed dots spreading and becoming larger on paper than planned, making photos look darker and muddier unless the file allows for it.
+drag preview	drag ghost; ghost element	interface, drag and drop	The faded copy that follows the pointer while something is dragged, showing what is being moved.
+dragging movements		accessibility, interface	The accessibility rule that anything done by dragging must also work with simple taps or clicks, such as a "move up" button beside a sortable item, for people who cannot hold and slide.
+drop indicator	insertion marker; drop line	interface, drag and drop	The line or gap that shows where a dragged item will land, so people are not surprised when they let go.
+dual-axis chart	dual axis; two-axis chart	charts, data visualisation	A chart with a different value scale on the left and right, so two measures share one picture. Changing either scale can make the lines seem related when they are not.
+dumbbell chart	connected dot plot; DNA chart; barbell chart	charts, data visualisation	Two dots joined by a line for each category, showing the gap between two values such as before and after, or men and women.
+easy read	easy-to-read format	accessibility, writing	Information in very short sentences with a supporting picture beside each point, made for people with learning disabilities.
+edge bundling		charts, networks	Pulling nearby connection lines together into thicker streams, like cables tied together, so the main routes show through a messy network drawing.
+edge swipe	swipe from edge	interface, mobile, gestures	A finger slide that starts at the screen's border, often used to go back. App swipes placed near the edge can clash with it.
+elevation scale	elevation levels; shadow scale	design systems, interface	A set of shadow or tint levels showing how far a card, menu or dialog floats above the page, so overlapping layers make sense.
+empty state	zero state; blank slate	interface, usability	What a screen shows when it has nothing in it yet, such as a new inbox. A good one explains why and offers the next step instead of blank space.
+end label	end-of-line label; line-end label	charts, data visualisation	A name or value written at the last point of a line on a chart. It replaces the colour key and shows the latest figure.
+endorsed brand	endorsed branding	branding, business	A product with its own name and look but backed by a visible parent, as in "by" or "from" the company, borrowing its trust.
+equal interval classification	equal-interval classes	maps, statistics	Splitting the value range of a map into colour groups of the same width. Simple to read, but a few extreme places can leave most others one colour.
+error summary	form error summary	interface, forms, accessibility	A box at the top of a form listing every mistake with links to the fields, so people do not hunt for what stopped them.
+event marker	event line; event annotation	charts, dashboards	A line, dot or flag placed at a date on a time chart to say what happened then, such as a launch or outage, and so explain a sudden jump.
+explanatory visualisation	explanatory visualization; explanatory chart	charts, presentations	A chart made to tell others something already known, with a clear title, highlights and notes. It drops everything that does not help the point.
+exploratory visualisation	exploratory visualization; exploratory chart	charts, statistics	Quick, rough charts made to find out what the data holds, for the analyst's own eyes, before anything is polished for other people.
+eyebrow text	eyebrow; overline text; kicker	typography, layout, content	A few small words above a large heading naming its topic or category, giving context without lengthening the heading.
+F-pattern	F-shaped reading pattern	interface, layout, reading	The way people scan text-heavy pages: across the top, across a bit lower, then down the left side, missing most of what sits on the right.
+faceting	facet	charts, data visualisation	Splitting one chart into several panels by a category, such as one per region, to untangle overlapping data and compare the groups side by side.
+fallback font metrics	font metrics override; size-adjust	typography, web, performance	Adjusting the backup font's size and spacing to match the real one, so the page does not jump when the web font loads.
+false affordance		interface, usability	Something that looks usable but is not, such as underlined text that is no link. People click it, nothing happens, and they think the page is broken.
+faux bold	fake bold; synthetic bold	typography, fonts, web	Bold text imitated by software because the real bold font is missing, so letters look smeared. Faux italic is the slanted version. Loading the proper style fixes both.
+feedforward	feed-forward	interface, usability	Showing what will happen before someone acts, such as a preview, a ghost position or a clear label, so they do not have to try it to find out.
+filter chip	filter pill	interface, search	A small rounded label that turns one filter on or off and shows which filters are active, usually in a row above results.
+flash of invisible text	FOIT	typography, web, performance	A blank space where words should be while a web font loads, so readers on slow connections stare at an empty page.
+flash of unstyled text	FOUT	typography, web, performance	Text showing first in a plain backup font and then jumping to the chosen one when it arrives, causing a visible flicker and shifting lines.
+floating label	float label	interface, forms	A field name that starts inside the box and shrinks above it when typing begins, saving space without disappearing as placeholder text does.
+flow map		maps, data visualisation	A map with lines or arrows showing movement between places, such as migration or trade, with thicker lines for larger amounts.
+fluid typography	fluid type	typography, web, layout, css	Text that grows smoothly with the screen between a smallest and largest size, instead of jumping at fixed widths or looking huge on phones.
+focus indicator	focus ring; focus outline	accessibility, interface, keyboard	The visible outline around the control that the keyboard will act on. If removed, people not using a mouse cannot tell where they are.
+focus order	tab sequence; focus sequence	accessibility, keyboard, interface	The order in which the Tab key moves through controls. It should follow the way the page reads instead of jumping around.
+focus plus context	focus+context; focus-plus-context	charts, interface	Showing one part of the data in detail while the rest stays visible in a smaller or squashed form, so people zoom in without losing their place.
+focus trap	focus containment; focus trapping	accessibility, interface, keyboard, web	Keeping the Tab key inside an open dialog so keyboard users do not wander into the hidden page behind, with Escape to leave.
+foil stamping	foil blocking; hot foil stamping	print, packaging, stationery	Using a hot metal plate to press thin metallic or coloured film onto paper, giving shiny gold or silver that ordinary ink cannot.
+font pairing	type pairing; typeface pairing	typography, graphic design	Choosing two typefaces that work together, often one for headings and one for text, different enough to look deliberate but alike in mood or proportion.
+font subsetting	font subset	typography, fonts, performance, web	Removing letters and symbols a page does not use from a font file, making it much smaller so that text appears sooner.
+force-directed layout	force layout; spring layout	charts, networks, software	Placing a network's dots by pretending that links pull like springs and dots push apart, so connected groups gather naturally without setting positions by hand.
+forced colours mode	forced colors mode; high contrast mode	accessibility, colour, web	A system setting that replaces a page's colours with a few the user chose. Icons and borders made only from backgrounds may disappear.
+forced continuity		interface, ethics, business	A trick where a free trial quietly becomes a paid plan with little warning and a hard way to cancel.
+free scale	independent axes; free scales	charts, data visualisation	Letting each chart in a group set its own axis range. It shows the shape of small series clearly but makes sizes unsafe to compare between panels.
+front-loading	frontloading	interface writing, content	Putting the most important words at the start of a sentence, heading or link, because people scan the first few words and skip the rest.
+frozen header	sticky table header; freeze panes	tables, interface	Column names that stay in view while a long table scrolls beneath, so people do not forget what each number means.
+full bleed	full-bleed; edge-to-edge image	layout, print, web	A picture or colour running right to the edge of the page or screen with no margin. In print it needs extra image beyond the cut.
+funnel chart	conversion funnel chart	charts, marketing, dashboards	Bars shrinking step by step to show how many people remain at each stage, such as visit, basket and payment, and where most give up.
+gang run	gang printing; ganging	print	Printing several different jobs together on one large sheet to share the set-up cost. It is cheaper, but gives less control over each job's colour.
+gatefold	gate fold	print, publishing	An extra-wide page folded in to fit a magazine or book, or a leaflet whose two outer panels meet in the middle and open like doors.
+gauge chart	dial chart; speedometer chart	charts, dashboards	A half-circle dial with a needle or filled arc showing one number against its range. Easy to recognise, but it uses much space for one value.
+geometric sans	geometric sans-serif	typography, fonts	A typeface without end strokes built from near-perfect circles and straight lines. It feels clean and modern, but similar letters can be confused in long text.
+ghost button	outline button; hollow button	interface, buttons	A button with only an outline and no fill, used for a less important action. If used for the main action, people may overlook it.
+ghost deck	skeleton deck; blank deck	presentations, slides, business	An outline of a presentation with headings and empty chart sketches only, made to agree the argument before anyone spends hours on slides.
+global filter	dashboard filter	dashboards, interface	One control, such as date or region, that changes every chart on the dashboard together, instead of having to be set on each chart.
+grade axis	font grade; GRAD	typography, fonts, interface	A font setting that makes letters look bolder or lighter without changing their width, useful in dark mode because the lines do not reflow.
+gradient banding	colour banding; color banding	colour, displays, print	Visible stripes in what should be a smooth fade, common in dark skies and backgrounds. Adding a little noise usually hides them.
+gradient legend	continuous legend; colour bar; color bar	charts, maps	A strip of blending colour with numbers beside it, showing which shade stands for which value in a heatmap or shaded map.
+gradient plot	gradient interval; density strip	charts, statistics	A strip of colour that fades away from the most likely value, showing uncertainty without the false sharp edge that an error bar has.
+grain direction	paper grain	print, paper, bookbinding	The way most paper fibres run. Folding against it can crack the paper, and books with it running the wrong way do not open well.
+graphical perception		charts, psychology	The study of how accurately people read values from charts, which explains why bars usually beat pies and why colour is poor for exact amounts.
+gridline	grid line	charts, data visualisation	A faint line running across a chart from an axis mark, helping the eye read a value far from the axis. If too dark, it competes with the data.
+grouped bar chart	clustered bar chart; side-by-side bar chart; multi-set bar chart	charts, data visualisation	Bars for several series placed next to each other within each category, letting readers compare series directly. It gets crowded beyond about three series.
+helper text	hint text; supporting text	interface writing, forms	The short line near a form field saying what to enter or why. Unlike grey text inside the box, it stays visible while typing.
+hexbin plot	hexagonal binning	charts, statistics	A chart that divides the area into small hexagons coloured by how many points fall in each, making a scatter plot with thousands of dots readable.
+hidden affordance		interface, usability, mobile	An action that exists but shows no sign of itself, such as a swipe or something seen only on hover, so many people never find it.
+highlight colour	highlight color	colour, charts, presentations	One strong colour used only on the line or bar that matters while everything else is grey, so the message is seen first.
+highlight table	heat table	charts, dashboards	An ordinary table of numbers with each cell shaded by its value, so readers can read exact figures and still spot the high and low ones.
+highlighter test		content, user research	Readers mark words in one colour that make them confident and in another that confuse them, showing exactly which sentences to fix.
+horizontal logic	horizontal flow	presentations, slides, business	The test that slide headings read in order tell the whole story by themselves. If they do not, the presentation feels like a pile of facts.
+humanist sans	humanist sans-serif	typography, fonts	A typeface without end strokes whose shapes echo handwriting, with open letters and gentle thick and thin. It feels warm and reads well small.
+hypothetical outcome plot	HOP; HOPs	charts, statistics, animation	An animated chart flicking through possible results one at a time, so viewers feel how much the outcome could vary instead of reading error bars.
+icicle chart	icicle plot; partition chart	charts, data visualisation	A hierarchy drawn as stacked rectangles, each level sitting under its parent and sized by value. Labels fit better than in a round sunburst.
+icon array		charts, health, statistics	A grid of small figures, some coloured, showing odds such as 3 people in 100. It makes a risk easier to grasp than a percentage.
+icon grid	icon keylines; keyline shapes	icons, design systems	A template with guide shapes that keeps a set of icons at the same visual size and line weight, so none looks bigger or heavier.
+in-cell bar	data bar	dashboards, tables, spreadsheets	A small bar drawn inside a table cell in proportion to its number, letting people scan a column for big and small values.
+indeterminate checkbox	mixed-state checkbox; tri-state checkbox	interface, forms	A checkbox showing a dash because only some items beneath it are selected, as with a parent folder whose files are partly chosen.
+indexed chart	index chart; rebased chart; index to 100	charts, finance	A line chart where every series is set to the same starting value, usually 100, so growth can be compared between things of very different size.
+inline editing	edit in place; in-place editing	interface, tables	Changing a value right where it is shown, by clicking it, without opening a separate form or page.
+inline validation	real-time validation; live validation	interface, forms	Checking each form field as it is completed and showing any problem right there, instead of a list of mistakes after pressing submit.
+inset chart	inset plot	charts, data visualisation	A small chart placed inside a larger one, usually to zoom in on a crowded part or show the whole range for context.
+interaction cost		interface, usability	All the effort of reading, scrolling, clicking, typing and remembering needed to reach a goal. Lowering it is how a tiring task becomes easy.
+inverted axis	reversed axis; flipped axis	charts, data visualisation	An axis running the opposite way from usual, such as rank one at the top. Useful for rankings and depth, but confusing if not pointed out.
+isochrone map	travel-time map	maps, transport	A map with bands showing how far one can travel from a point within set times, such as 10, 20 and 30 minutes.
+Jakob's law		interface, psychology	The observation that people bring habits from the websites and apps they already know, so a new one feels easiest when it works in the same familiar way.
+Jenks natural breaks	natural breaks; Jenks optimisation	maps, statistics	A way to choose colour groups on a map by placing the cuts in the gaps in the data, so similar places share a shade.
+jitter plot	jittering; jittered points	charts, statistics	A dot chart whose points are nudged slightly at random so that equal values stop hiding each other, letting readers see how many there are.
+journey map	customer journey map; user journey map	user research, service design	A timeline of one person's steps, thoughts and feelings while reaching a goal, showing where the experience frustrates them.
+keyboard trap		accessibility, keyboard, web	A fault where keyboard users can move into part of a page, such as a player or widget, but cannot get out again.
+kiss cut	kiss-cut	print, packaging	A light cut that goes through the sticker but not its backing sheet, so stickers peel off easily while the sheet stays whole.
+KPI card	stat tile; metric card; big number	dashboards, interface	A small box showing one key figure in large type, usually with its change and a tiny trend line, so the state of things is clear in seconds.
+label collision avoidance	label decluttering; label repulsion	charts, maps, software	Automatically moving, thinning or hiding labels so their text does not overlap on a crowded chart or map.
+label halo	text halo; label buffer	maps, typography	A thin glow or outline in the background colour around map lettering so names stay readable over roads, borders and photos.
+label in name		accessibility, voice, interface	The rule that a control's hidden name must contain the words shown on it, so people using voice control can say what they see and have it work.
+laddering	laddering interview	user research, marketing	Asking "why does that matter to you?" again and again to climb from a product feature to the deeper reason a person cares about it.
+landmark region	ARIA landmark; landmark	accessibility, web	A labelled main area of a page, such as header, navigation or main, letting screen reader users jump straight to it.
+largest triangle three buckets	LTTB	charts, software, performance	A method for thinning a long line chart to far fewer points while keeping its visible peaks and shape, so slow charts with huge data draw quickly.
+leader line	callout line; label connector	charts, maps, drawing	A thin line joining a label to the point, slice or place it names, used when there is no room to put the text right beside it.
+leave-behind	leave-behind deck; takeaway document	presentations, sales, documents	A document given to the audience after a meeting, written to make sense without a speaker, unlike the sparse slides shown on screen.
+legend toggle	interactive legend; clickable legend	charts, dashboards, interface	A chart key whose entries can be clicked to hide or show each line or group, letting people clear a crowded chart themselves.
+lie factor		charts, data visualisation	The size of a change as drawn divided by its size in the numbers. A value far from one means the picture exaggerates or hides the real difference.
+line casing	cased line; line halo; line outline	maps, charts	A thin border in the background or a darker colour on both sides of a line, keeping it visible where it crosses other lines or a busy map.
+line clamp	multi-line truncation	interface, typography, web	Cutting text after a set number of lines and adding dots, so cards with long titles stay the same height. It may hide words people need.
+list-detail view	master-detail; master-detail view	interface, layout	A list on one side with the chosen item's details beside it, so people move through many items without going back each time.
+live region	ARIA live region	accessibility, web, software	A page area marked so that screen readers speak its changes, such as "3 results found", which blind users would otherwise miss.
+loading state	pending state	interface, performance	What a screen or button shows while waiting, such as a spinner or grey shapes, so people know it is working and do not click again.
+locator map		maps, news, graphic design	A small simple map showing where a place lies within a larger, familiar area, for readers who have never heard of it.
+loess smoothing	LOESS; lowess; local regression	charts, statistics	Drawing a smooth curve through noisy points by fitting small neighbourhoods one after another, so a bending trend shows where a straight line would miss it.
+log scale	logarithmic scale; log axis	charts, mathematics	An axis where each equal step multiplies the value, such as 1, 10, 100. It shows growth rates and lets very small and very large numbers share one chart.
+logo lockup	lockup; brand lockup	branding, logo design	A fixed arrangement of a logo with its name, slogan or partner's mark, set once so that nobody rearranges the pieces.
+lollipop chart	lollipop plot	charts, data visualisation	A bar chart with each bar thinned to a line ending in a dot. It looks lighter when there are many similar, tall values.
+makeready	make-ready	print	The setting up of a press before the good copies begin, including aligning plates and wasting some sheets. It is why tiny print runs cost so much each.
+map generalisation	cartographic generalisation; map generalization	maps, geography	Leaving out, smoothing or merging detail as a map is shown at a smaller scale, so coastlines and streets do not turn into clutter.
+marginal plot	marginal histogram; marginal distribution plot	charts, statistics	A small histogram or density curve along the edge of a scatter plot, showing how each measure is spread on its own.
+marker clustering	map marker clustering; pin clustering	maps, interface, software	Merging nearby pins into one numbered circle that splits as people zoom in, fixing maps buried under overlapping pins and slowed by them.
+mesh gradient	gradient mesh	colour, graphic design	A blend of several colours spreading from many points in different directions, giving soft, cloudy backgrounds instead of a simple straight fade.
+moderated usability test	moderated usability testing	user research, usability	Watching a person try tasks while a researcher sits with them, in person or by call, and can ask why they hesitated.
+modifiable areal unit problem	MAUP	maps, statistics, geography	The way a mapped pattern changes when the same data is grouped into different areas, such as districts or postcodes, so borders can create or hide a trend.
+modular grid	module grid	layout, graphic design	A page divided into both columns and rows, making equal boxes for pictures and text. It brings order to pages with many small items.
+monotone interpolation	monotone cubic interpolation	charts, software	A way of drawing a smooth line through points without it bulging past them, avoiding false peaks and dips below zero.
+motion chart	animated bubble chart	charts, animation	A bubble chart that plays through time, with circles moving and growing as years pass. Trails help, because viewers cannot remember where each one began.
+multi-panel figure	multipanel figure; composite figure	charts, publishing, science	Several related charts arranged as one figure, often lettered A, B, C, so a paper or report can make one argument from different views.
+navigation rail	nav rail; side rail	interface, navigation	A narrow vertical strip of icons at the screen's edge for switching main sections, suited to tablets and desktops where a bottom bar looks stretched.
+nearest-point tooltip	closest-point tooltip; voronoi tooltip	charts, interface	A hover box that opens for the closest data point even if the pointer is not on it, so tiny dots and thin lines are easy to pick. Often built with an invisible Voronoi overlay.
+nested corner radius	concentric corners; nested radius	interface, layout	Making an inner box's corners tighter than the outer one's, usually outer radius minus the gap, so rounded shapes look parallel and not lumpy.
+nice ticks	nice numbers; rounded ticks	charts, software	Axis marks placed at round, easy steps such as 0, 20, 40 instead of 0, 17, 34. Asking for it fixes odd-looking numbers along an axis.
+nine-slice scaling	9-slice scaling; nine-patch; 9-slice; nine-slice	interface, games, graphics, programming, animation	Cutting an image into nine parts so that corners stay fixed while edges and middle stretch, stopping rounded boxes from distorting when resized.
+node-link diagram	network graph; network diagram	charts, networks	Dots for things and lines for the connections between them. It shows who links to whom, but becomes a tangled hairball with many nodes.
+non-text contrast	UI component contrast	accessibility, colour, interface	How clearly icons, field borders and chart parts stand out from what surrounds them. Accessibility rules ask for at least 3 to 1.
+north arrow		maps	A small arrow on a map pointing to north, needed when the map is turned another way or readers may not know the area.
+object-oriented UX	OOUX	interface, design process	Planning a product around the things people care about, such as recipes or invoices, and how they relate, before drawing screens or listing features.
+OKLCH	Oklch colour space	colour, web, design systems	A way to write colours by lightness, colourfulness and hue in which equal lightness really looks equal, so palettes do not have a surprisingly bright yellow or dark blue.
+on-colour	on-color	colour, design systems, accessibility	The colour for text and icons placed on top of a given background colour, chosen as a pair so the text is always readable.
+operational dashboard	monitoring dashboard	dashboards, business	A live screen for people running things right now, showing current state and alarms so problems can be acted on within minutes.
+optical kerning		typography, print	Letting software space letter pairs by their shapes instead of the font's own table, helpful for mixed fonts or poor spacing in large headlines.
+overflow menu	more menu; three-dot menu	interface, menus	A menu behind a dots icon holding less used actions that do not fit on the bar. Important actions hidden there are easily missed.
+overplotting		charts, data visualisation	When so many points overlap that the chart becomes a solid blob and nobody can see where most of them are. Smaller or see-through marks, or binning, help.
+overview plus detail	overview+detail; overview and detail	charts, interface	Two linked views, one showing everything in small and one showing the chosen part enlarged, as with a mini timeline under a big chart.
+painted door test	fake door test	user research, product management	Showing a button or page for a feature that does not exist yet, to count how many people want it before building it.
+parallel coordinates plot	parallel coordinates; PCP	charts, statistics	Many measures drawn as side-by-side vertical axes with one line per item crossing them all. It finds patterns and trade-offs in wide data.
+parallel sets	parsets	charts, statistics	Bands running between rows of categories, with width showing how many items share each combination, such as class, sex and survival.
+Pareto chart	80/20 chart	charts, quality control	Bars sorted from largest to smallest with a line adding up the running share, showing the few causes behind most of the problem.
+partial state		interface, design process	How a screen looks with only a little data, such as one item in a grid made for twenty. Often forgotten, leaving layouts that look broken.
+PDF/X	print-ready PDF standard	print, documents	A family of PDF rules for print files requiring embedded fonts and defined colour and page boxes, so the job does not change at the printer.
+perceptually uniform colour map	perceptually uniform colormap; uniform colour scale	colour, charts, science	A colour scale where equal steps in the data look like equal steps to the eye, avoiding the false edges that rainbow scales create.
+perfect binding	perfect-bound; adhesive binding	print, bookbinding	Gluing a block of trimmed pages into a wrapped cover with a flat spine, as in paperbacks. Pages may loosen if the book is forced flat.
+period-over-period comparison	period-over-period; PoP comparison	dashboards, business	Showing a figure beside the same figure for the previous week, month or year, so readers know whether today's number is good or bad.
+pictogram chart	pictograph; picture chart; pictorial chart	charts, graphic design	A chart using repeated small pictures in place of bars. Repeating icons is honest; stretching one bigger icon exaggerates the difference.
+pixel snapping	pixel fitting; pixel alignment	interface, icons, displays	Placing shape edges exactly on the screen's pixels so thin lines and small icons look crisp instead of blurred across two rows.
+plot area	plot region; plotting area	charts, data visualisation	The part of a chart inside the axes where the data is drawn, not counting the title, labels and key. Too small a one makes the chart feel cramped.
+polar area chart	coxcomb chart; Nightingale rose chart	charts, data visualisation	Equal-angle slices of a circle that extend different distances from the centre to show value, often used for months or directions.
+preattentive attribute	pre-attentive attribute; preattentive feature	charts, psychology, design	A visible difference the eye catches in an instant before any thinking, such as one red dot among grey ones. Used to make the key point pop out.
+press check	press pass; on-press approval	print	Standing at the press as the job starts to approve the first sheets, the last chance to correct colour before thousands are printed.
+primitive token	base token; reference token; global token	design systems, software	The raw named value at the bottom of a design system, such as blue-500 or space-4. Screens should not use it directly, or themes become hard to change.
+printer spread	imposed spread	print, publishing	Pages paired as they sit on the sheet before folding, such as 8 beside 1, unlike the order readers see. Sending these unasked confuses the printer.
+projection line	forecast line; dashed forecast line	charts, forecasting	The part of a line chart showing expected future values, usually dashed or paler so nobody mistakes a forecast for what really happened.
+proportional symbol map	bubble map	maps, data visualisation	A map with circles sized by value over each place. It suits totals, which shaded areas misrepresent because large regions dominate.
+proto-persona	provisional persona	user research, design process	A quick sketch of a typical user based on the team's own beliefs, not on research. Useful to agree guesses that must then be checked.
+quadrant chart	quadrant matrix; four-quadrant chart	charts, business	A scatter plot cut into four boxes by two lines, sorting items into groups such as high value and low effort.
+quantile classification	equal count classification	maps, statistics	Splitting values into colour groups holding the same number of places. The map looks balanced, but almost equal places can land in different colours.
+quantile dotplot	quantile dot plot	charts, statistics	A stack of equal dots standing for equal chances, such as 20 dots of 5 percent each, so people can count the odds instead of judging a curve.
+radar chart	spider chart; web chart; star plot	charts, data visualisation	Several measures drawn as spokes from a centre with the values joined into a shape, comparing profiles such as player skills. The order of spokes changes the shape.
+radial bar chart	circular bar chart	charts, data visualisation	Bars bent around a circle. It looks striking, but outer bars seem longer than inner ones, so exact comparison is difficult.
+rag	text rag; right rag	typography, layout, print	The uneven edge where lines of text end. A good one ripples gently; a bad one has deep steps or odd shapes that catch the eye.
+raincloud plot		charts, statistics	A half density curve, the raw dots and a box plot shown together for each group, so readers see the shape, the summary and the actual data.
+range plot	span chart; floating bar chart; range bar chart	charts, data visualisation	Bars or lines running from a lowest to a highest value instead of from zero, for things like daily temperature or salary ranges.
+range selector	chart navigator; range brush; range slider	charts, dashboards, interface	Buttons or a small draggable strip for choosing which period a time chart shows, such as one month, one year or all.
+reader spread		print, publishing	Facing pages shown as a reader will see them, such as 2 beside 3, useful for checking designs but not for how sheets are printed.
+recession shading	recession bars	charts, economics	Grey vertical strips behind a time chart marking the periods of recession, so readers can link dips in the data to downturns.
+redline	red-lining; design redlines	interface, design process	A design marked with exact sizes, spaces and colours for the person building it, so nothing has to be guessed from the picture.
+redundant encoding	double encoding; dual encoding	charts, accessibility	Showing the same thing in two ways, such as colour plus shape, so people who cannot tell the colours apart can still read the chart.
+reference band	plot band; reference area; shaded band	charts, data visualisation	A lightly shaded strip behind the data covering a range of values or dates, such as a healthy range or a recession, so readers see when the line goes in or out of it.
+reference line	ref line; plot line	charts, data visualisation	A straight line drawn across a chart at one fixed value, such as a target, average or limit, so readers can see at a glance which points fall above or below it.
+registration colour	registration color; registration black	print, colour	A swatch that prints at full strength on every plate, meant only for alignment marks. If used for text by mistake, it lays down far too much ink.
+relative date range	rolling date range	dashboards, interface	A period defined from today, such as "last 30 days", so a saved view moves forward by itself instead of staying stuck on old dates.
+research repository	insight repository; insights library	user research, documents	A searchable store of past studies and findings, so teams stop repeating research that was already done and forgotten.
+responsive chart		charts, interface, mobile	A chart that changes its design to suit the screen, not just its size. On a phone it may have fewer marks and labels, a taller shape and notes moved out of the picture.
+responsive logo	adaptive logo	branding, logo design	A set of simpler and simpler versions of one logo for smaller spaces, down to a tiny icon, so detail does not turn to mush.
+reversed logo	knockout logo; reverse logo	branding, logo design, print	The light version of a logo for dark backgrounds or photos, sometimes redrawn slightly thinner because light shapes look bigger.
+ridgeline plot	joyplot; joy plot; ridge plot	charts, statistics	A stack of overlapping smooth curves, one per group, like a row of hills, comparing how values are spread across many groups in little space.
+right-to-left layout	RTL layout; mirrored layout	localisation, layout, interface	A page flipped for languages such as Arabic and Hebrew, with menus, arrows and progress reversed but clocks and media controls usually left alone.
+RITE method	rapid iterative testing and evaluation	user research, usability	Fixing a design as soon as a problem is clear, even after one or two test sessions, and testing the new version with the next person.
+rolling window	moving window; sliding window	charts, statistics	A fixed stretch of data, such as the last seven days, that slides along and is recalculated at each step, often as an average to calm a jagged line.
+roving tabindex		accessibility, keyboard, software, web, frontend	A code pattern in which Tab enters a group of controls once and arrow keys move within it, so long toolbars do not need dozens of Tab presses.
+saddle stitch	saddle stitching; saddle-stitched binding	print, bookbinding	Binding folded sheets with staples through the spine, as in thin magazines. It suits low page counts in multiples of four.
+safe margin	safety margin; safe zone	print, graphic design	The strip inside a printed page's cut edge kept free of text and logos, because cutting can drift slightly and slice them off.
+safe triangle	hover safe area; menu aim	interface, menus	An invisible triangle that keeps a submenu open while the pointer moves diagonally toward it, fixing menus that vanish before people reach them.
+scale bar	graphic scale; bar scale	maps, drawing	A short ruled line on a map or image showing what real distance it covers. It stays right even when the picture is enlarged.
+scatter plot matrix	SPLOM; pair plot; pairs plot	charts, statistics	A grid of scatter plots showing every pair of measures at once, a quick way to find which ones move together.
+scoring	score line	print, packaging	Pressing a line into thick paper or card before folding, so the fold is clean and the ink and surface do not crack.
+SCQA	situation, complication, question, answer; SCQA framework	presentations, writing, business	An opening pattern: the known situation, what went wrong, the question that raises, then the answer. It gives a report or talk a reason to listen.
+screener	screener questionnaire; screening survey	user research	A short set of questions that picks suitable people for a study and turns away those who do not match, without giving away the wanted answers.
+scrim	image scrim; overlay scrim	interface, colour, layout	A see-through dark or light layer between a photo and text, or behind a dialog, so words stay readable and the background recedes.
+scroll affordance	scroll cue	interface, layout	A hint that more content lies beyond the edge, such as a fade, shadow or half-visible card. Without it, people think they have seen everything.
+scroll spy	scrollspy; active section highlighting	interface, navigation, web	A side menu that highlights the section now on screen as the reader scrolls a long page, so they always know where they are.
+segmented control	segmented button	interface, mobile	A row of joined buttons in which one is always chosen, for switching between a few views or options, such as day, week and month.
+self-service analytics	self-serve analytics; self-service BI	dashboards, data, business	Tools and prepared data that let ordinary staff answer their own questions with charts, without waiting for a data team to build a report.
+semantic token	alias token; system token	design systems, software	A named design value that says its purpose, such as "text-danger", and points to a raw colour. Dark mode then needs only a new pointer.
+semantic zoom		interface, maps, charts	Zooming that changes what is shown and not only its size, such as years turning into months and then days, so each level has useful detail.
+semi-log plot	semi-logarithmic plot; log-linear plot	charts, mathematics, statistics	A chart with one logarithmic axis and one ordinary axis. Steady percentage growth appears as a straight line, so changes in the growth rate are easy to see.
+sequential palette	sequential colour scale; sequential color scale	colour, charts, maps	Colours running from light to dark for values going from low to high, such as population or rainfall.
+shared axis	common scale; fixed scales	charts, data visualisation	Using the same axis range on several charts side by side so heights can be compared fairly. Without it, a small change in one panel may look like a big one.
+shared tooltip	unified tooltip; combined tooltip	charts, interface	One hover box listing the values of every line at the same date, instead of a separate box for each point. It makes lines easy to compare.
+sheet detent	bottom sheet detent; snap point	interface, mobile	A fixed height where a slide-up panel comes to rest, such as half or full screen, so it does not stop at awkward positions.
+simultaneous contrast		colour, art, psychology	The way a colour seems to change with what is around it, so the same grey looks lighter on black than on white.
+single ease question	SEQ	user research, usability, surveys	One question asked right after a task, "How easy was that?", on a seven-point scale, to find which tasks feel hard.
+skip link	skip to content link; skip navigation link	accessibility, web	A link at the start of a page that jumps past the menu to the main content, sparing keyboard users many presses on every page.
+slide build	build; progressive reveal	presentations, slides, animation	Bringing parts of a slide in one at a time as they are discussed, so the audience does not read ahead or face everything at once.
+slide master	master slide	presentations, slides, software	The parent slide that sets fonts, colours, logo and placeholder positions for all others, so one change fixes a whole inconsistent deck.
+slidedoc	read deck; reading deck	presentations, documents	A document made in slide format, with enough text to be read alone and not projected. It settles the fight between crowded slides and missing detail.
+slope chart	slopegraph; slope graph	charts, data visualisation	Lines joining values at just two points, such as 2020 and 2025. The tilt shows at once who rose, fell or changed order.
+slug	slug area	print, graphic design	Space outside the page's cut line for job name, notes and colour bars. It is thrown away after cutting.
+small multiples	trellis chart; panel chart; faceted chart; lattice plot	charts, data visualisation	A grid of small charts with the same design and scale, one per group, instead of a single chart with many tangled lines. It makes patterns easy to compare.
+soft proof	soft proofing; on-screen proof	print, colour, photography	Previewing on a calibrated screen how colours will look on a certain printer and paper, catching bright blues and greens that will print dull.
+soft-touch lamination	velvet lamination	print, packaging	A thin matt film that makes a printed cover or box feel velvety. It can darken colours a little.
+source line	source note	charts, publishing	The small text under a chart saying where the numbers came from. Without it, readers cannot check or trust the figures.
+spacing scale	spacing system; space scale	design systems, layout	A short list of allowed gaps, such as 4, 8, 16 and 24, used everywhere so layouts stop looking slightly uneven.
+sparkline	spark line	charts, dashboards	A tiny line chart without axes, about the height of a word, placed in a sentence, table cell or number card to show the trend.
+speaker notes	presenter notes	presentations, slides	Text attached to a slide that only the presenter sees, holding what to say so the slide itself can stay almost empty.
+spot colour	spot color	print, colour, branding	A ready-mixed ink printed on its own instead of being built from four standard inks, used when a brand colour must match exactly.
+spot illustration	spot drawing	illustration, interface, publishing	A small stand-alone drawing without a full background, placed beside text or in an empty screen to add warmth and break up a page.
+squint test	blur test	layout, graphic design, usability	Half-closing the eyes or blurring a design to see what still stands out. If the main thing does not, the page needs a clearer order of importance.
+stacked area chart	stacked area graph	charts, data visualisation	Filled bands piled on top of each other over time, showing how parts make up a changing total. Only the bottom band has a flat base to compare from.
+stacked bar chart	stacked column chart	charts, data visualisation	Bars divided into coloured parts that add up to a total. The total and bottom part are easy to compare; the parts floating higher up are not.
+staged transition		charts, animation	Changing a chart in clear steps, such as axes first and then bars, instead of all at once, so viewers can follow a complicated change.
+state layer	interaction state overlay	interface, design systems	A see-through tint laid over a control when hovered, focused or pressed, giving every component the same feedback without choosing new colours for each.
+step line chart	step chart; stepped line	charts, data visualisation	A line that moves flat and then jumps, instead of sloping between points. It suits values that hold until changed, such as interest rates or prices.
+stochastic screening	FM screening; frequency-modulated screening	print	Making print tones from tiny, irregularly scattered dots instead of a regular pattern, which gives finer detail and avoids unwanted wavy patterns.
+string concatenation	concatenated strings	localisation, software, interface writing, faults	Building a sentence from pieces of text in code. It breaks in translation, because word order and endings differ between languages.
+strip plot	strip chart; dot strip plot	charts, statistics	Every value drawn as a dot along a single line for each group, showing the raw data where a bar of averages would hide it.
+stroke contrast		typography, fonts	The difference between the thick and thin parts of letters. High contrast looks elegant in large type, but its thin lines vanish at small sizes.
+stylescape		branding, graphic design	A wide collage of type, colour, photos and sample pieces showing how a brand could look in use, more finished than a loose mood board.
+symlog scale	symmetric log scale; bi-symmetric log scale	charts, data visualisation	A logarithmic axis that turns ordinary near zero, so it can show zero and negative numbers as well as very large ones, which a plain log axis cannot.
+tagged PDF	PDF tags	accessibility, documents	A PDF with hidden structure marking headings, lists, tables and reading order. Without it, screen readers may read columns jumbled or nothing at all.
+takeaway title	headline title; insight title; active title	charts, presentations	A chart title that states the finding, such as "Sales doubled after the price cut", instead of naming the topic, so readers get the point before studying the data.
+tap target	touch target; hit area; hit target	interface, mobile, accessibility	The area that responds to a finger, which can be bigger than the visible icon. When too small or crowded, people miss or press the wrong thing.
+target line	goal line	charts, dashboards	A line on a chart showing the value being aimed for, so people can tell whether results are on track without doing the sum themselves.
+task success rate	task completion rate	user research, usability	The share of people who finish a task correctly without help, the most basic measure of whether a design works.
+text expansion	translation expansion	localisation, interface writing, design	How translated text grows, as when short English labels become much longer in German, and bursts out of buttons made to fit English.
+threshold line	limit line; cut-off line	charts, dashboards	A line marking the value where something changes meaning, such as a safety limit or an alarm level, so crossings stand out.
+thumb zone	thumb reach zone	interface, mobile	The part of a phone screen a thumb reaches comfortably while holding it one-handed. Main actions outside it, such as the top corner, are a stretch.
+tick density	tick spacing; tick count	charts, data visualisation	How many marks and labels appear along an axis. Too high and dates or numbers collide; too low and values are hard to read off.
+tick label	axis label	charts, data visualisation	The number, date or name written beside a mark on a chart's axis. Too many of them overlap or have to be turned sideways.
+tick mark	axis tick	charts, data visualisation	One of the small strokes along a chart's axis showing where a value sits, usually paired with a number or date.
+tile grid map	hex tile map	maps, data visualisation	A map with every region drawn as a same-size square or hexagon in roughly its place, so tiny regions are as visible as large ones.
+time grain	time granularity; time bucket	charts, dashboards, data	The size of the time steps data is grouped into, such as hour, day or month. Too fine looks noisy; too coarse hides sudden changes.
+time on task	task time	user research, usability	How long people take to finish a task. Compared across versions, it shows whether a redesign saves effort or slows people down.
+toggletip	toggle tip	interface, accessibility	A small info bubble opened by click or tap instead of hover, so it works on phones and for keyboard and screen reader users.
+tonal palette	colour ramp; color ramp	colour, design systems	One hue in a full run of steps from very light to very dark, giving matching shades for backgrounds, borders and text.
+top task analysis	top tasks survey	user research, content, websites	Asking many users to vote for what matters most to them, revealing the few tasks a crowded site should put first.
+tornado chart	tornado diagram	charts, finance, risk	Horizontal bars sorted from widest to narrowest, showing how much each uncertain input could move a result. The inputs that matter most sit at the top.
+total ink coverage	total area coverage; TAC; total ink limit	print, colour	The sum of the four ink percentages at one spot. Too high for the paper, and sheets stay wet, smear or stick together.
+touch slop	drag threshold; tap slop	interface, mobile, gestures	How far a finger may wobble before a tap counts as a drag. Too small and taps are lost; too large and dragging feels stuck.
+tracker	section tracker	presentations, slides	A small marker in a slide's corner or along its top showing which section the talk has reached, so the audience does not get lost.
+trapped white space	trapped space	layout, graphic design	An empty patch boxed in by text and pictures that looks like a hole or a mistake. Space works better pushed to the outside edges.
+trapping	spread and choke; spreads and chokes	print, colour	Overlapping two touching ink colours by a hair so a slight shift on the press does not leave a thin white gap between them.
+trend line	line of best fit; trendline	charts, statistics	A line drawn through scattered or jumpy data to show its general direction. It does not prove that one thing causes another.
+trim size	finished size	print, publishing	The final size of a printed page after cutting. Layouts are set to this size, with extra image outside and a safe margin inside.
+truncated axis	axis truncation; non-zero baseline; cut axis	charts, data visualisation	A value axis that does not start at zero. On bar charts it makes small differences look huge, a common way that charts mislead.
+type scale	type ramp; typographic scale	typography, design systems	A fixed set of text sizes for headings, body and small print, stopping pages from using a dozen nearly equal sizes.
+type-to-confirm	typed confirmation	interface, usability	Making people type a name or word before a serious deletion, because an ordinary "Are you sure?" box gets clicked without reading.
+uncoated stock	uncoated paper	print, paper	Paper without a surface layer, which soaks up ink and feels natural. Colours print softer and duller, but it is easy to write on.
+unit chart	dot matrix chart	charts, data visualisation	A chart where each dot or icon stands for one thing or a fixed number of them, making amounts feel real and countable.
+unmoderated usability test	remote unmoderated test	user research, usability	People try tasks alone while software records them. It is quick and cheap, but nobody can ask what confused them.
+user flow	UX flow	interface, design process	A diagram of the screens and choices a person passes through to finish a task, used to spot missing steps and dead ends before design begins.
+value-suppressing uncertainty palette	VSUP	charts, maps, statistics	A colour scheme where shades become harder to tell apart as the data gets less certain, discouraging readers from trusting weak differences.
+variable font axis	axis of variation; design axis	typography, fonts, web	One adjustable quality in a flexible font file, such as weight, width or slant, that can be set to any value in between, not just regular or bold.
+vector tile	vector map tile	maps, software	A small square of map sent as shapes and names, not a picture, so the map stays sharp and can be restyled, rotated and zoomed smoothly.
+verb-first label	action label; action-oriented label	interface writing, buttons	Button text beginning with what it does, such as "Save changes", instead of "OK" or "Submit", so people know the result before pressing.
+vertical logic	vertical flow	presentations, slides, business	The test that everything on a slide supports its heading. Anything that does not prove the claim should move or go.
+vertical rhythm	baseline rhythm	typography, layout	Keeping line heights and gaps down a page to multiples of one unit, so text and spacing feel evenly paced instead of random.
+visual channel	encoding channel; aesthetic	charts, data visualisation	One visible property that can carry data, such as position, length, angle, colour or size. Position and length are read most exactly.
+visual encoding	visual mapping; data encoding	charts, data visualisation	Choosing which visible feature, such as position, length, colour or size, stands for each piece of data. A poor choice makes differences hard to see.
+visually hidden text	screen-reader-only text; sr-only text	accessibility, web	Words left off the visible page but still read aloud by screen readers, for example to name a button that shows only an icon.
+voice and tone	brand voice and tone	interface writing, branding	Voice is the steady personality in all of a product's words; tone changes with the moment, cheerful for success and calm for errors.
+VPAT	voluntary product accessibility template	accessibility, documents, law	A standard form in which a seller states how well a product meets accessibility rules, often requested by large or public buyers. Once completed it is called an accessibility conformance report.
+waterfall chart	bridge chart; flying bricks chart	charts, finance	Floating bars that show how gains and losses, one after another, carry a starting number to a final one, such as revenue to profit.
+wide gamut	wide-gamut colour; wide-gamut color	colour, displays, photography	A screen or colour space able to show more vivid colours than the ordinary web standard, sRGB, such as Display P3. The same red may look duller on older screens.
+win-loss chart	win/loss sparkline	charts, dashboards	A tiny row of up and down blocks showing only won or lost for each period, not by how much, useful for streaks.
+wireflow	wire flow	interface, design process	Simple screen sketches joined by arrows showing where each action leads. It combines layout and path in one picture.
+zebra striping	banded rows; row striping; striped table	tables, interface	Light shading on every other row of a wide table, helping the eye stay on one line instead of slipping to the next.
+zero baseline	zero-based axis	charts, data visualisation	Starting a chart's value axis at zero. Bars need it, because people judge them by length and a later start exaggerates the differences.
